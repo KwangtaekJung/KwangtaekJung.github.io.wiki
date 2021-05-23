@@ -15,7 +15,7 @@
   - ex) git push -u origin 1-fix-bug
   - push하면 github 이슈에서 확인 가능
 6. pull request
-  - 제목에 이슈 번호 포함한다.
+  - 제목이나 본문에 #이슈 번호 포함하면 해당 이슈의 timeline에서 확인 가능함.
   - ex) [#1] PR 요청
 
 참고) https://treasurebear.tistory.com/69
