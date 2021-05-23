@@ -15,3 +15,5 @@
   - ex) git push -u origin 1-fix-bug
   - push하면 github 이슈에서 확인 가능
 6. pull request
+  - 제목에 이슈 번호 포함한다.
+  - ex) [#1] PR 요청
