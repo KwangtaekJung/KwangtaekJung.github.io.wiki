@@ -1,0 +1,17 @@
+1. Github에서 Issue 등록하기 (필요 시 Projects, Milestone, Label 등도 생성한다.)
+2. Issue 기반 branch 생성
+  2.1 by IntelliJ
+    - IntelliJ: Preference > Tools > Tasks > Serviers 에서 github 등록
+    - Default task 영역에서 Open Task에서 등록한 Issue 찾아 신규 브렌치 생성
+  2.2 by Git 
+    - git으로 발급된 이슈 번호 기준으로 신규 브렌치 생성한다.  
+    - 이슈번호가 들어가야 github에서 트래킹된다??
+    - ex) git checkout -b 1-fix-bug
+3. 개발... 개발... 개발  
+4. commit 하기
+  - commit 제목에 이슈번호 입력 (이래야 github에서 참조 가능 ??)
+  - ex) [#1] first commit
+5. push 하기
+  - ex) git push -u origin 1-fix-bug
+  - push하면 github 이슈에서 확인 가능
+6. pull request
