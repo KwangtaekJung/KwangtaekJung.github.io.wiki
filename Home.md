@@ -1,4 +1,4 @@
 [[XSS]]  
 
-[[Intellij]  
+[[Intellij]]  
 
