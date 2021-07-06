@@ -3,3 +3,5 @@
   - Intellij Help > Edit Custom VM Options > -Dfile.encoding=UTF-8 추가  
 - 
 
+### Console 로그 색상 지정
+- Run/Debug Configurations > VM options : -Dspring.output.ansi.enabled=ALWAYS
