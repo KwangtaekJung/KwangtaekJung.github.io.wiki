@@ -11,13 +11,13 @@
 - [스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술](https://github.com/KwangtaekJung/inflearn-spring-boot-basic-by-kim/wiki)  
 
 - 김영한의 스프링 부트와 JPA 실무 완전 정복 로드맵  
-[[자바 ORM 표준 JPA 프로그래밍 - 기본편]] 
+[[자바 ORM 표준 JPA 프로그래밍 - 기본편]]  
 [실전! 스프링 부트와 JPA 활용1 - 웹 애플리케이션 개발](https://github.com/KwangtaekJung/inflearn-spring-jpa-1/wiki)  
 [[실전! 스프링 부트와 JPA 활용2 - API 개발과 성능 최적화]]  
 [[실전! 스프링 데이터 JPA]]  
 [[실전! Querydsl]]  
 
-- 마이크로소프트 개발자가 알려주는 자바 스프링(Spring) 완전 정복 로드맵 
+- 마이크로소프트 개발자가 알려주는 자바 스프링(Spring) 완전 정복 로드맵  
 [[예제로 배우는 스프링 입문]]  
 [[스프링 프레임워크 핵심 기술]]  
 [스프링 부트 개념과 활용](https://github.com/KwangtaekJung/inflearn-spring-boot-basic-by-baik/wiki)  
