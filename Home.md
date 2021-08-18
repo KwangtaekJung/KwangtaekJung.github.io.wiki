@@ -19,7 +19,7 @@
 
 - 마이크로소프트 개발자가 알려주는 자바 스프링(Spring) 완전 정복 로드맵  
 [[예제로 배우는 스프링 입문]]  
-[[스프링 프레임워크 핵심 기술]]  
+[스프링 프레임워크 핵심 기술](https://github.com/KwangtaekJung/inflearn-spring-framework-essential/wiki)  
 [스프링 부트 개념과 활용](https://github.com/KwangtaekJung/inflearn-spring-boot-basic-by-baik/wiki)  
 [[스프링 부트 업데이트]]  
 [[스프링 데이터 JPA]]  
