@@ -23,7 +23,7 @@
 [스프링 부트 개념과 활용](https://github.com/KwangtaekJung/inflearn-spring-boot-basic-by-baik/wiki) <-- TO DO   
 [[스프링 부트 업데이트]]  
 [[스프링 데이터 JPA]]  
-[스프링 웹 MVC](https://github.com/KwangtaekJung/inflearn-spring-web-mvc/wiki)
+[스프링 웹 MVC](https://github.com/KwangtaekJung/inflearn-spring-web-mvc/wiki)  
 [[스프링 기반 REST API 개발]]  
 [[스프링 시큐리티]]  
 [[스프링과 JPA 기반 웹 애플리케이션 개발]]  
