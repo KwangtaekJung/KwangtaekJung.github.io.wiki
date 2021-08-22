@@ -26,7 +26,7 @@
 [실전! 스프링 부트와 JPA 활용1 - 웹 애플리케이션 개발](https://github.com/KwangtaekJung/inflearn-spring-jpa-1/wiki) <--내용 재정리 필요    
 [[실전! 스프링 부트와 JPA 활용2 - API 개발과 성능 최적화]]  
 [[실전! 스프링 데이터 JPA]]  
-[[실전! Querydsl]]  
+[실전! Querydsl](https://github.com/KwangtaekJung/inflearn-querydsl/wiki)  
 
 - Books  
 [Modern Java In Action](https://github.com/KwangtaekJung/modern-java-in-action/tree/dev)
