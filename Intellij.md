@@ -14,7 +14,7 @@
 - 모든 Porject는 Module 단위로 이루어져 있다. Project도 Module의 하나일 뿐이다. 최상에 있는 Module이 Project가 된다.
 - IntelliJ에서 사용하는 Project, Module, Sources, Tests, Resources, Test Resources, Excluded ??
   - 예를 들어 Gradle Porject 생성하면 다음과 같이 구성된다. 
-    - Project 아래 Main, Test Module로 구성되고 Main, Test에만 Source Folders가 설정된다.
-    - Project의 Content Root는 Module로써 위치 정보만 갖고 Source Folders 등은 설정되지 않는다.
+    - Project 아래 Main, Test Module로 구성되고 Main, Test에만 Source Folders, Resource Folders가 설정된다.
+    - Project의 Content Root는 Module로써 위치 정보만 갖고 Source Folders 등은 설정되지 않는다. Excluded Folders는 설정된다.
     - Gradle 관점에서 Project, Module, sourceSet과 어떻게 매칭되나?? 
   - 단일 Module일 경우에는 해당 Module이 Module이자 Project가 된다.
