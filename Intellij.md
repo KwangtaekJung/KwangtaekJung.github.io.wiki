@@ -9,3 +9,5 @@
 #### 디버그 모드에서 H2 Console 멈춤 현상
 - 중단점 설정이 All로 되어 있을 경우 VM 전체가 멈추므로 H2 Console도 멈춘다.
   - 중단점 우클릭 Thread 단위로 변경하면 됨.
+
+Intelij의 Project, Module, sourceDir 과 Gradle의 Project,Module,sourceSet 구분, 차이점
