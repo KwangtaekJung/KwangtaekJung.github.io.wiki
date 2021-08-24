@@ -16,4 +16,5 @@
   - 예를 들어 Gradle Porject 생성하면 다음과 같이 구성된다. 
     - Project 아래 Main, Test Module로 구성되고 Main, Test에만 Source Folders가 설정된다.
     - Project의 Content Root는 Module로써 위치 정보만 갖고 Source Folders 등은 설정되지 않는다.
-    - Gradle 관점에서 Project, Module, sourceSet과 어떻게 매칭되나??
+    - Gradle 관점에서 Project, Module, sourceSet과 어떻게 매칭되나?? 
+  - 단일 Module일 경우에는 해당 Module이 Module이자 Project가 된다.
