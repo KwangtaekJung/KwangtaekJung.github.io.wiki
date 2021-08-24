@@ -10,4 +10,10 @@
 - 중단점 설정이 All로 되어 있을 경우 VM 전체가 멈추므로 H2 Console도 멈춘다.
   - 중단점 우클릭 Thread 단위로 변경하면 됨.
 
-Intelij의 Project, Module, sourceDir 과 Gradle의 Project,Module,sourceSet 구분, 차이점
+#### Intelij의 Project Structure
+- 모든 Porject는 Module 단위로 이루어져 있다. Project도 Module의 하나일 뿐이다. 최상에 있는 Module이 Project가 된다.
+- IntelliJ에서 사용하는 Project, Module, Sources, Tests, Resources, Test Resources, Excluded ??
+  - 예를 들어 Gradle Porject 생성하면 다음과 같이 구성된다. 
+    - Project 아래 Main, Test Module로 구성되고 Main, Test에만 Source Folders가 설정된다.
+    - Project의 Content Root는 Module로써 위치 정보만 갖고 Source Folders 등은 설정되지 않는다.
+    - Gradle 관점에서 Project, Module, sourceSet과 어떻게 매칭되나??
