@@ -17,6 +17,6 @@
     - Project 아래 Main, Test Module로 구성되고 Main, Test에만 Source Folders, Resource Folders가 설정된다.
     - Project의 Content Root는 Module로써 위치 정보만 갖고 Source Folders 등은 설정되지 않는다. Excluded Folders는 설정된다.
     - output path는 IntelliJ는 기본적으로 out 폴더에 만든지만,
-      - IntelliJ에서 Gradle 프로젝트를 생성하면 IntelliJ or Gradle에 따른 Build and Run 설정을 변경할 수 있고 그에 따라 output 폴더도 변경된다.
+      - IntelliJ는 IntelliJ or Gradle에 따른 Build and Run 설정을 변경할 수 있고 그에 따라 output 폴더도 변경된다.
     - Gradle 관점에서 Project, Module, sourceSet과 어떻게 매칭되나?? 
   - 단일 Module일 경우에는 해당 Module이 Module이자 Project가 된다.
