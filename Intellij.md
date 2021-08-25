@@ -1,3 +1,9 @@
+#### IntelliJ의 Terminal에서 git commit 시 에디터가 vim으로 되어 있을 때 ESC 키가 Switch Focus to Editor 설정되어 있으면 insert mode 에서 빠져 나 올 수 없다.
+- Go to "Settings | Tools | Terminal" and click "Configure terminal keybindings".
+- Find "Plug-ins | Terminal | Switch Focus To Editor" action and change its keyboard shortcut (by default "Escape") via context menu.
+- Keybindings are IDE wide, so no need to change it for each project.
+
+m
 #### 한글 깨짐 설정 방법
 - Test에서 작성한 한글 함수 이름이 Run 탭에서 깨질 때  
   - Intellij Help > Edit Custom VM Options > -Dfile.encoding=UTF-8 추가  
