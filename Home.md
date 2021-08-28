@@ -13,6 +13,7 @@
 
 ### Study
 - [스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술](https://github.com/KwangtaekJung/inflearn-spring-boot-basic-by-kim/wiki)  
+- Sprig Boot Test: https://cheese10yun.github.io/spring-boot-test/
 
 ### 마이크로소프트 개발자가 알려주는 자바 스프링(Spring) 완전 정복 로드맵  
 - [[예제로 배우는 스프링 입문]]  
