@@ -54,7 +54,7 @@ Preface
 11. Reusing mapping configurations  
 11.1. [[Mapping configuration inheritance]]  
 11.2. Inverse mappings  
-11.3. Shared configurations  
+11.3. [[Shared configurations]]  
 12. Customizing mappings  
 12.1. Mapping customization with decorators  
 12.2. Mapping customization with before-mapping and after-mapping methods  
