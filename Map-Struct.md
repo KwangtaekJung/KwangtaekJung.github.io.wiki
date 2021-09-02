@@ -43,7 +43,7 @@ Preface
 9. Object factories  
 10. Advanced mapping options  
 10.1. [[Default values and constants]]  
-10.2. Expressions  
+10.2. [[Expressions]]  
 10.3. Default Expressions  
 10.4. Determining the result type  
 10.5. Controlling mapping result for 'null' arguments  
