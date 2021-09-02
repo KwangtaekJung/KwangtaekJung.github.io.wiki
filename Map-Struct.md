@@ -38,7 +38,7 @@ Preface
 7. Mapping Streams  
 8. Mapping Values  
 8.1. Mapping enum to enum types  
-8.2. Mapping enum-to-String or String-to-enum  
+8.2. [[Mapping enum-to-String or String-to-enum]]  
 8.3. Custom name transformation  
 9. Object factories  
 10. Advanced mapping options  
@@ -52,7 +52,7 @@ Preface
 10.8. Source presence checking  
 10.9. Exceptions  
 11. Reusing mapping configurations  
-11.1. Mapping configuration inheritance  
+11.1. [[Mapping configuration inheritance]]  
 11.2. Inverse mappings  
 11.3. Shared configurations  
 12. Customizing mappings  
