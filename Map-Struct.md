@@ -10,7 +10,7 @@ Preface
 3. Defining a mapper  
 3.1. Basic mappings  
 3.2. Mapping Composition (experimental)  
-3.3. Adding custom methods to mappers  
+3.3. [[Adding custom methods to mappers]]  
 3.4. Mapping methods with several source parameters  
 3.5. Mapping nested bean properties to current target  
 3.6. Updating existing bean instances  
