@@ -37,3 +37,4 @@
 ### Books  
 - [Modern Java In Action](https://github.com/KwangtaekJung/modern-java-in-action/tree/dev)
 - [Java Programming 1권](https://github.com/KwangtaekJung/book-java-programming-1/wiki)
+- [Effective Java 3Ed]()
