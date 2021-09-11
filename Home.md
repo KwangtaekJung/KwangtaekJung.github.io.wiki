@@ -35,6 +35,7 @@
 - [실전! Querydsl](https://github.com/KwangtaekJung/inflearn-querydsl/wiki)  
 
 ### Books  
+- [Java Programming 2-1](https://github.com/KwangtaekJung/book-java-programming-1/wiki)
+- [Java Programming 2-2]
 - [Modern Java In Action](https://github.com/KwangtaekJung/modern-java-in-action/tree/dev)
-- [Java Programming 1권](https://github.com/KwangtaekJung/book-java-programming-1/wiki)
 - [Effective Java 3/E](https://github.com/KwangtaekJung/book-effective-java/wiki)
