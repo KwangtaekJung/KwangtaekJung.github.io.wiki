@@ -4,5 +4,6 @@
   - Spring 4에 추가된 비동기 RestTemplate
 - WebClient
   - Spring 5에 추가된 논블럭, 리엑티브 웹 클라이언트로 동기, 비동기 방식을 지원
+  - 참고: https://happycloud-lee.tistory.com/220
 - FeignClient
   - 참고: https://055055.tistory.com/93
