@@ -1,0 +1,8 @@
+- RestTemplate
+  - Spring 3부터 지원, REST API 호출이후 응답을 받을 때까지 기다리는 동기 방식
+- AsyncRestTemplate
+  - Spring 4에 추가된 비동기 RestTemplate
+- WebClient
+  - Spring 5에 추가된 논블럭, 리엑티브 웹 클라이언트로 동기, 비동기 방식을 지원
+- FeignClient
+  - 참고: https://055055.tistory.com/93
