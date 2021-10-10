@@ -15,6 +15,7 @@
 ### Spring 기본
 - [스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술](https://github.com/KwangtaekJung/inflearn-spring-boot-basic-by-kim/wiki)  
 - Sprig Boot Test: https://cheese10yun.github.io/spring-boot-test/
+- [[Spring Boot Test]]
 - [[Http Client]]
 - [[스프링 데이터 JPA와 DB 설정]]
 
