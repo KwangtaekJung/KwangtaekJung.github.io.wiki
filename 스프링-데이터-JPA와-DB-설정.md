@@ -1,8 +1,10 @@
 ### JPA와 DB 설정, 동작확인
-#### 궁금한 것
-- H2 의존성이 설정되어 있는 경우,
-  - application.properties or application.ymml 을 설정하지 않았을 경우 DB datasource 어디를 바라볼 것인가?
-  - Test에서는 아무 설정이 되이 있지 않아도 기본적으로 H2로 설정된다. 테스트 잘 수행됨.
+#### 궁금했던 것 확인
+- application.properties or application.ymml 에 datasource 설정하지 않아도,
+  - H2 의존성이 설정되어 있으면,
+  - 기본적으로 H2Dialect를 설정한다. AppRunner, Test에서 각각 테스트해 볼 수 있다.
+    - datasource를 설정하지 않았으니 로그 상에서 database 설정을 찾아서 접근해야 한다.
+    - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:cdd06e29-9200-439d-becd-5c8c176a1ca4' => 그때 그때 다르겠지??
 
 #### main/resources/application.yml  
 ```yml
@@ -90,6 +92,15 @@ public class MemberRepositoryTest {
     Assertions.assertThat(findMember).isEqualTo(member); //JPA 엔티티 동일성 보장
   }
 }
+```
+
+#### H2 console 접근 허용
+- http://localhost:8080/h2-console로 접근 가능함.
+```yml
+spring:
+  h2:
+    console:
+      enabled: true
 ```
 
 #### 쿼리 파라미터 로그 남기기
