@@ -3,4 +3,4 @@
   - `@SpringBootTest(webEnvironment = WebEnvironment.DEFINED_PORT)`
 
 
-- [ockito @Mock @MockBean @Spy @SpyBean 차이점](https://cobbybb.tistory.com/16)
+- [Mockito @Mock @MockBean @Spy @SpyBean 차이점](https://cobbybb.tistory.com/16)
