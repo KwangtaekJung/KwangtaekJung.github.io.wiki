@@ -7,6 +7,7 @@
 - [[git]]  
 - [[Gradle]]  
 - [[Map Struct]]  
+- [[jackson]]  
 
 ### Issue
 - [[XSS]]  
