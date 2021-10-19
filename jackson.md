@@ -1,0 +1,1 @@
+- [Mapping Nested Values with Jackson](https://www.baeldung.com/jackson-nested-values)
