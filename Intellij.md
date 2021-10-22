@@ -1,3 +1,4 @@
+
 #### IntelliJ의 Terminal에서 git commit 시 에디터가 vim으로 되어 있을 때 ESC 키가 Switch Focus to Editor 설정되어 있으면 insert mode 에서 빠져 나 올 수 없다.
 - Go to "Settings | Tools | Terminal" and click "Configure terminal keybindings".
 - Find "Plug-ins | Terminal | Switch Focus To Editor" action and change its keyboard shortcut (by default "Escape") via context menu.
