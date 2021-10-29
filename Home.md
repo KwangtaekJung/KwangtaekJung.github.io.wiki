@@ -48,6 +48,7 @@
 - [[Java Programming 2/2]]
 - [Modern Java In Action](https://github.com/KwangtaekJung/modern-java-in-action/wiki)
 - [Effective Java 3/E](https://github.com/KwangtaekJung/book-effective-java/wiki)
+- [리팩터링]
 
 ### Toy Porject
 - 언제쯤이면 진행할 수 있을까? ㅜ.ㅜ
