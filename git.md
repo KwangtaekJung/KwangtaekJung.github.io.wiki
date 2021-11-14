@@ -4,3 +4,4 @@
 - [git 자주 사용하는 명령어 옵션](https://dduruddung.tistory.com/entry/git-%EC%9E%90%EC%A3%BC%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%98%B5%EC%85%98-%EC%A0%95%EB%A6%AC)  
 - [Git push가 안되는 경우 (fatal:refusing to merge unrelatd histories)](https://gdtbgl93.tistory.com/63)
 - [[Git] Merge 이해하기 (Merge / Squash and Merge / Rebase and Merge)](https://im-developer.tistory.com/182)
+- [GitHub의 Merge, Squash and Merge, Rebase and Merge 정확히 이해하기](https://meetup.toast.com/posts/122)
