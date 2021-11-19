@@ -20,6 +20,7 @@
 - [[Http Client]]
 - [[스프링 데이터 JPA와 DB 설정]]
 - [[스프링 데이터 JPA]]
+- [[Transactional Rollback]]
 
 ### 더 나은 자바 개발자를 위한 로드맵
 - [[더 자바, 코드를 조작하는 다양한 방법]]
