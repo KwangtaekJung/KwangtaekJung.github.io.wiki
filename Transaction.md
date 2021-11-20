@@ -15,6 +15,12 @@
 - 참고
   - https://jaeho214.tistory.com/73
 
+- EntityManagerFactory는 애플리케이션 구동 시 1개 만들어진다.
+  - EntityManagerFactory는 사용자 요청이 올 때마다(Thread 마다) EntityManager를 만든다. 
+  - 스프링을 사용할 경우에는 EntityManager가 싱글톤 방식으로 동작하므로 1개를 공유해서 쓴다.
+    - EntityManager마다 영속성 컨텍스트가 존재하지만 싱글톤으로 만들어졌으므 영속성 컨텍스트도 1개이다.
+    - 어떻게 Thread-safe 한거지??
+
 
 ## Spring과 Transaction
 - Spring과 Transaction
