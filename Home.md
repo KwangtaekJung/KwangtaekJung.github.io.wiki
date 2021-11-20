@@ -1,6 +1,7 @@
 # 개인 학습 정리 용 Wiki
 - 개인 학습을 위해 온라인 강의 및 document 내용을 정리하고 직접 코딩한 내용을 첨부한다.
 - 추 후 참고 시 빠른 이해를 위해 간결하되 깊이 있게 작성하도록 노력하자.
+- 인프런 강의를 기반으로 기반 지식 습득 후 상세하게 체계화 하기. 어떻게?? 책? 공식문서? 
 
 ### Tools
 - [[Intellij]]  
@@ -14,13 +15,14 @@
 - [[XSS]]  
 - [[Issue 기반 버전 관리 워크 플로우]]  
 
-### Spring 기본
+### Spring 기본 개념
 - [스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술](https://github.com/KwangtaekJung/inflearn-spring-boot-basic-by-kim/wiki)  
 - [[Spring Boot Test]]
 - [[Http Client]]
 - [[스프링 데이터 JPA와 DB 설정]]
 - [[스프링 데이터 JPA]]
 - [[Transactional Rollback]]
+- [[Transaction]]
 
 ### 더 나은 자바 개발자를 위한 로드맵
 - [[더 자바, 코드를 조작하는 다양한 방법]]
@@ -51,6 +53,8 @@
 - [Modern Java In Action](https://github.com/KwangtaekJung/modern-java-in-action/wiki)
 - [Effective Java 3/E](https://github.com/KwangtaekJung/book-effective-java/wiki)
 - [리팩터링](https://github.com/KwangtaekJung/book-refactoring/wiki)
+- [토비의 스프링]
+- [배워서 바로쓰는 스프링 프레임 워크]
 
 ### Toy Porject
 - 언제쯤이면 진행할 수 있을까? ㅜ.ㅜ
