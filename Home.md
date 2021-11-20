@@ -21,7 +21,6 @@
 - [[Http Client]]
 - [[스프링 데이터 JPA와 DB 설정]]
 - [[스프링 데이터 JPA]]
-- [[Transactional Rollback]]
 - [[Transaction]]
 
 ### 더 나은 자바 개발자를 위한 로드맵
