@@ -52,8 +52,12 @@
 - [Modern Java In Action](https://github.com/KwangtaekJung/modern-java-in-action/wiki)
 - [Effective Java 3/E](https://github.com/KwangtaekJung/book-effective-java/wiki)
 - [리팩터링](https://github.com/KwangtaekJung/book-refactoring/wiki)
-- [토비의 스프링]
+- [자바 ORM 표준 JPA 프로그래밍]
 - [배워서 바로쓰는 스프링 프레임 워크]
+- [마이크로 서비스 패턴]
+- [토비의 스프링 3.1 Vol.2 스프링의 기술과 선택]
+
+
 
 ### Toy Porject
 - 언제쯤이면 진행할 수 있을까? ㅜ.ㅜ
