@@ -34,10 +34,13 @@
 ## Transactional Rollback
 - @Transactional은 RuntimeException과 그 자식들인 언체크(Unckecked) 예외만 롤백한다.  
   만약 체크 예외가 발생해도 롤백하고 싶다면 @Transactional(rollbackFor = Exception.calss)처럼 롤백할 예외를 지정해야 한다.  
-- https://skyblue300a.tistory.com/15
-- https://reiphiel.tistory.com/entry/understanding-of-spring-transaction-management-practice
-- https://techblog.woowahan.com/2606/
-- https://brunch.co.kr/@purpledev/8
+- noRollbackFor에 지정하면 Exception이 발생해도 Rollback이 되지 않는다.
+
+- 참고:
+  - https://skyblue300a.tistory.com/15
+  - https://reiphiel.tistory.com/entry/understanding-of-spring-transaction-management-practice
+  - https://techblog.woowahan.com/2606/
+  - https://brunch.co.kr/@purpledev/8
 
 
 ### 트랜잭션 전파
