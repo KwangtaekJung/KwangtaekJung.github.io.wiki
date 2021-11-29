@@ -17,3 +17,4 @@
 
 #### 참고
 - [spring-data-jpa + querydsl 로 개발하기 - 2](https://adrenal.tistory.com/25)
+- [JPA로 batch insert 하는 방법](https://ohgym.tistory.com/48)
