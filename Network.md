@@ -1,2 +1,4 @@
 - [[VPN]]
 - [VLAN 개념 및 동작원리 , 사용하는 이유 알아보기](https://ja-gamma.tistory.com/entry/VLAN-%EA%B0%9C%EB%85%90-%EB%8F%99%EC%9E%91%EC%9B%90%EB%A6%AC-%EC%82%AC%EC%9A%A9%EC%9D%B4%EC%9C%A0)
+- [자바에서 CIDR 주소체계 계산을 도와주는 SubnetUtils](https://warpgate3.tistory.com/96)
+- [java spring ip가 특정 ip 대역(cidr)에 속하는 지 확인하기: IpAddressMatcher](https://ontoidea.tistory.com/80)
