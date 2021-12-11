@@ -4,8 +4,8 @@
   - H2 의존성이 설정되어 있으면,
   - 기본적으로 H2Dialect를 설정한다. AppRunner, Test에서 각각 테스트해 볼 수 있다.
     - datasource를 설정하지 않았으니 로그 상에서 database 설정을 찾아서 접근해야 한다.
-    - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:cdd06e29-9200-439d-becd-5c8c176a1ca4' => 그때 그때 다르겠지??
-
+    - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:cdd06e29-9200-439d-becd-5c8c176a1ca4' => 그때 그때 다르겠지?? -> '아니네!!!`
+      - `datasource를 설정하지 않아도 jdbd:h2:mem:testdb에 자동으로 테이블이 생성되었다.' 어떻게 설정한걸까??
 #### main/resources/application.yml  
 ```yml
 spring:
