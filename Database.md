@@ -1,1 +1,2 @@
 - [DB이론] 트랜잭션(transaction)과 ACID 특성을 보장하는 방법: https://victorydntmd.tistory.com/129
+- [DB] Postgresql Lock 파헤치기: https://medium.com/29cm/db-postgresql-lock-%ED%8C%8C%ED%97%A4%EC%B9%98%EA%B8%B0-57d37ebe057
