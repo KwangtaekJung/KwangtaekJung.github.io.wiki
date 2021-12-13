@@ -1,0 +1,1 @@
+- [Spring boot] logstash에 로그를 보내자. logBack.xml, slf4j : https://twowinsh87.github.io/etc/2019/05/30/etc-springboot-logbackAndLogstash/
