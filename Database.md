@@ -1,0 +1,1 @@
+- [DB이론] 트랜잭션(transaction)과 ACID 특성을 보장하는 방법: https://victorydntmd.tistory.com/129
