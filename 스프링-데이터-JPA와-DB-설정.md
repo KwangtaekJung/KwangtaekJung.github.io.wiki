@@ -104,7 +104,7 @@ spring:
 ```
 
 ### port 변경
-```xml
+```yml
 server.port: 8081
 ```
 
