@@ -32,6 +32,18 @@ logging.level:
 > show_sql : 옵션은 System.out 에 하이버네이트 실행 SQL을 남긴다.  
 > org.hibernate.SQL : 옵션은 logger를 통해 하이버네이트 실행 SQL을 남긴다.  
 
+### H2를 설치하지 않고 Embedded 형태로 사용하는 경우
+- 실제 app 구동 시의 경우나 @SpringBootTest의 경우에서 Embedded로 사용할 경우에는 datasource를 다음과 같이 mem 설정해야한다.
+```yml
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+```
+
+
 > 주의! application.yml 같은 yml 파일은 띄어쓰기(스페이스) 2칸으로 계층을 만듭니다. 따라서 띄어쓰기 2칸을 필수로 적어주어야 합니다.  
 
 #### 실제 동작하는지 확인하기
