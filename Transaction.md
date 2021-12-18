@@ -24,12 +24,13 @@
 
 ## Spring과 Transaction
 - Spring과 Transaction
-  - 트랜잭션 종료 시: flush -> commit or roll back(트랙잭션 안에서 예외가 발생한 경우)
+  - 트랜잭션 종료 시: flush and then commit or roll back(트랙잭션 안에서 예외가 발생한 경우)
 - Spring Test와 Transaction
   - @Test에서 @Transactional을 걸고 테스트하면 기본적으로 commit이 아닌 roll back 된다.
-    - 트랙잰셕 종료 시: flush -> roll back
+    - 트랙잰셕 종료 시: flush and then roll back
     - em.flush() 시켜도 flush만 일어날 뿐 결국에는 roll back 되므로 DB에 값이 저장되지 않는다.
-
+  - commit하려면 @Rollback(false)로 설정해야 한다.
+  
 ## Open Session In View
 - TODO
 
