@@ -103,6 +103,11 @@ spring:
       enabled: true
 ```
 
+### port 변경
+```xml
+server.port: 8081
+```
+
 #### 쿼리 파라미터 로그 남기기
 - 로그에 다음을 추가하기 org.hibernate.type : SQL 실행 파라미터를 로그로 남긴다. (이걸로는 부족함. 외부 라이브러리도 써보자.)  
 - 외부 라이브러리 사용
