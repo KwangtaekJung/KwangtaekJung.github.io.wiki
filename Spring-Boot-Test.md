@@ -6,3 +6,5 @@
 - [Mockito @Mock @MockBean @Spy @SpyBean 차이점](https://cobbybb.tistory.com/16)
 
 - [[MockMvc]]
+
+- 테스트 격리: https://velog.io/@ljinsk3/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%A9%EB%A6%ACTest-Isolation
