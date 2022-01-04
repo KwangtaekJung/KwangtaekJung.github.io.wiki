@@ -16,5 +16,6 @@
 
 
 #### 참고
+- [JPA, Hibernate, 그리고 Spring Data JPA의 차이점](https://suhwan.dev/2019/02/24/jpa-vs-hibernate-vs-spring-data-jpa/)
 - [spring-data-jpa + querydsl 로 개발하기 - 2](https://adrenal.tistory.com/25)
 - [JPA로 batch insert 하는 방법](https://ohgym.tistory.com/48)
