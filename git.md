@@ -5,3 +5,4 @@
 - [Git push가 안되는 경우 (fatal:refusing to merge unrelatd histories)](https://gdtbgl93.tistory.com/63)
 - [[Git] Merge 이해하기 (Merge / Squash and Merge / Rebase and Merge)](https://im-developer.tistory.com/182)
 - [GitHub의 Merge, Squash and Merge, Rebase and Merge 정확히 이해하기](https://meetup.toast.com/posts/122)
+- [git stash 사용하기](https://postlude.github.io/2019/01/20/git-stash/)
