@@ -1,4 +1,6 @@
 ### Spring Data JPA
+- https://docs.spring.io/spring-data/jpa/docs/current/reference/html/#projections
+
 #### Query Methods
 #### Projections
 - Interface-based Projections
