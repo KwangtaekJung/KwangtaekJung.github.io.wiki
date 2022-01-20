@@ -6,3 +6,4 @@
 - [[Git] Merge 이해하기 (Merge / Squash and Merge / Rebase and Merge)](https://im-developer.tistory.com/182)
 - [GitHub의 Merge, Squash and Merge, Rebase and Merge 정확히 이해하기](https://meetup.toast.com/posts/122)
 - [git stash 사용하기](https://postlude.github.io/2019/01/20/git-stash/)
+- [Git remove untracked files](https://www.datree.io/resources/git-remove-untracked-files)
