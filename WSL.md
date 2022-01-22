@@ -1,0 +1,1 @@
+- [윈도우10 SSH 접속시 PEM 파일 퍼미션 에러 해결방법](https://techsoda.net/windows10-pem-file-permission-settings/)
