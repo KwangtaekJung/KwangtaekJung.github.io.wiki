@@ -54,7 +54,7 @@
 
 ### Spring Boot & Spring Cloud 마이크로서비스 애플리케이션 개발 (MSA)
 - [Spring Boot를 이용한 RESTful Web Services 개발](https://github.com/KwangtaekJung/inflearn-SpringBoot-RESTful-WebServices/wiki)
-- [Spring Cloud로 개발하는 마이크로서비스 애플리케이션(MSA)]
+- [Spring Cloud로 개발하는 마이크로서비스 애플리케이션(MSA)](https://github.com/KwangtaekJung/MSA-SpringCloud/wiki)
 
 ### Books  
 - [Java Programming 1/2](https://github.com/KwangtaekJung/book-java-programming-1/wiki)
