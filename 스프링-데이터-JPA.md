@@ -24,4 +24,4 @@
 - [Hibernate Envers](https://kwonnam.pe.kr/wiki/java/hibernate/envers)
   >관계맺은 엔티티 자체는 audit 하지 않고, join column 값의 변화면 검사하고자 한다면   
    관계 매핑에 @Audited(targetAuditMode = RelationTargetAuditMode.NOT_AUDITED) 사용.
-- [save와 saveAndFlush 차이](https://ramees.tistory.com/36)
+- [save와 saveAndFlush 차이](https://happyer16.tistory.com/entry/Spring-jpa-save-saveAndFlush-%EC%A0%9C%EB%8C%80%EB%A1%9C-%EC%95%8C%EA%B3%A0-%EC%93%B0%EA%B8%B0)
