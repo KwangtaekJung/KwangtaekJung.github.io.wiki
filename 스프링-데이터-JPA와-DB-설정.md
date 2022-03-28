@@ -1,3 +1,8 @@
+### Data 'mem:testdb' not found 오류 해결 방법
+- application.yml에 spring.datasource 설정 추가
+- mvn or gradle에 spring-boot-starter-data-jpa 설정 추가
+- 참고: https://timulyslog.tistory.com/591
+
 ### JPA와 DB 설정, 동작확인
 #### 궁금했던 것 확인
 - application.properties or application.ymml 에 datasource 설정하지 않아도,
