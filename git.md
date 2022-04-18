@@ -1,6 +1,20 @@
 - [git stash](#git-stash)
 
 ## git stash
+```
+git stash list [<log-options>]
+git stash show [-u|--include-untracked|--only-untracked] [<diff-options>] [<stash>]
+git stash drop [-q|--quiet] [<stash>]
+git stash ( pop | apply ) [--index] [-q|--quiet] [<stash>]
+git stash branch <branchname> [<stash>]
+git stash [push [-p|--patch] [-S|--staged] [-k|--[no-]keep-index] [-q|--quiet]
+	     [-u|--include-untracked] [-a|--all] [-m|--message <message>]
+	     [--pathspec-from-file=<file> [--pathspec-file-nul]]
+	     [--] [<pathspec>…​]]
+git stash clear
+git stash create [<message>]
+git stash store [-m|--message <message>] [-q|--quiet] <commit>
+```
 - git stash list `=>stash로 저장된 내용 확인`
 
 - git stash save 'stash message' `=>stash 저장, 개별 파일들은 따로 저장이 불가`
