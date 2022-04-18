@@ -1,3 +1,24 @@
+- [git stash](#git-stash)
+
+## git stash
+- git stash list `=>stash로 저장된 내용 확인`
+
+- git stash save 'stash message' `=>stash 저장, 개별 파일들은 따로 저장이 불가`
+  - git stash save -u `=>untracked file도 적용`
+  > 기본적으로 git stash 는 git이 tracking하고 있는 파일에 한해 적용된다.
+
+- git stash push `=>stash 저장, 개별 파일들 저장 가능`
+  - git stash push -m "only file1" ./file1
+  > 주석을 포함하고 싶을 경우 -m 옵션 추가
+
+- git stash apply [stash num] `=>stash 복원, 복원 시 저장된 내용 유지`
+- git stash pop [stash num] `=>stash 복원, 복원 시 저장된 내용 삭제`
+
+- git stash clear `=>stash에 저장된 내용 전부 삭제`
+- git stash drop `=>개별 stash 저장 내용을 삭제`
+
+
+### 참고
 - [git push -u 옵션 사용 이유](https://wotres.tistory.com/entry/git-push-u-%EC%98%B5%EC%85%98-%EC%82%AC%EC%9A%A9-%EC%9D%B4%EC%9C%A0)  
 - [git log 명령어](https://dololak.tistory.com/338)  
 - [git config/ committer / author](https://dololak.tistory.com/338)  
