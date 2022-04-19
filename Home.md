@@ -20,6 +20,9 @@
 - [[Database]]
 - [로깅시스템](https://bcho.tistory.com/1316)
 
+### Java 기본 개념
+- [[Java] Pass By Value와 Pass By Reference의 차이 및 이해 (3/3)](https://mangkyu.tistory.com/107 [MangKyu's Diary)
+
 ### Spring 기본 개념
 - [스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술](https://github.com/KwangtaekJung/inflearn-spring-boot-basic-by-kim/wiki)  
 - [[Spring Boot Test]]
