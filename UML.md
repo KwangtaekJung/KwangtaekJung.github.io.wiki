@@ -1,1 +1,1 @@
-- [클래스 다이어그램](https://earthkingman.tistory.com/118)
+- [클래스 다이어그램 관계](https://earthkingman.tistory.com/118)
