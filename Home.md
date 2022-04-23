@@ -59,6 +59,12 @@
 - [Spring Boot를 이용한 RESTful Web Services 개발](https://github.com/KwangtaekJung/inflearn-SpringBoot-RESTful-WebServices/wiki)
 - [Spring Cloud로 개발하는 마이크로서비스 애플리케이션(MSA)](https://github.com/KwangtaekJung/MSA-SpringCloud/wiki)
 
+### 디자인 패턴 & 리팩토링
+- [[UML]]
+- [코딩으로 학습하는 GoF의 디자인 패턴](https://github.com/KwangtaekJung/LearningByCoding-DesignPattern/wiki)
+- [코딩으로 학습하는 리팩토링]()
+
+
 ### Books  
 - [Java Programming 1/2](https://github.com/KwangtaekJung/book-java-programming-1/wiki)
 - [[Java Programming 2/2]]
