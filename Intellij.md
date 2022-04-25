@@ -1,10 +1,14 @@
+- [한글 깨짐 설정 방법](#한글-깨짐-설정-방법)
+- [Console 로그 색상 지정](#Console-로그-색상-지정)
+- [Intelij의 Project Structure](#Intelij의-Project-Structure)
+- [SQL Dialect와 Data Source 설정 방법](https://atoz-develop.tistory.com/entry/IntelliJ-SQL-Dialect%EC%99%80-Data-Source-%EC%84%A4%EC%A0%95-%EB%B0%A9%EB%B2%95)
+***
 
 #### IntelliJ의 Terminal에서 git commit 시 에디터가 vim으로 되어 있을 때 ESC 키가 Switch Focus to Editor 설정되어 있으면 insert mode 에서 빠져 나 올 수 없다.
 - Go to "Settings | Tools | Terminal" and click "Configure terminal keybindings".
 - Find "Plug-ins | Terminal | Switch Focus To Editor" action and change its keyboard shortcut (by default "Escape") via context menu.
 - Keybindings are IDE wide, so no need to change it for each project.
 
-m
 #### 한글 깨짐 설정 방법
 - Test에서 작성한 한글 함수 이름이 Run 탭에서 깨질 때  
   - Intellij Help > Edit Custom VM Options > -Dfile.encoding=UTF-8 추가  
