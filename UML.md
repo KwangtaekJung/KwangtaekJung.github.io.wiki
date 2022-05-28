@@ -1,6 +1,6 @@
 - [클래스 다이어그램 관계](https://earthkingman.tistory.com/118)
 - [UML:클래스 다이어그램과 소스코드 매핑](https://www.nextree.co.kr/p6753/)
   - aggregation, composition은 모두 association의 일종이다.
-  - aggregation, composition에서 말하는 Whole <-> Part 관계는 클래스 개념 상 상대적인 개념이다. 
+  - aggregation, composition에서 말하는 Whole <-> Part 관계는 클래스 성격 상 전체와 부분의 관계를 나타낸다. 반드시 Collections가 사용되는 것은 아니다.
     - 예를 들면 자동차 클래스 <-> 바퀴 클래스 처럼 개념적으로 포함 관계를 갖는다. (그래서 굳이 aggregation이 필요하냐는 이슈가 있었음.)
   - aggregation, composition의 차이는 라이프 사이클이다. composition은 라이프 사이클이 같다.
