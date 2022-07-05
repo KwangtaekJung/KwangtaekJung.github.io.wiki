@@ -32,3 +32,4 @@
 - [Spring JPA Batch Insert 과연 생각대로 동작할까?](https://jaehun2841.github.io/2020/11/22/2020-11-22-spring-data-jpa-batch-insert/#rewrite-%EC%98%B5%EC%85%98)
   - batch_size 설정 시 실제 DB 에 들어가는 쿼리는?? multi-row 형태로 합쳐지는것인가? 단순히 여러 행의 statement가 한꺼번에 수행되는 것인가?
 - [spring data jpa batch insert 정리](https://insanelysimple.tistory.com/303)
+- [Wrong orderBy dynamic path generation for SELECT DISTINCT JPA-Queries](https://github.com/querydsl/querydsl/issues/1150)
