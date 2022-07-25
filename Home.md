@@ -64,6 +64,10 @@
 - [코딩으로 학습하는 GoF의 디자인 패턴](https://github.com/KwangtaekJung/LearningByCoding-DesignPattern/wiki)
 - [코딩으로 학습하는 리팩토링]()
 
+### 쿠버네티스
+- [쉽게 배우는 쿠버네티스]
+- [그림으로 배우는 쿠버네티스](https://github.com/KwangtaekJung/inflearn-kubernetes-2/wiki)
+
 
 ### Books  
 - [Java Programming 1/2](https://github.com/KwangtaekJung/book-java-programming-1/wiki)
