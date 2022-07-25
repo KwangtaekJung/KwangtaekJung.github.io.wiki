@@ -65,7 +65,7 @@
 - [코딩으로 학습하는 리팩토링]()
 
 ### 쿠버네티스
-- [쉽게 배우는 쿠버네티스]
+- [쉽게 배우는 쿠버네티스](https://github.com/KwangtaekJung/inflearn-kubernetes-1/wiki)
 - [그림으로 배우는 쿠버네티스](https://github.com/KwangtaekJung/inflearn-kubernetes-2/wiki)
 
 
