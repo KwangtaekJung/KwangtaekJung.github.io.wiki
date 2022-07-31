@@ -3,7 +3,7 @@
 - 추 후 참고 시 빠른 이해를 위해 간결하되 깊이 있게 작성하도록 노력하자.
 - 인프런 강의를 기반으로 기반 지식 습득 후 상세하게 체계화 하기. 어떻게?? 책? 공식문서? 
 
-### Tools
+## Tools
 - [[Intellij]]  
 - [[git]]  
 - [[Gradle]]  
@@ -12,26 +12,26 @@
 - [[ELK Stack]]  
 - [[WSL]]
 
-### 기본개념
-- [[XSS]]  
-- [[Issue 기반 버전 관리 워크 플로우]]  
-- [[Regex]]  
-- [[Network]]
-- [[Database]]
-- [로깅시스템](https://bcho.tistory.com/1316)
+## 기본개념
+- Java 기본 개념
+  - [[Java] Pass By Value와 Pass By Reference의 차이 및 이해 (3/3)](https://mangkyu.tistory.com/107)
+- Spring 기본 개념
+  - [스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술](https://github.com/KwangtaekJung/inflearn-spring-boot-basic-by-kim/wiki)  
+  - [[Spring Boot Test]]
+  - [[Http Client]]
+  - [[스프링 데이터 JPA와 DB 설정]]
+  - [[스프링 데이터 JPA]]
+  - [[Transaction]]
+  - [[Logging]]
+- 기타
+  - [[XSS]]  
+  - [[Issue 기반 버전 관리 워크 플로우]]  
+  - [[Regex]]  
+  - [[Network]]
+  - [[Database]]
+  - [로깅시스템](https://bcho.tistory.com/1316)
 
-### Java 기본 개념
-- [[Java] Pass By Value와 Pass By Reference의 차이 및 이해 (3/3)](https://mangkyu.tistory.com/107)
-
-### Spring 기본 개념
-- [스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술](https://github.com/KwangtaekJung/inflearn-spring-boot-basic-by-kim/wiki)  
-- [[Spring Boot Test]]
-- [[Http Client]]
-- [[스프링 데이터 JPA와 DB 설정]]
-- [[스프링 데이터 JPA]]
-- [[Transaction]]
-- [[Logging]]
-
+## 강의
 ### 더 나은 자바 개발자를 위한 로드맵
 - [[더 자바, 코드를 조작하는 다양한 방법]]
 - [[더 자바, 애플리케이션을 테스트하는 다양한 방법]]
@@ -69,7 +69,7 @@
 - [그림으로 배우는 쿠버네티스](https://github.com/KwangtaekJung/inflearn-kubernetes-2/wiki)
 
 
-### Books  
+## Books  
 - [Java Programming 1/2](https://github.com/KwangtaekJung/book-java-programming-1/wiki)
 - [Java Programming 2/2](https://github.com/KwangtaekJung/book-java-programming-2/wiki)
 - [Modern Java In Action](https://github.com/KwangtaekJung/modern-java-in-action/wiki)
@@ -82,5 +82,5 @@
 
 
 
-### Toy Porject
+## Toy Porject
 - 언제쯤이면 진행할 수 있을까? ㅜ.ㅜ
