@@ -30,6 +30,7 @@
   - [[Network]]
   - [[Database]]
   - [로깅시스템](https://bcho.tistory.com/1316)
+  - [[UML]]
 
 ## 강의
 ### 더 나은 자바 개발자를 위한 로드맵
@@ -71,7 +72,6 @@
 - [Spring Cloud로 개발하는 마이크로서비스 애플리케이션(MSA)](https://github.com/KwangtaekJung/MSA-SpringCloud/wiki)
 
 ### 디자인 패턴 & 리팩토링
-- [[UML]]
 - [코딩으로 학습하는 GoF의 디자인 패턴](https://github.com/KwangtaekJung/LearningByCoding-DesignPattern/wiki)
 - [코딩으로 학습하는 리팩토링]()
 
