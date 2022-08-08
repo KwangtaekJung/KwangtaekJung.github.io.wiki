@@ -1,0 +1,2 @@
+- XSS: https://noirstar.tistory.com/266
+- SQL Injection: https://noirstar.tistory.com/264
