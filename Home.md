@@ -24,7 +24,6 @@
   - [[Transaction]]
   - [[Logging]]
 - 기타
-  - [[XSS]]  
   - [[Issue 기반 버전 관리 워크 플로우]]  
   - [[Regex]]  
   - [[Network]]
