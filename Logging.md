@@ -7,7 +7,7 @@
 - Logback을 이용하여 로깅을 수행하기 위해서 필요한 주요 설정요소로는 Logger, Appender, Encoder의 3가지가 있다.
 ```
 
-### [[스프링부트 (6)] Spring Boot 로그 설정(2) - DB로그(log4jdbc)](https://goddaehee.tistory.com/207)
+### [Spring Boot 로그 설정(2) - DB로그(log4jdbc)](https://goddaehee.tistory.com/207)
 
 ### [SLF4J란?](https://livenow14.tistory.com/63)
 ```
