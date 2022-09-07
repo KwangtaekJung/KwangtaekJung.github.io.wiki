@@ -6,15 +6,20 @@
 - spring-boot-starter-web 안에 spring-boot-starter-logging에 구현체가 있다.  
 - Logback을 이용하여 로깅을 수행하기 위해서 필요한 주요 설정요소로는 Logger, Appender, Encoder의 3가지가 있다.
 ```
+
+### [[스프링부트 (6)] Spring Boot 로그 설정(2) - DB로그(log4jdbc)](https://goddaehee.tistory.com/207)
+
 ### [SLF4J란?](https://livenow14.tistory.com/63)
 ```
 SLF4J(Simple Logging Facade for Java)는 이름에서 확인할 수 있듯이,  
 java.util.logging, logback 및 log4j와 같은 다양한 로깅 프레임 워크에 대한 
 추상화(인터페이스) 역할을 하는 라이브러리입니다.
 ```
+
 ### [[Spring boot] logstash에 로그를 보내자.](https://twowinsh87.github.io/etc/2019/05/30/etc-springboot-logbackAndLogstash/)
+
 ### [[ELK Stack 로그 수집 3/4] Spring Boot 로그 설정](https://hello-startup.tistory.com/4)
-### [[스프링부트 (6)] Spring Boot 로그 설정(2) - DB로그(log4jdbc)](https://goddaehee.tistory.com/207)
+
 ### [MSA 환경에서 Zipkin을 활용해 로그 트레이싱하기](https://engineering.linecorp.com/ko/blog/line-ads-msa-opentracing-zipkin/)
 ```
 MSA의 경우에는 각 서비스의 복잡도가 낮아지고 역할 분담이 용이하지만 클라이언트의 요청을 받았을 때 
