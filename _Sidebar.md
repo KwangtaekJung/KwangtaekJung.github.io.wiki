@@ -1,2 +1,2 @@
 **[Wiki Home](https://github.com/KwangtaekJung/KwangtaekJung.github.io/wiki)**  
-[[Home]]
+[Home](https://github.com/KwangtaekJung/KwangtaekJung.github.io/wiki/Logging)
