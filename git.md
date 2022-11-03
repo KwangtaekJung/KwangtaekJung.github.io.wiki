@@ -38,8 +38,8 @@ git stash store [-m|--message <message>] [-q|--quiet] <commit>
 - [git config/ committer / author](https://dololak.tistory.com/338)  
 - [git 자주 사용하는 명령어 옵션](https://dduruddung.tistory.com/entry/git-%EC%9E%90%EC%A3%BC%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%98%B5%EC%85%98-%EC%A0%95%EB%A6%AC)  
 - [Git push가 안되는 경우 (fatal:refusing to merge unrelatd histories)](https://gdtbgl93.tistory.com/63)
-- [[Git] Merge 이해하기 (Merge / Squash and Merge / Rebase and Merge)](https://im-developer.tistory.com/182)
+- [[Git] Merge 이해하기 (Merge / Squash and Merge / Rebase and Merge)](https://im-developer.tistory.com/182) => 이것 참고할 것
 - [GitHub의 Merge, Squash and Merge, Rebase and Merge 정확히 이해하기](https://meetup.toast.com/posts/122)
 - [git merge와 git rebase의 차이](https://codecamper.me/blog/41/)
-- [git stash 사용하기](https://postlude.github.io/2019/01/20/git-stash/) => 이거 참고할것!!
+- [git stash 사용하기](https://postlude.github.io/2019/01/20/git-stash/)
 - [Git remove untracked files](https://www.datree.io/resources/git-remove-untracked-files)
