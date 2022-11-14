@@ -1,0 +1,2 @@
+- 참고
+  - https://hudi.blog/http-method-idempotent/
