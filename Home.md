@@ -14,6 +14,8 @@
 - [[Vim]]
 
 ## 기본개념
+- HTTP 기본 개념
+  - [[HTTP Method 멱등성]]
 - Java 기본 개념
   - [[Java] Pass By Value와 Pass By Reference의 차이 및 이해 (3/3)](https://mangkyu.tistory.com/107)
 - Spring 기본 개념
