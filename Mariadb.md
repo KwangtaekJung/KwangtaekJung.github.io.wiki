@@ -3,7 +3,7 @@
     - 서비스로 등록되어 있지 않을 경우 수동으로 구동 하려면? mysql 데몬(mysqld.exe)을 수동으로 실행하면 될까?
   - DB 접속
     - 터미널 바로 가기 통해 접속: MySQL Client (MariaDB 10.6)
-    - CMD, PowerShell에서 수동으로 접속: C:\Program Files\MariaDB 10.6\bin\mysql.exe -u root -p
+    - CMD, PowerShell에서 수동으로 접속: C:\Program Files\MariaDB 10.6\bin\mysql.exe -uroot -p
   - 간단 사용법
     - [[MariaDB] MariaDB 관리 접속 및 간단 사용법](https://codemonkyu.tistory.com/entry/MariaDB-MariaDB-%EA%B4%80%EB%A6%AC-%EC%A0%91%EC%86%8D-%EB%B0%8F-%EA%B0%84%EB%8B%A8-%EC%82%AC%EC%9A%A9%EB%B2%95)
     - [[MariaDB] 관리 접속 및 간단한 SQL 사용하기](https://code-algo.tistory.com/13)
