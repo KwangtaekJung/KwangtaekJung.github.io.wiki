@@ -1,0 +1,4 @@
+- 설치 방법: https://reddb.tistory.com/102
+  - 서비스 구동 여부 확인 : services.msc에서 MariaDB 확인
+    - 서비스로 등록되어 있지 않을 경우 수동으로 구동 하려면? mysql 데몬(mysqld.exe)을 수동으로 실행하면 될까?
+  - DB 접속 : C:\Program Files\MariaDB 10.6\bin\mysql.exe -u root -p
