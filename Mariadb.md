@@ -4,3 +4,5 @@
   - DB 접속
     - 터미널 바로 가기 통해 접속: MySQL Client (MariaDB 10.6)
     - CMD, PowerShell에서 수동으로 접속: C:\Program Files\MariaDB 10.6\bin\mysql.exe -u root -p
+  - 간단 사용법
+    - https://codemonkyu.tistory.com/entry/MariaDB-MariaDB-%EA%B4%80%EB%A6%AC-%EC%A0%91%EC%86%8D-%EB%B0%8F-%EA%B0%84%EB%8B%A8-%EC%82%AC%EC%9A%A9%EB%B2%95
