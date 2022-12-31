@@ -12,7 +12,7 @@
 - [[ELK Stack]]  
 - [[WSL]]
 - [[Vim]]
-- [[Database]]
+- [[Mariadb]]
 
 ## 기본개념
 - HTTP 기본 개념
