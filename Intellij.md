@@ -19,7 +19,8 @@
 - 
 
 #### Console 로그 색상 지정
-- Run/Debug Configurations > VM options : -Dspring.output.ansi.enabled=ALWAYS
+- 방법1) Run/Debug Configurations > VM options : -Dspring.output.ansi.enabled=ALWAYS
+- 방법2) Spring Boot를 사용한다고 했을 때: applicatino.properties에 spring.output.ansi.enabled=ALWAYS 추가
 
 #### 디버그 모드에서 H2 Console 멈춤 현상
 - 중단점 설정이 All로 되어 있을 경우 VM 전체가 멈추므로 H2 Console도 멈춘다.
