@@ -20,6 +20,7 @@
 - Java 기본 개념
   - [[Java] Pass By Value와 Pass By Reference의 차이 및 이해 (3/3)](https://mangkyu.tistory.com/107)
   - [[비동기 프로그래밍]]
+  - [[VM Parameters vs Program Parameters]]
 - Spring 기본 개념
   - [[Spring Boot Test]]
   - [[Http Client]]
