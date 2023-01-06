@@ -1,11 +1,15 @@
 ### [Spring Boot 로그 설정(1) - Logback](https://goddaehee.tistory.com/206)
-```
-- 자바 오픈소스 로깅 프레임워크,  SLF4J의 구현체  
-- 스프링 부트의 기본으로 설정되어 있어서 사용시 별도로 라이브러리를 추가하지 않아도 된다.  
-- log4j 등과 성능을 비교했을 때에도 logback이 더 훌륭한 성능을 보여준다.
-- spring-boot-starter-web 안에 spring-boot-starter-logging에 구현체가 있다.  
-- Logback을 이용하여 로깅을 수행하기 위해서 필요한 주요 설정요소로는 Logger, Appender, Encoder의 3가지가 있다.
-```
+- Spring Boot는 SLF4J를 지원하고 SLF4J의 구현체로 기본적으로 Logbac을 채택하고 있다.
+- 따라서 별도 설정 없이도 `Logger logger = LoggerFactory.getLogger(Application.class);` 이런 형태로 로그 사용 가능하다.
+- 더 편하게 사용하기 위해서 Lombok 의존성을 추가하고 @Slf4j 애노테이션만 붙이면 된다.
+- Logback
+  ```
+  - 자바 오픈소스 로깅 프레임워크,  SLF4J의 구현체  
+  - 스프링 부트의 기본으로 설정되어 있어서 사용 시 별도로 라이브러리를 추가하지 않아도 된다.  
+  - log4j 등과 성능을 비교했을 때에도 logback이 더 훌륭한 성능을 보여준다.
+  - spring-boot-starter-web 안에 spring-boot-starter-logging에 구현체가 있다.  
+  - Logback을 이용하여 로깅을 수행하기 위해서 필요한 주요 설정 요소로는 Logger, Appender, Encoder의 3가지가 있다.
+  ```
 
 ### [Spring Boot 로그 설정(2) - DB로그(log4jdbc)](https://goddaehee.tistory.com/207)
 
