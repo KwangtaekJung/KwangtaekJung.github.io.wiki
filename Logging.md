@@ -14,6 +14,7 @@
   - [[스프링부트 (5)] Spring Boot Log 설정(1) - Logback](https://goddaehee.tistory.com/206)
 
 ## [Spring Boot 로그 설정(2) - DB로그(log4jdbc)](https://goddaehee.tistory.com/207)
+- [log4jdbc2를 사용해 쿼리 로그 설정하기](https://frozenpond.tistory.com/86)
 
 ## [SLF4J란?](https://livenow14.tistory.com/63)
   ```
