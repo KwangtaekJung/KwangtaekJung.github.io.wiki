@@ -10,3 +10,5 @@
 - 테스트 격리: https://velog.io/@ljinsk3/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%A9%EB%A6%ACTest-Isolation
 
 - [테스트 더블](https://brunch.co.kr/@tilltue/55)
+
+- [[WireMock]]
