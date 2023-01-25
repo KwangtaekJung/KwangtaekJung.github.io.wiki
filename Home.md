@@ -96,10 +96,10 @@
 - [배워서 바로쓰는 스프링 프레임 워크]
 - [마이크로 서비스 패턴]
 - [토비의 스프링 3.1 Vol.2 스프링의 기술과 선택]
-- [스프링 부트와 AWS로 혼자 구현하는 웹 서비스](https://github.com/KwangtaekJung/book-springboot-aws-webservice/wiki)
+- [스프링 부트와 AWS로 혼자 구현하는 웹 서비스](https://github.com/KwangtaekJung/book-springboot-aws-webservice/wiki) `To Do`
 - [데이터 중심 애플리케이션 설계]
-- [스프링 배치 완벽 가이드](https://github.com/KwangtaekJung/book-spring-batch/wiki)
-
+- [스프링 배치 완벽 가이드](https://github.com/KwangtaekJung/book-spring-batch/wiki) `InProgress`
+- [파이썬 주식 자동 매매 시스템]
 
 ## Toy Porject
 - 언제쯤이면 진행할 수 있을까? ㅜ.ㅜ
