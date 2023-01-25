@@ -101,7 +101,7 @@
 - [스프링 부트와 AWS로 혼자 구현하는 웹 서비스](https://github.com/KwangtaekJung/book-springboot-aws-webservice/wiki) `To Do`
 - [데이터 중심 애플리케이션 설계]
 - [스프링 배치 완벽 가이드](https://github.com/KwangtaekJung/book-spring-batch/wiki) `InProgress`
-- [파이썬 주식 자동 매매 시스템]
+- [파이썬 주식 자동 매매 시스템](https://github.com/KwangtaekJung/book-python-auto-trading-system/wiki) `InProgress`
 
 ## Toy Porject
 - 언제쯤이면 진행할 수 있을까? ㅜ.ㅜ
