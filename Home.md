@@ -29,6 +29,8 @@
   - [[Transaction]]
   - [[Logging]]
   - Spring Boot Reference Documentation > “How-to” Guides > 9. Database initialization : https://docs.spring.io/spring-boot/docs/current/reference/html/howto.html#howto.data-initialization
+- Python
+  - [anaconda 64bit 환경에서 32bit 가상 환경 만들기](https://kka3seb.tistory.com/489)
 - 기타
   - [[Issue 기반 버전 관리 워크 플로우]]  
   - [[Regex]]  
