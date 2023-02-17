@@ -43,3 +43,4 @@ git stash store [-m|--message <message>] [-q|--quiet] <commit>
 - [git merge와 git rebase의 차이](https://codecamper.me/blog/41/)
 - [git stash 사용하기](https://postlude.github.io/2019/01/20/git-stash/)
 - [Git remove untracked files](https://www.datree.io/resources/git-remove-untracked-files)
+- [main의 변경 사항 적용시키기](https://doing7.tistory.com/7)
