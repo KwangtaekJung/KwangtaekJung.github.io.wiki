@@ -13,6 +13,7 @@
 - [[WSL]]
 - [[Vim]]
 - [[Mariadb]]
+- [[Jenkins]]
 
 ## 기본개념
 - HTTP 기본 개념
