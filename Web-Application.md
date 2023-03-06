@@ -19,3 +19,7 @@
   - 참고
     - https://ninjaggobugi.tistory.com/9
     - https://selosele.github.io/2020/11/23/nodejs-create-webserver/
+
+- Vue.js
+  - ....
+  - [[Vue] 웹서버 배포하기 1](https://jay-ji.tistory.com/57)
