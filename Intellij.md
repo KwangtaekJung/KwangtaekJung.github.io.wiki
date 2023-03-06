@@ -1,5 +1,8 @@
+- [Usage 보기 설정](#Usage-보기-설정)
+- [Terminal에서 insert mode 빠져 나오는 방법](#Terminal에서-insert-mode-빠져-나오는-방법)
 - [한글 깨짐 설정 방법](#한글-깨짐-설정-방법)
 - [Console 로그 색상 지정](#Console-로그-색상-지정)
+- [디버그 모드에서 H2 Console 멈춤 현상](#디버그-모드에서-H2-Console-멈춤-현상)
 - [Intelij의 Project Structure](#Intelij의-Project-Structure)
 - [SQL Dialect와 Data Source 설정 방법](https://atoz-develop.tistory.com/entry/IntelliJ-SQL-Dialect%EC%99%80-Data-Source-%EC%84%A4%EC%A0%95-%EB%B0%A9%EB%B2%95)
 
@@ -8,7 +11,8 @@
 #### Usage 보기 설정
 - Settings > Inlay Hints > Java > Code vision > Usages 
 
-#### IntelliJ의 Terminal에서 git commit 시 에디터가 vim으로 되어 있을 때 ESC 키가 Switch Focus to Editor 설정되어 있으면 insert mode 에서 빠져 나 올 수 없다.
+#### Terminal에서 insert mode 빠져 나오는 방법
+- IntelliJ의 Terminal에서 git commit 시 에디터가 vim으로 되어 있을 때 ESC 키가 Switch Focus to Editor 설정되어 있으면 insert mode 에서 빠져 나 올 수 없다.
 - Go to "Settings | Tools | Terminal" and click "Configure terminal keybindings".
 - Find "Plug-ins | Terminal | Switch Focus To Editor" action and change its keyboard shortcut (by default "Escape") via context menu.
 - Keybindings are IDE wide, so no need to change it for each project.
