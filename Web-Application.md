@@ -1,0 +1,21 @@
+- Web Server
+  - Apache HTTP Server
+  - IIS
+  - NGINX
+  - Express on Node.js
+- WAS (Web Application Server)
+  - Tomcat
+
+- Node.js
+  - Chrome V8 JavaScript 엔진으로 빌드된 JavaSCript Runtime 이다.
+  - JavaScript를 서버 사이드에서도 실행할 수 있도록 만든 JavaScript 실행기이다.
+  - 내장 HTTP 서버 라이브러리를 포함하고 있어 웹 서버에서 아파치 등의 별도 소프트웨어 없이 동작하는 것이 가능하다.
+  - 참고
+    - https://hanamon.kr/nodejs-%EA%B0%9C%EB%85%90-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0/
+- Express
+  - 웹 및 모바일 애플리케이션을 위한 일련의 강력한 기능을 제공하는 간결하고 유연한 Node.js 웹 애플리케이션 프레임워크이다.
+  - 사실 상 Node.js의 표준 웹 서버 프레임워크로로 불린다.
+  - Http 모듈을 내장하고 있어 별도의 웹 서버가 없이도 구동 가능하지만, Node.js는 기본적으로 정적 파일을 읽을 수 없는 등 http 모듈만으로 웹서버를 구현하는 건 한계가 있다.
+  - 참고
+    - https://ninjaggobugi.tistory.com/9
+    - https://selosele.github.io/2020/11/23/nodejs-create-webserver/
