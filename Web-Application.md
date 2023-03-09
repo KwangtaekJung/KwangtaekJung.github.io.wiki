@@ -17,6 +17,10 @@
   - Vue CLI는 웹팩 기반의 Vue 공식 툴체인이다.
   - npm install -g @vue/cli
   - vue create [vueProjectName]
+- Dynamic Web Project + Vue CDN
+  - CDN에서 Vue를 사용하는 형태
+  - 스크립트 태그를 통해 CDN에서 직접 Vue를 사용할 수 있다.
+  - `<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>`
 
 ***
 
