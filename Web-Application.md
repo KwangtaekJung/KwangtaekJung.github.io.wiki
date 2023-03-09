@@ -1,3 +1,11 @@
+### Web Application 개발 환경 구성
+- Intellij Community Edition
+  - Community Edition에서는 Dynamic Web Application 프로젝트를 생성하는 Template를 제공하지 않는다.
+  - maven-archetype-webapp 으로 simple web application 구조를 만들고 Smart Tomcat를 통해 Tomcat과 연동하는 형태로 개발 환경을 구성하자.
+    - [[IntelliJ] 웹 프로젝트(Dynamic Web Project) 생성 및 톰캣(Tomcat) 연동](https://tychejin.tistory.com/330)
+    - [intelliJ Dynamic Web Project 만들기](https://kimtongting.tistory.com/entry/intelliJ-Dynamic-Web-Project-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+    - [Intellij IDEA Community Edition에서 Tomcat 사용하기](https://velog.io/@youjung/Intellij-IDEA-Community-Edition%EC%97%90%EC%84%9C-Tomcat-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
+### 기본 개념
 - Web Server
   - Apache HTTP Server
   - IIS
