@@ -5,7 +5,9 @@
   - Express on Node.js
 - WAS (Web Application Server)
   - Tomcat
-
+    - 웹 서버와 연동하여 실행할 수 있는 자바 환경을 제공하여 자바서버 페이지(JSP)와 자바 서블릿이 실행할 수 있는 환경을 제공한다.
+    - 톰캣은 관리툴을 통해 설정을 변경할 수 있지만, XML 파일을 편집하여 설정할 수도 있다. 
+    - 그리고, 톰캣은 HTTP 서버도 자체 내장하기도 한다.
 - Node.js
   - Chrome V8 JavaScript 엔진으로 빌드된 JavaSCript Runtime 이다.
   - JavaScript를 서버 사이드에서도 실행할 수 있도록 만든 JavaScript 실행기이다.
