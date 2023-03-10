@@ -33,6 +33,7 @@
   - [[Transaction]]
   - [[Logging]]
   - Spring Boot Reference Documentation > “How-to” Guides > 9. Database initialization : https://docs.spring.io/spring-boot/docs/current/reference/html/howto.html#howto.data-initialization
+  - [Terminal로 Spring boot 다루기](https://blog.hyunsub.kim/Spring/Spring-with-Terminal/)
 - Python
   - [anaconda 64bit 환경에서 32bit 가상 환경 만들기](https://kka3seb.tistory.com/489)
 - 기타
