@@ -36,6 +36,8 @@
   - [Terminal로 Spring boot 다루기](https://blog.hyunsub.kim/Spring/Spring-with-Terminal/)
 - Python
   - [anaconda 64bit 환경에서 32bit 가상 환경 만들기](https://kka3seb.tistory.com/489)
+- Vue
+  - [vue-cli를 통해 Vue 프로젝트를 생성하고, 생성된 프로젝트의 디렉토리 구조와 npm start의 실행 순서](https://beomy.tistory.com/40)
 - 기타
   - [[Issue 기반 버전 관리 워크 플로우]]  
   - [[Regex]]  
