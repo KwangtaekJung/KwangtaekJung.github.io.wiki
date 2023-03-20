@@ -21,6 +21,7 @@
 ## 기본개념
 - Network 기본 개념
   - [[HTTP Method 멱등성]]
+  - [SSL 인증서 구조 이해하기](https://m.blog.naver.com/alice_k106/221468341565)
   - [TLS/SSL Handshake](https://steady-coding.tistory.com/512)
 - Java 기본 개념
   - [[Java] Pass By Value와 Pass By Reference의 차이 및 이해 (3/3)](https://mangkyu.tistory.com/107)
