@@ -1,3 +1,6 @@
+#### Spring Boot 실행하기
+- Intellij의 Spring Boot Run Configuration 으로 실행한다.
+- Intellij의 Gradle PlugIn에서 bootrun으로 실행한다. -> Gradle Run Configuration 이 자동 생성된다. -> 이 후에는 Gradle Run Configuration을 사용하면 된다.
 
 #### Usage 보기 설정
 - Settings > Inlay Hints > Java > Code vision > Usages 
