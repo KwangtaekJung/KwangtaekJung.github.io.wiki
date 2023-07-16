@@ -97,7 +97,7 @@
 - [그림으로 배우는 쿠버네티스](https://github.com/KwangtaekJung/inflearn-kubernetes-2/wiki)
 
 ## Spring Batch
-- [스프링 배치 - Spring Boot 기반으로 개발하는 Spring Batch]
+- [스프링 배치 - Spring Boot 기반으로 개발하는 Spring Batch](https://github.com/KwangtaekJung/inflearn_spring_batch/wiki)
 
 ## Books  
 - [Java Programming 1/2](https://github.com/KwangtaekJung/book-java-programming-1/wiki)
