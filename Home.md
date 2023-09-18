@@ -53,7 +53,7 @@
 ## 강의
 ### 더 나은 자바 개발자를 위한 로드맵
 - [[더 자바, 코드를 조작하는 다양한 방법]]
-- [더 자바, 애플리케이션을 테스트하는 다양한 방법](https://github.com/KwangtaekJung/inflearn_junit_test/wiki)
+- [더 자바, 애플리케이션을 테스트하는 다양한 방법](https://github.com/KwangtaekJung/inflearn_junit_test/wiki) `=>kt79.jung@samsung.com`
 - [[더 자바, Java8]]
 
 ### 마이크로소프트 개발자가 알려주는 자바 스프링(Spring) 완전 정복 로드맵  
@@ -81,7 +81,7 @@
 - [스프링 MVC 1편 - 백엔드 웹 개발 핵심 기술]
 - [스프링 MVC 2편 - 백엔드 웹 개발 활용 기술]
 - [스프링 DB 1편 - 데이터 접근 핵심 원리](https://github.com/KwangtaekJung/inflearn-spring-db-1/wiki)
-- [스프링 DB 2편 - 데이터 접근 활용 기술]
+- [[스프링 DB 2편 - 데이터 접근 활용 기술]]
 - [스프링 핵심 원리 - 고급편]
 - 실전! 스프링 부트(출시 예정)
 
