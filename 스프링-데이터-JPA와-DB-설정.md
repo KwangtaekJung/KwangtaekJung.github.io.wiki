@@ -1,3 +1,23 @@
+### 1. Embedded Mode
+- H2 의존성 추가
+- implementation scope ??
+- datasource 설정:
+  - spring.datasource.url=jdbc:h2:~/XXXX
+  - spring.datasource.username: sa
+  - spring.datasource.password: 
+### 2. In-Memory Mode
+- H2 의존성 추가
+- implementation scope ??
+- datasource 미 설정
+  - datasource 설정도 가능??
+    - spring.datasource.url=jdbc:h2:mem:test
+### 3. Server Mode
+- H2 의존성 추가
+- implementation scope ??
+- datasource 설정: 
+  - spring.datasource.url: jdbc:h2:tcp://localhost/~/XXXX
+
+
 ### Data 'mem:testdb' not found 오류 해결 방법
 - application.yml에 spring.datasource 설정 추가
 - mvn or gradle에 spring-boot-starter-data-jpa 설정 추가
