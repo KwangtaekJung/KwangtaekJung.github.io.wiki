@@ -83,7 +83,7 @@
 - [스프링 DB 1편 - 데이터 접근 핵심 원리](https://github.com/KwangtaekJung/inflearn-spring-db-1/wiki)
 - [[스프링 DB 2편 - 데이터 접근 활용 기술]]
 - [스프링 핵심 원리 - 고급편]
-- 실전! 스프링 부트(출시 예정)
+- [스프링 부트 - 핵심 원리와 활용]
 
 ### Spring Boot & Spring Cloud 마이크로서비스 애플리케이션 개발 (MSA)
 - [Spring Boot를 이용한 RESTful Web Services 개발](https://github.com/KwangtaekJung/inflearn-SpringBoot-RESTful-WebServices/wiki)
