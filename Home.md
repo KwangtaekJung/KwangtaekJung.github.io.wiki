@@ -101,7 +101,7 @@
 - [스프링 배치 - Spring Boot 기반으로 개발하는 Spring Batch](https://github.com/KwangtaekJung/inflearn_spring_batch/wiki) `=> kt79.jung@samsung.com`
 
 ### 기타 강의
-- [[Spring Boot Actuator]]
+- [Spring Boot Actuator](https://github.com/KwangtaekJung/inflarn_spring_boot_actuator/wiki)
 
 
 ## Books  
