@@ -52,17 +52,17 @@
 
 ## 강의
 ### 더 나은 자바 개발자를 위한 로드맵
-- [[더 자바, 코드를 조작하는 다양한 방법]]
+- [[더 자바, 코드를 조작하는 다양한 방법]] `=> kt79.jung@gmail.com`
 - [더 자바, 애플리케이션을 테스트하는 다양한 방법](https://github.com/KwangtaekJung/inflearn_junit_test/wiki) `=>kt79.jung@samsung.com`
-- [[더 자바, Java8]]
+- [[더 자바, Java8]] `=> kt79.jung@gmail.com`
 
 ### 마이크로소프트 개발자가 알려주는 자바 스프링(Spring) 완전 정복 로드맵  
 - [[예제로 배우는 스프링 입문]]  
-- [스프링 프레임워크 핵심 기술](https://github.com/KwangtaekJung/inflearn-spring-framework-essential/wiki)  
-- [스프링 부트 개념과 활용](https://github.com/KwangtaekJung/inflearn-spring-boot-basic-by-baik/wiki) <-- TO DO   
+- [스프링 프레임워크 핵심 기술](https://github.com/KwangtaekJung/inflearn-spring-framework-essential/wiki) `=> kt79.jung@gmail.com`
+- [스프링 부트 개념과 활용](https://github.com/KwangtaekJung/inflearn-spring-boot-basic-by-baik/wiki) `=> kt79.jung@gmail.com`  
 - [[스프링 부트 업데이트]]  `=> superwisdom`
 - [스프링 데이터 JPA](https://github.com/KwangtaekJung/inflearn-spring-data-jpa-keesun/wiki) `=> kt79jung@naver.com`
-- [스프링 웹 MVC](https://github.com/KwangtaekJung/inflearn-spring-web-mvc/wiki)  
+- [스프링 웹 MVC](https://github.com/KwangtaekJung/inflearn-spring-web-mvc/wiki)  `=> kt79.jung@gmail.com`
 - [스프링 기반 REST API 개발](https://github.com/KwangtaekJung/inflearn-spring-rest-api/wiki) `=> kt79jung@naver.com`
 - [스프링 시큐리티](https://github.com/KwangtaekJung/inflearn-spring-security/wiki)  - superwisdom
 - [[스프링과 JPA 기반 웹 애플리케이션 개발]]  
@@ -86,22 +86,22 @@
 - [실전! Querydsl](https://github.com/KwangtaekJung/inflearn-querydsl/wiki)  `=> sw00.choi`
 
 ### Spring Boot & Spring Cloud 마이크로서비스 애플리케이션 개발 (MSA)
-- [Spring Boot를 이용한 RESTful Web Services 개발](https://github.com/KwangtaekJung/inflearn-SpringBoot-RESTful-WebServices/wiki)
-- [Spring Cloud로 개발하는 마이크로서비스 애플리케이션(MSA)](https://github.com/KwangtaekJung/MSA-SpringCloud/wiki)
+- [Spring Boot를 이용한 RESTful Web Services 개발](https://github.com/KwangtaekJung/inflearn-SpringBoot-RESTful-WebServices/wiki) `=> kt79.jung@gmail.com`
+- [Spring Cloud로 개발하는 마이크로서비스 애플리케이션(MSA)](https://github.com/KwangtaekJung/MSA-SpringCloud/wiki)   `=> kt79.jung@gmail.com`
 
 ### 디자인 패턴 & 리팩토링
-- [코딩으로 학습하는 GoF의 디자인 패턴](https://github.com/KwangtaekJung/LearningByCoding-DesignPattern/wiki)
-- [코딩으로 학습하는 리팩토링]()
+- [코딩으로 학습하는 GoF의 디자인 패턴](https://github.com/KwangtaekJung/LearningByCoding-DesignPattern/wiki) `=> kt79.jung@gmail.com`
+- [코딩으로 학습하는 리팩토링]() `=> kt79.jung@gmail.com`
 
 ### 쿠버네티스
-- [쉽게 배우는 쿠버네티스](https://github.com/KwangtaekJung/inflearn-kubernetes-1/wiki)
-- [그림으로 배우는 쿠버네티스](https://github.com/KwangtaekJung/inflearn-kubernetes-2/wiki)
+- [쉽게 배우는 쿠버네티스](https://github.com/KwangtaekJung/inflearn-kubernetes-1/wiki) `=> kt79.jung@gmail.com`
+- [그림으로 배우는 쿠버네티스](https://github.com/KwangtaekJung/inflearn-kubernetes-2/wiki) `=> kt79.jung@gmail.com`
 
 ### Spring Batch
 - [스프링 배치 - Spring Boot 기반으로 개발하는 Spring Batch](https://github.com/KwangtaekJung/inflearn_spring_batch/wiki) `=> kt79.jung@samsung.com`
 
 ### 기타 강의
-- [Spring Boot Actuator](https://github.com/KwangtaekJung/inflarn_spring_boot_actuator/wiki)
+- [Spring Boot Actuator](https://github.com/KwangtaekJung/inflarn_spring_boot_actuator/wiki) '-> 무료`
 
 
 ## Books  
