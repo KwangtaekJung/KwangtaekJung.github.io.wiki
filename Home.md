@@ -57,7 +57,7 @@
 - [[더 자바, Java8]] `=> kt79.jung@gmail.com`
 
 ### 마이크로소프트 개발자가 알려주는 자바 스프링(Spring) 완전 정복 로드맵  
-- [[예제로 배우는 스프링 입문]]  
+- [[예제로 배우는 스프링 입문]]  `-> 무료`
 - [스프링 프레임워크 핵심 기술](https://github.com/KwangtaekJung/inflearn-spring-framework-essential/wiki) `=> kt79.jung@gmail.com`
 - [스프링 부트 개념과 활용](https://github.com/KwangtaekJung/inflearn-spring-boot-basic-by-baik/wiki) `=> kt79.jung@gmail.com`  
 - [[스프링 부트 업데이트]]  `=> superwisdom`
