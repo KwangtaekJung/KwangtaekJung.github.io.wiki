@@ -73,8 +73,8 @@
 - [모든 개발자를 위한 HTTP 웹 기본 지식] `=> dearsangok`
 - [스프링 MVC 1편 - 백엔드 웹 개발 핵심 기술] `=> dearsangok`
 - [스프링 MVC 2편 - 백엔드 웹 개발 활용 기술] `=> dearsangok`
-- [스프링 DB 1편 - 데이터 접근 핵심 원리](https://github.com/KwangtaekJung/inflearn-spring-db-1/wiki)
-- [[스프링 DB 2편 - 데이터 접근 활용 기술]]
+- [스프링 DB 1편 - 데이터 접근 핵심 원리](https://github.com/KwangtaekJung/inflearn-spring-db-1/wiki) `=> kt79.jung@gmail.com`
+- [[스프링 DB 2편 - 데이터 접근 활용 기술]] `=> kt79.jung@gmail.com`
 - [스프링 핵심 원리 - 고급편]
 - [스프링 부트 - 핵심 원리와 활용]
 
