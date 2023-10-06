@@ -1,4 +1,5 @@
 ### 1. Embedded Mode
+- WEB 의존성 추가 (추가하지 않으면 h2 console 접속 불가)
 - H2 의존성 추가
 - implementation scope ??
 - datasource 설정:
