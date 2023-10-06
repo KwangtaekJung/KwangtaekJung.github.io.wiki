@@ -60,11 +60,11 @@
 - [[예제로 배우는 스프링 입문]]  `-> 무료`
 - [스프링 프레임워크 핵심 기술](https://github.com/KwangtaekJung/inflearn-spring-framework-essential/wiki) `=> kt79.jung@gmail.com`
 - [스프링 부트 개념과 활용](https://github.com/KwangtaekJung/inflearn-spring-boot-basic-by-baik/wiki) `=> kt79.jung@gmail.com`  
-- [[스프링 부트 업데이트]]  `=> superwisdom`
+- [[스프링 부트 업데이트]] 
 - [스프링 데이터 JPA](https://github.com/KwangtaekJung/inflearn-spring-data-jpa-keesun/wiki) `=> kt79jung@naver.com`
 - [스프링 웹 MVC](https://github.com/KwangtaekJung/inflearn-spring-web-mvc/wiki)  `=> kt79.jung@gmail.com`
 - [스프링 기반 REST API 개발](https://github.com/KwangtaekJung/inflearn-spring-rest-api/wiki) `=> kt79jung@naver.com`
-- [스프링 시큐리티](https://github.com/KwangtaekJung/inflearn-spring-security/wiki)  - superwisdom
+- [스프링 시큐리티](https://github.com/KwangtaekJung/inflearn-spring-security/wiki)
 - [[스프링과 JPA 기반 웹 애플리케이션 개발]]  
 
 ### 김영한의 스프링 완전 정복
@@ -82,7 +82,7 @@
 - [[자바 ORM 표준 JPA 프로그래밍 - 기본편]]
 - [실전! 스프링 부트와 JPA 활용1 - 웹 애플리케이션 개발](https://github.com/KwangtaekJung/inflearn-spring-jpa-1/wiki) <--내용 재정리 필요 - yooready@n   
 - [[실전! 스프링 부트와 JPA 활용2 - API 개발과 성능 최적화]]  - hajintowin
-- [실전! 스프링 데이터 JPA](https://github.com/KwangtaekJung/inflearn-spring-data-jpa/wiki) `=> superwisdom`
+- [실전! 스프링 데이터 JPA](https://github.com/KwangtaekJung/inflearn-spring-data-jpa/wiki)
 - [실전! Querydsl](https://github.com/KwangtaekJung/inflearn-querydsl/wiki)  `=> sw00.choi`
 
 ### Spring Boot & Spring Cloud 마이크로서비스 애플리케이션 개발 (MSA)
