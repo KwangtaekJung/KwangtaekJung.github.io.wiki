@@ -1,3 +1,8 @@
+- Spring Boot, H2 Database 외부 접속하기: https://dico.me/java/articles/241/ko
+- [Spring] H2 Database: https://sg-choi.tistory.com/531
+
+***
+
 ### 1. Embedded Mode
 - WEB 의존성 추가 (추가하지 않으면 h2 console 접속 불가)
 - H2 의존성 추가
