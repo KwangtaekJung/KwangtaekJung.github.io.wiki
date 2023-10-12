@@ -40,11 +40,28 @@
 ## 섹션 1. IntelliJ IDEA Community의 시작
 6강 ∙ 49분
 - IntelliJ IDEA 살펴보기
+  - Project => Project 별로 새로운 Window로 구동 된다.
+  - Module
+  - Facet
+  - Library
+  - SDK
+  - Path variable
 - IntelliJ IDEA에서 자바 프로젝트 생성하기
 - IntelliJ IDEA 설정 및 간략한 사용 방법 소개
+  - Maven 은 내장된 것 말고 설치한 것으로 사용하자. (어느 것을 사용해도 관계는 없음.)
+  - Build는 Intellij 내장 방식을 이용하자.
 - Maven을 이용한 웹 프로젝트 생성하기
+  - Maven Web Project 생성
+  - Maven Archetype 이용한다. => org.apache.maven.archetypes:maven-archetype-webapp
 - Maven 빌드 소개
+  - clean
+  - compile
+  - package : war 파일로 패키
+  - install : repository에 결과물을 복사해 놓는다.
 - IntelliJ IDEA에 플러그인 설치하기 - Smart Tomcat
+  - Ultimate 버전에서는 플러그인 설치 불필요
+  - Smart Tomcat Plug in 설치
+  - Run/Debug Configuration에서 Smart Tomcat 타입의 Configuration 생성한다.
 
 ## 섹션 2. 첫번째 Servlet과 JSP 생성하기
 4강 ∙ 25분
