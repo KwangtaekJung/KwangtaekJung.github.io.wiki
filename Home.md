@@ -86,8 +86,11 @@
 - [실전! Querydsl](https://github.com/KwangtaekJung/inflearn-querydsl/wiki)  `=> sw00.choi`
 
 ### Spring Boot & Spring Cloud 마이크로서비스 애플리케이션 개발 (MSA)
+- [[개정판] 웹 애플리케이션 개발을 위한 IntelliJ IDEA 설정] `-> 무료`
+- [멀티OS 사용을 위한 가상화 환경 구축 가이드 (Docker + Kubernetes)] `-> 무료`
 - [Spring Boot를 이용한 RESTful Web Services 개발](https://github.com/KwangtaekJung/inflearn-SpringBoot-RESTful-WebServices/wiki) `=> kt79.jung@gmail.com`
 - [Spring Cloud로 개발하는 마이크로서비스 애플리케이션(MSA)](https://github.com/KwangtaekJung/MSA-SpringCloud/wiki)   `=> kt79.jung@gmail.com`
+- [Jenkins를 이용한 CI/CD Pipeline 구축]
 
 ### 디자인 패턴 & 리팩토링
 - [코딩으로 학습하는 GoF의 디자인 패턴](https://github.com/KwangtaekJung/LearningByCoding-DesignPattern/wiki) `=> kt79.jung@gmail.com`
