@@ -62,6 +62,10 @@
   - Ultimate 버전에서는 플러그인 설치 불필요
   - Smart Tomcat Plug in 설치
   - Run/Debug Configuration에서 Smart Tomcat 타입의 Configuration 생성한다.
+    - Tomcat Server
+    - Deployment directory
+    - Use classpath of module
+    - Context path
 
 ## 섹션 2. 첫번째 Servlet과 JSP 생성하기
 4강 ∙ 25분
