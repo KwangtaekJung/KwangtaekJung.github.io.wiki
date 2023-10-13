@@ -77,11 +77,30 @@
 ## 섹션 3. 웹 애플리케이션을 위한 개발 환경 및 운영 환경의 이해
 3강 ∙ 28분
 - 서버 개발/운영 환경 소개
+  - Local
+  - Dev
+  - Integration
+  - QA (품질 검증 단계, Test, UAT라고도 함)
+  - Staging
+  - Production
 - Maven 빌드와 Tomcat Server에 배포하기
+  - mvn clean compile package
+  - 패키징된 war 파일을 Tomcat Server의 webapps 폴더 복사
+  - Tomcat 기동: %TOMCAT_HOME%\bin\startup.bat
+  - Tomcat Server Manager 이용하기
+    - Tomcat Server Shutdown (shutdown.bat)
+    - %TOMCAT_HOME%\conf\tomcat-user.xml 수정 (role 활성화 및 user 등록)
+    - Tomcat Server 구동 (startup.bat)
+    - localhost:8080/manager 접속
 - 실습) 샘플 웹 애플리케이션 배포하기
 
 ## 섹션 4. Spring Boot를 이용한 웹 애플리케이션 개발
 3강 ∙ 16분
 - Spring Boot 소개
+  - Java Application을 쉽게 개발할 수 있도록 지원하는 경량프레임워크
+    - Stand-alone, Enterprise Applicastion 개발 가능
+    - Embed Tomcat, Jetty, Undertow
+    - spring-boot-starter 제공 (간단한 설정)
+    - 다양한 라이브러리 (3rd party libraries)
 - Spring Boot를 이용한 웹 애플리케이션 생성하기
 - 강의를 마치며
