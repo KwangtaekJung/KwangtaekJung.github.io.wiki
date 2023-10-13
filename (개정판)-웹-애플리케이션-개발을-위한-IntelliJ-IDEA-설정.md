@@ -103,4 +103,5 @@
     - spring-boot-starter 제공 (간단한 설정)
     - 다양한 라이브러리 (3rd party libraries)
 - Spring Boot를 이용한 웹 애플리케이션 생성하기
+  - mvn spring-boot:run
 - 강의를 마치며
