@@ -60,7 +60,7 @@
 - [[예제로 배우는 스프링 입문]]  `-> 무료`
 - [스프링 프레임워크 핵심 기술](https://github.com/KwangtaekJung/inflearn-spring-framework-essential/wiki) `=> kt79.jung@gmail.com`
 - [스프링 부트 개념과 활용](https://github.com/KwangtaekJung/inflearn-spring-boot-basic-by-baik/wiki) `=> kt79.jung@gmail.com`  
-- [[스프링 부트 업데이트]] 
+- [스프링 부트 업데이트](https://github.com/KwangtaekJung/inflearn_spring_boot_update/wiki) `=> kt79.jung@samsung.com`
 - [스프링 데이터 JPA](https://github.com/KwangtaekJung/inflearn-spring-data-jpa-keesun/wiki) `=> kt79jung@naver.com`
 - [스프링 웹 MVC](https://github.com/KwangtaekJung/inflearn-spring-web-mvc/wiki)  `=> kt79.jung@gmail.com`
 - [스프링 기반 REST API 개발](https://github.com/KwangtaekJung/inflearn-spring-rest-api/wiki) `=> kt79jung@naver.com`
