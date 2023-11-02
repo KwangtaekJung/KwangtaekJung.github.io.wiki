@@ -6,4 +6,3 @@
     - @Configuration을 붙여서 component scan을 하게 만들면 모든 Feign Client에 적용된다.
     - @Configutation을 붙이지 않고 @EnableFeignClients의 basePackages 속성에 custom configuration을 설정하면 모든 Feign Cleint에 적용된다.(??)
 - @FeignClient also can be configured using Configuration Properties
-  - 
