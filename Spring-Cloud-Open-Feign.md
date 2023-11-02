@@ -1,0 +1,9 @@
+- 공식 문서: https://spring.io/projects/spring-cloud-openfeign
+- Feign Client Configuraiton 관련 Bean
+  - 기본적으로 FeignClientsConfiguration.class를 제공한다. -> @Configuration에 의해 auto scan 된다. 
+  - Custom Configuration Class을 구현하고, 
+    - @FeiglnClient의 configuraiton attribute을 이용하여 custom configuration class를 지정하면 해당 Feign Client만 적용된다.
+    - @Configuration을 붙여서 component scan을 하게 만들면 모든 Feign Client에 적용된다.
+    - @Configutation을 붙이지 않고 @EnableFeignClients의 basePackages 속성에 custom configuration을 설정하면 모든 Feign Cleint에 적용된다.(??)
+- @FeignClient also can be configured using Configuration Properties
+  - 
