@@ -1,0 +1,193 @@
+- 강의: https://www.inflearn.com/course/%EC%A0%A0%ED%82%A8%EC%8A%A4-ci-cd-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8/dashboard
+- 강사: Dowon Lee
+
+
+## 섹션 0. 과정 및 강의 내용 소개
+과정 소개
+04 : 06
+## 섹션 1. DevOps와 CI/CD의 이해
+8강 ∙ 1시간 10분
+- Waterfall vs Agile
+05 : 34
+- Cloud Native Application의 구성요소
+11 : 37
+- CI/CD 자동화 도구의 이해
+06 : 00
+- CI/CD Work flow
+11 : 03
+- Jenkins 소개
+07 : 14
+- Jenkins 설치 및 설정
+15 : 31
+- 실습1-1) Docker 컨테이너로 Jenkins 설치하기
+04 : 24
+- 실습1-2) 첫번째 Item(Project) 생성
+09 : 13
+## 섹션 2. Jenkins를 이용한 CI/CD 자동화 도구의 사용
+10강 ∙ 2시간 5분
+- CI/CD를 위한 Git, Maven 설정
+09 : 44
+- Maven 프로젝트 생성
+06 : 26
+- 실습2) Git에서 코드 가져와서 빌드하기
+09 : 23
+- CI/CD 작업을 위한 Tomcat 서버 연동
+09 : 04 
+- 실습3) Tomcat 서버에 배포하기
+16 : 04
+- PollSCM 설정을 통한 지속적인 파일 업데이트
+12 : 17
+- SSH + Docker가 설치되어 있는 VM(컨테이너) 사용하기 (Updated: 2023-06-01)
+19 : 16
+- 실습4) Docker Container에 배포하기 ①
+15 : 11
+- 실습4) Docker Container에 배포하기 ②
+13 : 16
+- Updated) VM 환경의 Docker에 배포하기 - Windows, MacOS(Intel chip)
+14 : 52
+## 섹션 3. Jenkins + Infrastructure as Code 와의 연동
+12강 ∙ 2시간 37분
+- 섹션 소개
+00 : 54
+- Infrastructure as Code 개요와 Ansible의 이해
+21 : 47
+- Docker 컨테이너로 Ansible 실행하기
+10 : 52
+- Ansible 설정과 작동 과정
+14 : 02
+- Ansible 기본 명령어
+08 : 02
+- Ansible 모듈 사용
+11 : 34
+- Ansible Playbook 사용하기
+18 : 40
+- Jenkins + Ansible 연동하기
+07 : 12
+- 실습5) Jenkins + Ansible Playbook 사용하기 ①
+11 : 53
+- 실습5) Jenkins + Ansible Playbook 사용하기 ②
+25 : 58
+- Ansible을 이용한 Docker 이미지 관리
+17 : 58
+- 실습6) Ansible Playbook으로 Docker 컨테이너 생성하기
+08 : 35
+## 섹션 4. Jenkins + Ansible + Kubernetes 와의 연동
+14강 ∙ 2시간 54분
+- 섹션 소개
+00 : 59
+- Kubernetes 소개
+12 : 18
+- Kubernetes 설치
+09 : 03
+- Kubernetes 기본 명령어
+21 : 02
+- Kubernetes Script 파일
+13 : 21
+- Kubernetes + Ansible 연동
+10 : 25
+- Ansible에서 Kubernetes 제어하기
+12 : 07
+- Ansible playbook으로 Kubernetes Script 실행하기
+16 : 53
+- 실습7) Jenkins + Ansible + Kubernetes 연동하기 ①
+10 : 21
+- 실습7) Jenkins + Ansible + Kubernetes 연동하기 ②
+18 : 51
+- 전체 CI/CD 자동화 프로세스 구성
+09 : 12
+- 실습8) Jenkins를 이용한 CI/CD 자동화 파이프라인 구축하기 ①
+11 : 40
+- 실습8) Jenkins를 이용한 CI/CD 자동화 파이프라인 구축하기 ②
+10 : 32
+- Updated) VM 환경의 K8s에 배포하기 - Windows, MacOS(Intel chip)
+17 : 20
+## 섹션 5. Advanced Jenkins 사용 ① - Pipeline
+8강 ∙ 1시간
+- 섹션 소개
+00 : 59
+- Delivery Pipeline 사용
+11 : 16
+- Jenkins Pipeline 스크립트 사용
+02 : 40
+- 실습9) Jenkins Pipeline 생성하기
+07 : 30
+- 실습10) Jenkins Pipeline 프로젝트 - Pipeline Syntax 사용
+10 : 25
+- 실습11) Jenkins Pipeline 프로젝트 - Maven build pipeline
+08 : 00
+- 실습12) Jenkins Pipeline 프로젝트 - Tomcat 서버에 배포
+06 : 30
+- 실습13) Jenkins Pipeline 프로젝트 - Docker 컨테이너에 배포
+13 : 02
+
+## 섹션 6. Advanced Jenkins 사용 ② - SonarQube, Multi nodes
+8강 ∙ 1시간 14분
+- SonarQube 사용하기
+07 : 16
+- 실습14) SonarQube + Maven 프로젝트 사용하기
+07 : 26
+- 실습15) Bad code 조사하기
+06 : 42
+- Jenkins + SonarQube 연동
+04 : 15
+- 실습16) SonarQube 사용을 위한 Pipeline 사용하기
+04 : 16
+- Jenkins Multi nodes 구성하기 - Master + Slaves
+02 : 26
+- 실습17) Jenkins Node 추가하기
+23 : 47
+- 실습18) Jenkins Slave Node에서 빌드하기
+18 : 41
+
+## 섹션 7. 상용 클라우드 환경에 배포하기
+11강 ∙ 1시간 36분
+- 섹션 소개
+00 : 47
+- 배포를 위한 AWS Cloud 환경 구성하기
+02 : 46
+- 이미지를 이용하여 AWS EC2 생성하기
+16 : 04
+- 실습19) AWS EC2에 Jenkins 서버 설치하기
+13 : 03
+- 실습20) AWS EC2에 Docker 서버 설치하기
+03 : 09
+- 실습21) AWS EC2에 Tomcat 서버 설치하기
+07 : 48
+- 실습22) AWS EC2에 Ansible 서버 설치하기
+10 : 40
+- 실습23) AWS EC2에 SonarQube 설치하기
+09 : 31
+- 실습24) Jenkins를 이용하여 Tomcat 서버에 배포하기
+07 : 36
+- 실습25) Jenkins를 이용하여 Docker 서버에 배포하기
+14 : 40
+- 실습26) Jenkins를 이용하여 Ansible 서버에 배포하기
+10 : 17
+
+## 섹션 8. 실습 환경을 위한 필수 SW
+9강 ∙ 1시간 22분
+- 필수 SW 설치
+18 : 12
+- Docker Desktop 설치
+09 : 12
+- Git 설치
+03 : 35
+- Tomcat Web Application Server 설치
+16 : 09
+- SSH Server 설치
+10 : 35
+- SSH Client 설치
+02 : 30
+- AWS EC2 인스턴스 생성
+08 : 12
+- AWS EC2 인스턴스 접속
+12 : 02
+- 강의를 마치며
+01 : 43
+
+## 섹션 9. Appendix
+2강 ∙ 48분
+- Windows환경에서 SSH+Docker 컨테이너 기동 시 발생하는 오류 해결
+21 : 26
+- Nodejs + PM2 애플리케이션 배포하기
+27 : 07
