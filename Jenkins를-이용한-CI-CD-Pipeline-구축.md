@@ -18,6 +18,7 @@
 - Jenkins 소개
 07 : 14
 - Jenkins 설치 및 설정
+  - 초기 비밀번호 확인을 위한 로그 조회: `docker logs jenkins-server`
 15 : 31
 - 실습1-1) Docker 컨테이너로 Jenkins 설치하기
 04 : 24
