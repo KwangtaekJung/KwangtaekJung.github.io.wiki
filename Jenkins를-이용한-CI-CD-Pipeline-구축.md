@@ -8,22 +8,15 @@
 ## 섹션 1. DevOps와 CI/CD의 이해
 8강 ∙ 1시간 10분
 - Waterfall vs Agile
-05 : 34
 - Cloud Native Application의 구성요소
-11 : 37
 - CI/CD 자동화 도구의 이해
-06 : 00
 - CI/CD Work flow
-11 : 03
 - Jenkins 소개
-07 : 14
 - Jenkins 설치 및 설정
   - 초기 비밀번호 확인을 위한 로그 조회: `docker logs jenkins-server`
-15 : 31
 - 실습1-1) Docker 컨테이너로 Jenkins 설치하기
-04 : 24
 - 실습1-2) 첫번째 Item(Project) 생성
-09 : 13
+
 ## 섹션 2. Jenkins를 이용한 CI/CD 자동화 도구의 사용
 10강 ∙ 2시간 5분
 - CI/CD를 위한 Git, Maven 설정
