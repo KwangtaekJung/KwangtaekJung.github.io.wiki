@@ -20,25 +20,16 @@
 ## 섹션 2. Jenkins를 이용한 CI/CD 자동화 도구의 사용
 10강 ∙ 2시간 5분
 - CI/CD를 위한 Git, Maven 설정
-09 : 44
 - Maven 프로젝트 생성
-06 : 26
 - 실습2) Git에서 코드 가져와서 빌드하기
-09 : 23
 - CI/CD 작업을 위한 Tomcat 서버 연동
-09 : 04 
 - 실습3) Tomcat 서버에 배포하기
-16 : 04
 - PollSCM 설정을 통한 지속적인 파일 업데이트
-12 : 17
 - SSH + Docker가 설치되어 있는 VM(컨테이너) 사용하기 (Updated: 2023-06-01)
-19 : 16
 - 실습4) Docker Container에 배포하기 ①
-15 : 11
 - 실습4) Docker Container에 배포하기 ②
-13 : 16
 - Updated) VM 환경의 Docker에 배포하기 - Windows, MacOS(Intel chip)
-14 : 52
+
 ## 섹션 3. Jenkins + Infrastructure as Code 와의 연동
 12강 ∙ 2시간 37분
 - 섹션 소개
