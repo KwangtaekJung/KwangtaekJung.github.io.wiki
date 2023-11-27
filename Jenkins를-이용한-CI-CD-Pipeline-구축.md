@@ -159,23 +159,16 @@
 ## 섹션 8. 실습 환경을 위한 필수 SW
 9강 ∙ 1시간 22분
 - 필수 SW 설치
-18 : 12
+  - https://github.com/joneconsulting/cicd-web-project
+  - https://github.com/joneconsulting/jenkins_pipeline_script
 - Docker Desktop 설치
-09 : 12
 - Git 설치
-03 : 35
 - Tomcat Web Application Server 설치
-16 : 09
 - SSH Server 설치
-10 : 35
 - SSH Client 설치
-02 : 30
 - AWS EC2 인스턴스 생성
-08 : 12
 - AWS EC2 인스턴스 접속
-12 : 02
 - 강의를 마치며
-01 : 43
 
 ## 섹션 9. Appendix
 2강 ∙ 48분
