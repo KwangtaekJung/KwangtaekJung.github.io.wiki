@@ -24,6 +24,13 @@
 - 실습2) Git에서 코드 가져와서 빌드하기
 - CI/CD 작업을 위한 Tomcat 서버 연동
 - 실습3) Tomcat 서버에 배포하기
+  - Plugins
+    - Deploy to container
+  - 빌드 후 조치
+    - Deploy war/ear to a container
+    - Jenkins에서 설정 시 localhost가 아니라, Docker Host(Windows, MacOS)의 IP address를 사용해야 한다. 
+  - ![image](https://github.com/KwangtaekJung/KwangtaekJung.github.io/assets/78452555/fd703a6f-e23f-4ff5-92d7-35d9ffbc230f)
+
 - PollSCM 설정을 통한 지속적인 파일 업데이트
 - SSH + Docker가 설치되어 있는 VM(컨테이너) 사용하기 (Updated: 2023-06-01)
 - 실습4) Docker Container에 배포하기 ①
