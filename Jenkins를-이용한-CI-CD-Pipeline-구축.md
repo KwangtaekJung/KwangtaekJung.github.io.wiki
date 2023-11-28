@@ -162,6 +162,13 @@
   - https://github.com/joneconsulting/cicd-web-project
   - https://github.com/joneconsulting/jenkins_pipeline_script
 - Docker Desktop 설치
+  - 가상화: 사용
+  - switch to windows containers => 사용하지 않는다.  
+  ```docker image ls
+     docker container ls
+     docker network ls
+  ```
+   
 - Git 설치
 - Tomcat Web Application Server 설치
 - SSH Server 설치
