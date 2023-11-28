@@ -164,9 +164,10 @@
 - Docker Desktop 설치
   - 가상화: 사용
   - switch to windows containers => 사용하지 않는다.  
-  ```docker image ls
-     docker container ls
-     docker network ls
+  ```
+  docker image ls
+  docker container ls ==> docker ps
+  docker network ls
   ```
    
 - Git 설치
