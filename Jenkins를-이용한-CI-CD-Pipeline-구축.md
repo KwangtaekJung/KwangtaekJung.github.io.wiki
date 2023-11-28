@@ -177,6 +177,22 @@
   - https://jdk.java.net/archive/  => 강의에서는 JDK 11 설치했음.
   - Tomcat Start: .\bin\startup.bat
   - Tomcat Stop:  .\bin\shutdown.bat
+  - Tomcat Port: 8080 => 8088
+    - conf/server.xml
+  - 주석 처리: 
+    - webapps/manager/META-INF/content.xml 
+    - webapps/host-manager/META-INF/content.xml
+  - role 정의
+    - conf/tomcat-users.xml
+    ```
+  <role rolename="manager-gui"/>
+  <role rolename="manager-script"/>
+  <role rolename="manager-jmx"/>
+  <role rolename="manager-status"/>
+  <user username="admin" password="admin" roles="manager-gui, manager-script, manager-jmx, manager-status"/>
+  <user username="deployer" password="deployer" roles="manager-script"/>
+  <user username="tomcat" password="tomcat" roles="manager-gui"/>
+```
 - SSH Server 설치
 - SSH Client 설치
 - AWS EC2 인스턴스 생성
