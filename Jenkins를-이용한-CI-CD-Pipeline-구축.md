@@ -184,7 +184,7 @@
     - webapps/host-manager/META-INF/content.xml
   - role 정의
     - conf/tomcat-users.xml
-    ```
+  ```
   <role rolename="manager-gui"/>
   <role rolename="manager-script"/>
   <role rolename="manager-jmx"/>
@@ -192,7 +192,7 @@
   <user username="admin" password="admin" roles="manager-gui, manager-script, manager-jmx, manager-status"/>
   <user username="deployer" password="deployer" roles="manager-script"/>
   <user username="tomcat" password="tomcat" roles="manager-gui"/>
-```
+  ```
 - SSH Server 설치
 - SSH Client 설치
 - AWS EC2 인스턴스 생성
