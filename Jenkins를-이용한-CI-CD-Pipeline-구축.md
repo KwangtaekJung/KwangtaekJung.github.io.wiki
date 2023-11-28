@@ -172,7 +172,7 @@
 - Git 설치
   - 
 - Tomcat Web Application Server 설치
-  - https://tomcat.apache.org
+  - https://tomcat.apache.org/download-90.cgi
   - [64-bit Windows zip](https://dlcdn.apache.org/tomcat/tomcat-9/v9.0.83/bin/apache-tomcat-9.0.83-windows-x64.zip) ([pgp](https://downloads.apache.org/tomcat/tomcat-9/v9.0.83/bin/apache-tomcat-9.0.83-windows-x64.zip.asc), [sha512](https://downloads.apache.org/tomcat/tomcat-9/v9.0.83/bin/apache-tomcat-9.0.83-windows-x64.zip.sha512))
   - https://jdk.java.net/archive/
 - SSH Server 설치
