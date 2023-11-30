@@ -206,7 +206,13 @@
   ```
 - SSH Server 설치
   - Dind(Docker in Docker): docker pull edowon0623/docker
-  - SSH Server 구동: docker run --privileged --name docker-server -itd -p 10022:22 -p 8081:8080 -e container=docker -v /sys/fs/cgroup:/sys/fs/cgroup edowon0623/docker:latest /usr/sbin/init
+  - Windows1) SSH 서버 (with 도커 + dind) 실행 명령어 (방법1)
+    - docker run --privileged --name docker-server -itd -p 10022:22 -p 8081:8080 -e container=docker -v /sys/fs/cgroup:/sys/fs/cgroup edowon0623/docker:latest /usr/sbin/init
+  - Windows2) SSH 서버 (with 도커 + dood) 실행 명령어 (방법2, 위 명령어로 실행되지 않을 경우)
+    - docker run -itd --name docker-server -p 10022:22 -e container=docker --tmpfs /run --tmpfs /tmp -v /sys/fs/cgroup:/sys/fs/cgroup:ro -v /var/run/docker.sock:/var/run/docker.sock edowon0623/docker:latest /usr/sbin/init
+  - Windows3) SSH 서버 (with 도커 + no_iptables) 실행 명령어 (방법3, 위 명령어로 실행되지 않을 경우, iptables 사용하지 않고 실행)
+    - docker run -itd --name docker-server -p 10022:22 -e container=docker --tmpfs /run --tmpfs /tmp -v /sys/fs/cgroup:/sys/fs/cgroup:ro -v /var/run/docker.sock:/var/run/docker.sock edowon0623/docker:no_iptables /usr/sbin/init
+
   - SSH Server 접속: ssh root@localhost -p 10022 (P@ssw0rd)
     - systemctl status docker
     - systemctl start docker
@@ -222,6 +228,6 @@
 ## 섹션 9. Appendix
 2강 ∙ 48분
 - Windows환경에서 SSH+Docker 컨테이너 기동 시 발생하는 오류 해결
-21 : 26
+  - DinD(Docker in Docker) 방 -> DooD(Docker Out Of Docker) 방식
 - Nodejs + PM2 애플리케이션 배포하기
 27 : 07
