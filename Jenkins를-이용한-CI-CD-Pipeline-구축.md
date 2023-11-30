@@ -34,10 +34,15 @@
 - PollSCM 설정을 통한 지속적인 파일 업데이트
 - SSH + Docker가 설치되어 있는 VM(컨테이너) 사용하기 (Updated: 2023-06-01)
   - Jenkins Plugin 설치: Publish Over SSH
-  - SSH + Docker: Docker Container 형태로 설치한다. => docker pull edowon0623/docker
+  - SSH + Docker: Dind(Docker in Docker) 형태로 설치한다. => docker pull edowon0623/docker
+    - Dind 구동: 섹션8 참조
+  - HOST_PC(8081) -> Docker(8080) -> Dind(8080)
   - ![image](https://github.com/KwangtaekJung/KwangtaekJung.github.io/assets/78452555/ba0c1dab-4905-4238-aecb-f7b2827c2794)
-
+  
 - 실습4) Docker Container에 배포하기 ①
+  - 
+  - ![image](https://github.com/KwangtaekJung/KwangtaekJung.github.io/assets/78452555/3dcbccd8-bcb1-4614-b2f8-eabc0fcee9f2)
+
 - 실습4) Docker Container에 배포하기 ②
 - Updated) VM 환경의 Docker에 배포하기 - Windows, MacOS(Intel chip)
 
@@ -199,9 +204,9 @@
   <user username="tomcat" password="tomcat" roles="manager-gui"/>
   ```
 - SSH Server 설치
-  - docker pull edowon0623/docker
-  - docker run --privileged --name docker-server -itd -p 10022:22 -p 8081:8080 -e container=docker -v /sys/fs/cgroup:/sys/fs/cgroup edowon0623/docker:latest /usr/sbin/init
-  - ssh root@localhost -p 10022 (P@ssw0rd)
+  - Dind(Docker in Docker): docker pull edowon0623/docker
+  - SSH Server 구동: docker run --privileged --name docker-server -itd -p 10022:22 -p 8081:8080 -e container=docker -v /sys/fs/cgroup:/sys/fs/cgroup edowon0623/docker:latest /usr/sbin/init
+  - SSH Server 접속: ssh root@localhost -p 10022 (P@ssw0rd)
     - systemctl status docker
     - systemctl start docker
       - vi /etc/sysconfig/docker
