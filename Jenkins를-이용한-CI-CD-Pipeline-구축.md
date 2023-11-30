@@ -34,7 +34,7 @@
 - PollSCM 설정을 통한 지속적인 파일 업데이트
 - SSH + Docker가 설치되어 있는 VM(컨테이너) 사용하기 (Updated: 2023-06-01)
   - Jenkins Plugin 설치: Publish Over SSH
-  - SSH + Docker: Container 형태로 설치한다. => docker pull edowon0623/docker
+  - SSH + Docker: Docker Container 형태로 설치한다. => docker pull edowon0623/docker
   - ![image](https://github.com/KwangtaekJung/KwangtaekJung.github.io/assets/78452555/ba0c1dab-4905-4238-aecb-f7b2827c2794)
 
 - 실습4) Docker Container에 배포하기 ①
