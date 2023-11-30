@@ -36,14 +36,15 @@
   - Jenkins Plugin 설치: Publish Over SSH
   - SSH + Docker: Dind(Docker in Docker) 형태로 설치한다. => docker pull edowon0623/docker
     - Dind 구동: 섹션8 참조
-  - HOST_PC(8081) -> Docker(8080) -> Dind(8080)
   - ![image](https://github.com/KwangtaekJung/KwangtaekJung.github.io/assets/78452555/ba0c1dab-4905-4238-aecb-f7b2827c2794)
   
 - 실습4) Docker Container에 배포하기 ①
-  - 
+  - HOST_PC(8081) -> Docker(8080) -> DinD(8080)
   - ![image](https://github.com/KwangtaekJung/KwangtaekJung.github.io/assets/78452555/3dcbccd8-bcb1-4614-b2f8-eabc0fcee9f2)
 
 - 실습4) Docker Container에 배포하기 ②
+  - docker build --tag=cicd-project -f Dockerfile .;
+  - docker run -d -p 8080:8080 --name mytomcat cicd-project:latest
 - Updated) VM 환경의 Docker에 배포하기 - Windows, MacOS(Intel chip)
 
 ## 섹션 3. Jenkins + Infrastructure as Code 와의 연동
