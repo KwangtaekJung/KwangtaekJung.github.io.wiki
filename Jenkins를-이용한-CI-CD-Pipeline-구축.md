@@ -45,6 +45,7 @@
 - 실습4) Docker Container에 배포하기 ②
   - docker build --tag=cicd-project -f Dockerfile .;
   - docker run -d -p 8080:8080 --name mytomcat cicd-project:latest
+    - DooD일 경우에는 "-p 8080:8080"은 빼야 한다.
 - Updated) VM 환경의 Docker에 배포하기 - Windows, MacOS(Intel chip)
 
 ## 섹션 3. Jenkins + Infrastructure as Code 와의 연동
