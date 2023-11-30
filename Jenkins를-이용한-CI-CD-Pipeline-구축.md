@@ -195,7 +195,16 @@
   <user username="tomcat" password="tomcat" roles="manager-gui"/>
   ```
 - SSH Server 설치
+  - docker pull edowon0623/docker
+  - docker run --privileged --name docker-server -itd -p 10022:22 -p 8081:8080 -e container=docker -v /sys/fs/cgroup:/sys/fs/cgroup edowon0623/docker:latest /usr/sbin/init
+  - ssh root@localhost -p 10022 (P@ssw0rd)
+    - systemctl status docker
+    - systemctl start docker
+      - vi /etc/sysconfig/docker
+      - yum install -y iptables net-tools
+      - sed -i -e 's/overlay2/vfs/g' /etc/sysconfig/docker-storage
 - SSH Client 설치
+  - Termius for Windows
 - AWS EC2 인스턴스 생성
 - AWS EC2 인스턴스 접속
 - 강의를 마치며
