@@ -46,34 +46,27 @@
   - docker build --tag=cicd-project -f Dockerfile .;
   - docker run -d -p 8080:8080 --name mytomcat cicd-project:latest
     - DooD일 경우에는 "-p 8080:8080"은 빼야 한다.
+
 - Updated) VM 환경의 Docker에 배포하기 - Windows, MacOS(Intel chip)
+![image](https://github.com/KwangtaekJung/KwangtaekJung.github.io/assets/78452555/9707b1f2-e1d0-4f34-9438-e38cbd5539e7)
+
 
 ## 섹션 3. Jenkins + Infrastructure as Code 와의 연동
 12강 ∙ 2시간 37분
 - 섹션 소개
-00 : 54
 - Infrastructure as Code 개요와 Ansible의 이해
-21 : 47
 - Docker 컨테이너로 Ansible 실행하기
-10 : 52
 - Ansible 설정과 작동 과정
-14 : 02
 - Ansible 기본 명령어
-08 : 02
 - Ansible 모듈 사용
-11 : 34
 - Ansible Playbook 사용하기
-18 : 40
 - Jenkins + Ansible 연동하기
-07 : 12
 - 실습5) Jenkins + Ansible Playbook 사용하기 ①
-11 : 53
 - 실습5) Jenkins + Ansible Playbook 사용하기 ②
-25 : 58
 - Ansible을 이용한 Docker 이미지 관리
-17 : 58
 - 실습6) Ansible Playbook으로 Docker 컨테이너 생성하기
-08 : 35
+
+
 ## 섹션 4. Jenkins + Ansible + Kubernetes 와의 연동
 14강 ∙ 2시간 54분
 - 섹션 소개
