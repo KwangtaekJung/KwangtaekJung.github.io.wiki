@@ -80,13 +80,16 @@
       - $ sed -i -e 's/overlay2/vfs/g' /etc/sysconfig/docker-storage
       - $ systemctl start docker
       - $ systemctl status docker
-    - Windows) Ansible 컨테이너 실행 명령어 (방법2, 위 명령어로 실행되지 않을 경우)
-      - docker run -itd --name ansible-server -p 20022:22 -e container=docker --tmpfs /run --tmpfs /tmp -v /sys/fs/cgroup:/sys/fs/cgroup:ro -v /var/run/docker.sock:/var/run/docker.sock edowon0623/ansible:latest /usr/sbin/init
-      - 컨테이너에서 실행
-        - $ systemctl status docker
-  - ssh root@localhost -p 2022 (or docker exec -it ansible-server bash)
+  - Windows) Ansible 컨테이너 실행 명령어 (방법2, 위 명령어로 실행되지 않을 경우)
+    - docker run -itd --name ansible-server -p 20022:22 -e container=docker --tmpfs /run --tmpfs /tmp -v /sys/fs/cgroup:/sys/fs/cgroup:ro -v /var/run/docker.sock:/var/run/docker.sock edowon0623/ansible:latest /usr/sbin/init
+    - 컨테이너에서 실행
+      - $ systemctl status docker
   - docker network inspect bridge
+  - ssh root@localhost -p 2022 (or docker exec -it ansible-server bash)
+    - ansible --version
+    - vi /etc/ansible/hosts
 - Ansible 설정과 작동 과정
+
 - Ansible 기본 명령어
 - Ansible 모듈 사용
 - Ansible Playbook 사용하기
