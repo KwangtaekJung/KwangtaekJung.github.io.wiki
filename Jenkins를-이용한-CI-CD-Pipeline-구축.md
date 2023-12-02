@@ -120,6 +120,8 @@
   - Jenkins 관리 > SSH Server
     - Ansible Server 등록 (Hostname: 172.17.0.4 Port:22)  `=>Jenkins와 Ansible은 Docker 내부에 같이 있으므로 22번 포트 사용`
 - 실습5) Jenkins + Ansible Playbook 사용하기 ①
+  - ansible-playbook -i hosts first-devops-playbook.yml --check
+
 - 실습5) Jenkins + Ansible Playbook 사용하기 ②
 - Ansible을 이용한 Docker 이미지 관리
 - 실습6) Ansible Playbook으로 Docker 컨테이너 생성하기
