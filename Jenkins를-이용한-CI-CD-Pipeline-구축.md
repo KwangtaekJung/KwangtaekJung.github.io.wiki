@@ -89,10 +89,33 @@
     - ansible --version
     - vi /etc/ansible/hosts
 - Ansible 설정과 작동 과정
-
+![image](https://github.com/KwangtaekJung/KwangtaekJung.github.io/assets/78452555/f4e1f115-e96f-4c14-95a5-47cecc4a5c01)
+![image](https://github.com/KwangtaekJung/KwangtaekJung.github.io/assets/78452555/e66eecf5-da8f-4c0b-b53d-036571dceee3)
+  - # ssh-keygen
+  - # ssh-copy-id root@172.17.0.3  `==>docker-server`
+  - # ssh-copy-id root@172.17.0.4  `==>asible-server`
 - Ansible 기본 명령어
 - Ansible 모듈 사용
+  - https://docs.ansible.com/ansible/2.9/modules/list_of_all_modules.html
+  - Ansible Test
+    - $ ansible all -m ping
+    - $ ansible all -m shell -a "free -h"
+    - $ ansible all -m copy -a "src=./test.txt dest=/tmp"
+    - $ ansible devops -m yum -a "name=httpd state=present"
+```
+- name: Ansible Copy Example Local to Remote
+  hosts: devops
+  tasks:
+    - name: copying file with playbook
+      copy:
+        src: ./sample.txt
+        dest: /tmp
+        owner: root
+        mode: 0644
+```
 - Ansible Playbook 사용하기
+  - 사용자가 원하는 내용을 미리 작성해 놓은 파일
+  - ansible-playbook playbook-sample1.yml
 - Jenkins + Ansible 연동하기
 - 실습5) Jenkins + Ansible Playbook 사용하기 ①
 - 실습5) Jenkins + Ansible Playbook 사용하기 ②
@@ -103,33 +126,21 @@
 ## 섹션 4. Jenkins + Ansible + Kubernetes 와의 연동
 14강 ∙ 2시간 54분
 - 섹션 소개
-00 : 59
 - Kubernetes 소개
-12 : 18
 - Kubernetes 설치
-09 : 03
 - Kubernetes 기본 명령어
-21 : 02
 - Kubernetes Script 파일
-13 : 21
 - Kubernetes + Ansible 연동
-10 : 25
 - Ansible에서 Kubernetes 제어하기
-12 : 07
 - Ansible playbook으로 Kubernetes Script 실행하기
-16 : 53
 - 실습7) Jenkins + Ansible + Kubernetes 연동하기 ①
-10 : 21
 - 실습7) Jenkins + Ansible + Kubernetes 연동하기 ②
-18 : 51
 - 전체 CI/CD 자동화 프로세스 구성
-09 : 12
 - 실습8) Jenkins를 이용한 CI/CD 자동화 파이프라인 구축하기 ①
-11 : 40
 - 실습8) Jenkins를 이용한 CI/CD 자동화 파이프라인 구축하기 ②
-10 : 32
 - Updated) VM 환경의 K8s에 배포하기 - Windows, MacOS(Intel chip)
-17 : 20
+
+
 ## 섹션 5. Advanced Jenkins 사용 ① - Pipeline
 8강 ∙ 1시간
 - 섹션 소개
