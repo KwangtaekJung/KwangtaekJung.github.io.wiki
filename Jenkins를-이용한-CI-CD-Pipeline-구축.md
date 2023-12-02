@@ -1,4 +1,5 @@
-- 강의: https://www.inflearn.com/course/%EC%A0%A0%ED%82%A8%EC%8A%A4-ci-cd-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8/dashboard
+- 강의: Jenkins를 이용한 CI/CD Pipeline 구
+  - https://www.inflearn.com/course/%EC%A0%A0%ED%82%A8%EC%8A%A4-ci-cd-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8/dashboard
 - 강사: Dowon Lee
 
 
@@ -55,6 +56,21 @@
 12강 ∙ 2시간 37분
 - 섹션 소개
 - Infrastructure as Code 개요와 Ansible의 이해
+  - 시스템, 하드웨어 또는 인터페이스의 구성 정보를 파일(스크립트)을 통해 관리 및 프로비저닝
+  - IT 인프라스트럭처, 베어 메탈 서버 등의 물리 장비 및 가상 머신과 관련된 구성 리소스를 관리
+  - 버전 관리를 통한 리소스 관리
+  - Ansible, Terraform, CHEF, puppet
+  - Ansible
+    - 여러 개의 서버를 효율적으로 관리할 수 있게 해주는 환경 구성 자동화 도구
+      - Configuration Management, Deployment & Orchestration tool
+      - IT infrastuction 자동화
+    - Push 기반 서비스
+    - Simple, Agentless
+    - 할 수 있는 일
+      - 설치: apt-get, yum, homebrew
+      - 파일 및 스크립트 배포: copy
+      - 다운로드: get_url, git
+      - 실행: shell, task
 - Docker 컨테이너로 Ansible 실행하기
 - Ansible 설정과 작동 과정
 - Ansible 기본 명령어
