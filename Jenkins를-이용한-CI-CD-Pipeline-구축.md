@@ -72,6 +72,20 @@
       - 다운로드: get_url, git
       - 실행: shell, task
 - Docker 컨테이너로 Ansible 실행하기
+  - docker pull edowon0623/ansible:latest
+  - Windows) Ansible 컨테이너 실행 명령어 (방법1)
+    - docker run --privileged -itd --name ansible-server -p 20022:22 -p 8081:8080 -e container=docker -v /sys/fs/cgroup:/sys/fs/cgroup edowon0623/ansible:latest /usr/sbin/init
+    - 컨테이너에서 실행, /etc/sysconfig/docker 파일이 존재하지 않을 경우에는 아래의 vi, sed 명령어는 실행하지 않음)
+      - $ vi /etc/sysconfig/docker
+      - $ sed -i -e 's/overlay2/vfs/g' /etc/sysconfig/docker-storage
+      - $ systemctl start docker
+      - $ systemctl status docker
+    - Windows) Ansible 컨테이너 실행 명령어 (방법2, 위 명령어로 실행되지 않을 경우)
+      - docker run -itd --name ansible-server -p 20022:22 -e container=docker --tmpfs /run --tmpfs /tmp -v /sys/fs/cgroup:/sys/fs/cgroup:ro -v /var/run/docker.sock:/var/run/docker.sock edowon0623/ansible:latest /usr/sbin/init
+      - 컨테이너에서 실행
+        - $ systemctl status docker
+  - ssh root@localhost -p 2022 (or docker exec -it ansible-server bash)
+  - docker network inspect bridge
 - Ansible 설정과 작동 과정
 - Ansible 기본 명령어
 - Ansible 모듈 사용
