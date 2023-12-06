@@ -80,20 +80,20 @@
       - $ sed -i -e 's/overlay2/vfs/g' /etc/sysconfig/docker-storage
       - $ systemctl start docker
       - $ systemctl status docker
-  - Windows) Ansible 컨테이너 실행 명령어 (방법2, 위 명령어로 실행되지 않을 경우)
+  - Windows) Ansible 컨테이너 실행 명령어 (방법2, 위 명령어로 실행되지 않을 경우) `<== 이 방법 사용`
     - docker run -itd --name ansible-server -p 20022:22 -e container=docker --tmpfs /run --tmpfs /tmp -v /sys/fs/cgroup:/sys/fs/cgroup:ro -v /var/run/docker.sock:/var/run/docker.sock edowon0623/ansible:latest /usr/sbin/init
     - 컨테이너에서 실행
       - $ systemctl status docker
   - docker network inspect bridge
-  - ssh root@localhost -p 2022 (or docker exec -it ansible-server bash)
+  - ssh root@localhost -p 20022 (or docker exec -it ansible-server bash)
     - ansible --version
     - vi /etc/ansible/hosts
 - Ansible 설정과 작동 과정
 ![image](https://github.com/KwangtaekJung/KwangtaekJung.github.io/assets/78452555/f4e1f115-e96f-4c14-95a5-47cecc4a5c01)
 ![image](https://github.com/KwangtaekJung/KwangtaekJung.github.io/assets/78452555/e66eecf5-da8f-4c0b-b53d-036571dceee3)
-  - # ssh-keygen
-  - # ssh-copy-id root@172.17.0.3  `==>docker-server`
-  - # ssh-copy-id root@172.17.0.4  `==>asible-server`
+  - ssh-keygen
+  - ssh-copy-id root@172.17.0.3  `==>docker-server`
+  - ssh-copy-id root@172.17.0.4  `==>asible-server`
 - Ansible 기본 명령어
 - Ansible 모듈 사용
   - https://docs.ansible.com/ansible/2.9/modules/list_of_all_modules.html
@@ -123,7 +123,10 @@
   - ansible-playbook -i hosts first-devops-playbook.yml --check
 
 - 실습5) Jenkins + Ansible Playbook 사용하기 ②
+
 - Ansible을 이용한 Docker 이미지 관리
+  - Docker Hub에 업로
+
 - 실습6) Ansible Playbook으로 Docker 컨테이너 생성하기
 
 
