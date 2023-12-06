@@ -37,7 +37,9 @@ git stash store [-m|--message <message>] [-q|--quiet] <commit>
 - 원격 브렌치와 다른 이름으로 로컬 브렌치 생성
   - git branch -b test-branch-name origin/main
   - 기본적으로는 set up to track 'origin/main' 이다.
-  - git branch push origin test-branch-name  `=> 원격 브렌치 생성한다.`
+  - git branch push origin test-branch-name  `=> 원격 브렌치 생성하면서 .`
+- 원격 저장소의 정보를 조회한다. 현재 브렌치의 원격 추적(tracking)에 대한 정보도 포함되어 있다.
+  - git remote show origin
 
 ### 참고
 - [git push -u 옵션 사용 이유](https://wotres.tistory.com/entry/git-push-u-%EC%98%B5%EC%85%98-%EC%82%AC%EC%9A%A9-%EC%9D%B4%EC%9C%A0)  
