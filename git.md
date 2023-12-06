@@ -31,6 +31,13 @@ git stash store [-m|--message <message>] [-q|--quiet] <commit>
 - git stash clear `=>stash에 저장된 내용 전부 삭제`
 - git stash drop `=>개별 stash 저장 내용을 삭제`
 
+## 원격 브렌치 기준으로 로컬 브렌치 생성하기
+- 원격 브렌치와 같은 이름으로 로컬 브렌치 생성
+  - git branch -t origin/main
+- 원격 브렌치와 다른 이름으로 로컬 브렌치 생성
+  - git branch -b test-branch-name origin/main
+  - 기본적으로는 set up to track 'origin/main' 이다.
+  - git branch push origin test-branch-name  `=> 원격 브렌치 생성한다.`
 
 ### 참고
 - [git push -u 옵션 사용 이유](https://wotres.tistory.com/entry/git-push-u-%EC%98%B5%EC%85%98-%EC%82%AC%EC%9A%A9-%EC%9D%B4%EC%9C%A0)  
