@@ -125,7 +125,8 @@
 - 실습5) Jenkins + Ansible Playbook 사용하기 ②
 
 - Ansible을 이용한 Docker 이미지 관리
-  - Docker Hub에 업로
+  - Docker Hub에 업로드
+
 
 - 실습6) Ansible Playbook으로 Docker 컨테이너 생성하기
 
