@@ -190,6 +190,7 @@
   - Windows에 SSH Server 설치
     - https://learn.microsoft.com/ko-kr/windows-server/administration/openssh/openssh_install_firstuse?tabs=powershell
     - https://www.lainyzine.com/ko/article/how-to-run-openssh-server-and-connect-with-ssh-on-windows-10/
+    - Windows11에 Microsoft 계정으로 로그인 한 경우라면, ssh 접속 시 Microsoft 암호를 입력해야 한다.
   ```
   docker exec -it ansible-server bash
   ```
