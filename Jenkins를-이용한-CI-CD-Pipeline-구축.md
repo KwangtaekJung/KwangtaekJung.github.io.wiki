@@ -189,6 +189,7 @@
   - Ansible Server) execute a playbook file (for service)
   - Windows에 SSH Server 설치
     - https://learn.microsoft.com/ko-kr/windows-server/administration/openssh/openssh_install_firstuse?tabs=powershell
+    - https://www.lainyzine.com/ko/article/how-to-run-openssh-server-and-connect-with-ssh-on-windows-10/
   ```
   docker exec -it ansible-server bash
   ```
