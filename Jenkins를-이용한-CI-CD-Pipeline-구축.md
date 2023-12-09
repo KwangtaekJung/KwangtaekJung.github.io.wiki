@@ -135,8 +135,28 @@
 14강 ∙ 2시간 54분
 - 섹션 소개
 - Kubernetes 소개
+  - https://kubernetes.io/ko/docs/concepts/overview/what-is-kubernetes
+  - https://landscape.cncf.io/
+  - 오픈 소스 기반의 컨테이너화된 애플리케이션(워크로드와 서비스)의 자동 배포, 스케일링 등을 제공하는 관리 플랫
 - Kubernetes 설치
+  - Install Kubernetes Cluster
+    - 참고: https://github.com/joneconsulting/k8s/blob/master/install/kubernetes_install.md
+  - Install Minikube
 - Kubernetes 기본 명령어
+  ```
+  kubectl get nodes
+  kubectl get pods
+  kubectl get deployment
+  kubectl get services
+  kubectl run sample-nginx --image=nginx --port=80
+  kubectl describe pods sample-nginx
+  kubectl delete pod/sample-nginx
+  kubectl create deployment sample-nginx --image=nginx
+  kubectl scale deployment sample-nginx --replicas=2
+  kubectl delete deployment.app/sample-nginx
+  kubectl apply -f sample1.yml
+  ```
+  - https://github.com/joneconsulting/jenkins_cicd_script/blob/master/k8s_script/sample1.yml
 - Kubernetes Script 파일
 - Kubernetes + Ansible 연동
 - Ansible에서 Kubernetes 제어하기
