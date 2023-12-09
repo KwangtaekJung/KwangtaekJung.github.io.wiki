@@ -187,6 +187,11 @@
   - Asnible Server) create  a playbook file for deployment
   - Ansible Server) execute a playbook file (for development)
   - Ansible Server) execute a playbook file (for service)
+  - Windows에 SSH Server 설치
+    - https://learn.microsoft.com/ko-kr/windows-server/administration/openssh/openssh_install_firstuse?tabs=powershell
+  ```
+  docker exec -it ansible-server bash
+  ```
 
 - Ansible에서 Kubernetes 제어하기
 - Ansible playbook으로 Kubernetes Script 실행하기
