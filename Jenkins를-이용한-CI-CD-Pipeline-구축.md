@@ -168,9 +168,18 @@
   hostname -i
   curl -X GET http://10.1.0.74
   ```
+  ```
   kubectl create deployment nginx-depolyment --image=nginx
   kubectl expose deployment nginx-deployment --port=80 --type=NodePort
+  kubectl delete service/nginx-deployment
   ```
+  - https://github.com/joneconsulting/jenkins_cicd_script/blob/master/k8s_script/cicd-devops-deployment.yml
+  - https://github.com/joneconsulting/jenkins_cicd_script/blob/master/k8s_script/cicd-devops-service.yml
+  ```
+  kubectl apply -f cicd-devops-deployment.yml
+  kubectl apply -f cicd-devops-service.yml
+  ```
+  - http://localhost:32000/hello-world
   
 - Kubernetes + Ansible 연동
 - Ansible에서 Kubernetes 제어하기
