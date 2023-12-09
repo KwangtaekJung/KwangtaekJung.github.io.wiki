@@ -158,6 +158,20 @@
   ```
   - https://github.com/joneconsulting/jenkins_cicd_script/blob/master/k8s_script/sample1.yml
 - Kubernetes Script 파일
+  ```
+  kubectl get pods -o wide
+  kubectl exec -it sample-nginx -- /bin/bash
+  ```
+  ```
+  apt-get update
+  apt-get install -y curl wget
+  hostname -i
+  curl -X GET http://10.1.0.74
+  ```
+  kubectl create deployment nginx-depolyment --image=nginx
+  kubectl expose deployment nginx-deployment --port=80 --type=NodePort
+  ```
+  
 - Kubernetes + Ansible 연동
 - Ansible에서 Kubernetes 제어하기
 - Ansible playbook으로 Kubernetes Script 실행하기
