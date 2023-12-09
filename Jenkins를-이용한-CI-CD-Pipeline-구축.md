@@ -182,6 +182,12 @@
   - http://localhost:32000/hello-world
   
 - Kubernetes + Ansible 연동
+![image](https://github.com/KwangtaekJung/KwangtaekJung.github.io/assets/78452555/8b000ddc-8a4f-422f-9bdd-4b633c83d523)
+  - K8s Master) create a deployment yaml file
+  - Asnible Server) create  a playbook file for deployment
+  - Ansible Server) execute a playbook file (for development)
+  - Ansible Server) execute a playbook file (for service)
+
 - Ansible에서 Kubernetes 제어하기
 - Ansible playbook으로 Kubernetes Script 실행하기
 - 실습7) Jenkins + Ansible + Kubernetes 연동하기 ①
