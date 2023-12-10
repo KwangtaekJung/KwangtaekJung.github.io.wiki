@@ -196,7 +196,15 @@
   ```
 
 - Ansible에서 Kubernetes 제어하기
+  ```
+  ansible -i ./k8s/hosts kubernetes -m ping -u kt79j
+  ansible windows -m win_ping
+  ```
+  - Ansible에서 Windows로 ssh-key-copy 문제점
+    - https://www.inflearn.com/questions/686434/ssh-copy-id-%EC%97%90%EB%9F%AC-%EB%AC%B8%EC%9D%98  `=> 이 방법으로 안됨`
+
 - Ansible playbook으로 Kubernetes Script 실행하기
+
 - 실습7) Jenkins + Ansible + Kubernetes 연동하기 ①
 - 실습7) Jenkins + Ansible + Kubernetes 연동하기 ②
 - 전체 CI/CD 자동화 프로세스 구성
