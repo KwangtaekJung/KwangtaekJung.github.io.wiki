@@ -208,6 +208,14 @@
 - 실습7) Jenkins + Ansible + Kubernetes 연동하기 ①
 - 실습7) Jenkins + Ansible + Kubernetes 연동하기 ②
 - 전체 CI/CD 자동화 프로세스 구성
+![image](https://github.com/KwangtaekJung/KwangtaekJung.github.io/assets/78452555/a7d28bd2-7868-465b-a19b-927d01e8657f)
+  - Post-build Actions
+    - SSH Server: ansible-host
+    - Exec command
+      - ansible-playbook -i ./k8s/hosts create-cicd-devops-image.yml --limit ansible-server
+  - Post-build Actions
+    - Build Other projects
+      - Deploy on Kubernetes CD (CD job) => My-k8s-Project-using-Ansible
 - 실습8) Jenkins를 이용한 CI/CD 자동화 파이프라인 구축하기 ①
 - 실습8) Jenkins를 이용한 CI/CD 자동화 파이프라인 구축하기 ②
 - Updated) VM 환경의 K8s에 배포하기 - Windows, MacOS(Intel chip)
