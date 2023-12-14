@@ -229,6 +229,13 @@
   - Delivery Pipeline Plugin 설치
   - New View 생성
 - Jenkins Pipeline 스크립트 사용
+  - Declarative 방식
+  - Scripted(Groovy + DSL) 방식
+  - 차이점
+    - 시작 시 유효성 검사 유무
+    - 특정 Stage 실행 가능 여부
+    - 제어문
+    - Option
 - 실습9) Jenkins Pipeline 생성하기
 - 실습10) Jenkins Pipeline 프로젝트 - Pipeline Syntax 사용
 - 실습11) Jenkins Pipeline 프로젝트 - Maven build pipeline
