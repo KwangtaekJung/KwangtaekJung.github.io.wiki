@@ -206,6 +206,7 @@
 - Ansible playbook으로 Kubernetes Script 실행하기
 
 - 실습7) Jenkins + Ansible + Kubernetes 연동하기 ①
+  - C:\Program Files\Docker\Docker\resources\bin\kubectl.exe 
 - 실습7) Jenkins + Ansible + Kubernetes 연동하기 ②
 - 전체 CI/CD 자동화 프로세스 구성
 ![image](https://github.com/KwangtaekJung/KwangtaekJung.github.io/assets/78452555/a7d28bd2-7868-465b-a19b-927d01e8657f)
