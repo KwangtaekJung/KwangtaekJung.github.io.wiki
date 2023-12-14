@@ -236,6 +236,8 @@
     - 특정 Stage 실행 가능 여부
     - 제어문
     - Option
+    - ![image](https://github.com/KwangtaekJung/KwangtaekJung.github.io/assets/78452555/1e83e8c1-6ecc-47b2-8f74-6371226e7758)
+
 - 실습9) Jenkins Pipeline 생성하기
 - 실습10) Jenkins Pipeline 프로젝트 - Pipeline Syntax 사용
 - 실습11) Jenkins Pipeline 프로젝트 - Maven build pipeline
