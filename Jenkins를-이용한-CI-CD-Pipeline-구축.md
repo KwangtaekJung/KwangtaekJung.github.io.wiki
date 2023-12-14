@@ -225,21 +225,16 @@
 ## 섹션 5. Advanced Jenkins 사용 ① - Pipeline
 8강 ∙ 1시간
 - 섹션 소개
-00 : 59
 - Delivery Pipeline 사용
-11 : 16
+  - Delivery Pipeline Plugin 설치
+  - New View 생성
 - Jenkins Pipeline 스크립트 사용
-02 : 40
 - 실습9) Jenkins Pipeline 생성하기
-07 : 30
 - 실습10) Jenkins Pipeline 프로젝트 - Pipeline Syntax 사용
-10 : 25
 - 실습11) Jenkins Pipeline 프로젝트 - Maven build pipeline
-08 : 00
 - 실습12) Jenkins Pipeline 프로젝트 - Tomcat 서버에 배포
-06 : 30
 - 실습13) Jenkins Pipeline 프로젝트 - Docker 컨테이너에 배포
-13 : 02
+
 
 ## 섹션 6. Advanced Jenkins 사용 ② - SonarQube, Multi nodes
 8강 ∙ 1시간 14분
