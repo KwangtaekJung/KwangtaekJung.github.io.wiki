@@ -301,7 +301,36 @@ pipeline {
   }
 ```
 - 실습17) Jenkins Node 추가하기
+  - Jenkins Slave
+    - Remote에서 실행되는 Jenkins 실행 Node
+    - Jenkins Master의 요청 처리
+    - Master로부터 전달된 Job 실행
+    - 다양한 운영체제에서 실행 가능
+    - Jenkins 프로젝트 생성 시 특정 Slave를 선택하여 실행 가
+  - Windows, MacOS intel chip) 
+    - docker run --privileged --name jenkins-node1 -itd -p 30022:22 -e container=docker -v /sys/fs/cgroup:/sys/fs/cgroup --cgroupns=host edowon0623/docker:latest /usr/sbin/init
+  - MacOS silicon chip, m1) 
+    - docker run --privileged --name jenkins-node1 -itd -p 30022:22 -e container=docker -v /sys/fs/cgroup:/sys/fs/cgroup:rw --cgroupns=host  edowon0623/docker-server:m1 /usr/sbin/init
+  - Jenkins Node에 JDK 설치
+  ```
+  yum install -y ncurses git
+  yum list java*jdk-devel
+  yum install -y java-11-openjdk-devel.x86_64
+  ```
+  - Master -> Slave간 ssh-copy-id
+  - Jenkins 관리 -> Nodes : slave1 추가
+  - My-First-Project > 구성 > Restirct where this project can be run > slave1 설정
+
 - 실습18) Jenkins Slave Node에서 빌드하기
+  - 동일 방법으로 신규 서버(slave2) 추가
+  - My-Third-Pipeline 프로젝트 > Pipeline Script 수정
+```
+pipiline {
+  agent {
+    label 'slave1'
+  }
+...
+```
 
 ## 섹션 7. 상용 클라우드 환경에 배포하기
 11강 ∙ 1시간 36분
