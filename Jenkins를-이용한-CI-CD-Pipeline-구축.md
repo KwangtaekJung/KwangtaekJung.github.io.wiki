@@ -337,25 +337,40 @@ pipiline {
 - 섹션 소개
 00 : 47
 - 배포를 위한 AWS Cloud 환경 구성하기
-02 : 46
 - 이미지를 이용하여 AWS EC2 생성하기
-16 : 04
 - 실습19) AWS EC2에 Jenkins 서버 설치하기
-13 : 03
+```
+- https://maven.apache.org/download.cgi
+- Maven 설치 (EC2에서 실행, Maven 버전은 변경될 수 있으니, 위 사이트에서 버전 확인 필요)
+  sudo amazon-linux-extra install epel -y
+  cd /opt
+  ls -ltr
+  sudo wget https://mirror.navercorp.com/apache/maven/maven-3/3.8.6/binaries/apache-maven-3.8.6-bin.tar.gz
+  sudo tar -xvf apache-maven-3.8.6-bin.tar.gz
+  sudo mv apache-maven-3.8.6-bin.tar.gz maven
+  cd maven/
+  vi ~/.bash_profile
+  source ~/.bash_profile
+-  .bash_profile 수정
+  M2_HOME=/opt/maven
+  M2=/opt/maven/bin
+  PATH=$PATH:$M2:$M2_HOME
+- https://pkg.jenkins.io/redhat-stable/
+- Jenkins 설치 (EC2에서 실행)
+  sudo amazon-linux-extra install epel -y
+  sudo wget -O /etc/yum.repos.d/jenkins.repo https://pkg.jenkins.io/redhat-stable/jenkins.repo
+  sudo rpm --import https://pkg.jenkins.io/redhat-stable/jenkins.io.key
+  sudo yum install jenkins
+- Jenkins 초기 암호 확인
+  cat /var/lib/jenkins/secrets/initialAdminPassword
+```
 - 실습20) AWS EC2에 Docker 서버 설치하기
-03 : 09
 - 실습21) AWS EC2에 Tomcat 서버 설치하기
-07 : 48
 - 실습22) AWS EC2에 Ansible 서버 설치하기
-10 : 40
 - 실습23) AWS EC2에 SonarQube 설치하기
-09 : 31
 - 실습24) Jenkins를 이용하여 Tomcat 서버에 배포하기
-07 : 36
 - 실습25) Jenkins를 이용하여 Docker 서버에 배포하기
-14 : 40
 - 실습26) Jenkins를 이용하여 Ansible 서버에 배포하기
-10 : 17
 
 ## 섹션 8. 실습 환경을 위한 필수 SW
 9강 ∙ 1시간 22분
