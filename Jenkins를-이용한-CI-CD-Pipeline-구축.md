@@ -226,8 +226,10 @@
 8강 ∙ 1시간
 - 섹션 소개
 - Delivery Pipeline 사용
+  - 빌드 후 조치 > Build Other Project 설정
   - Delivery Pipeline Plugin 설치
-  - New View 생성
+    - This plugin visualize Delivery Pipelines.
+    - New View 생성 가능
 - Jenkins Pipeline 스크립트 사용
   - Declarative 방식
   - Scripted(Groovy + DSL) 방식
@@ -241,8 +243,24 @@
 - 실습9) Jenkins Pipeline 생성하기
 - 실습10) Jenkins Pipeline 프로젝트 - Pipeline Syntax 사용
 - 실습11) Jenkins Pipeline 프로젝트 - Maven build pipeline
+```
+pipeline {
+    agent any
+    stages {
+        stage('Git clone') {
+            steps {
+                git 'https://github.com/joneconsulting/jenkins_pipeline_script';
+            }
+        }
+...
+```
 - 실습12) Jenkins Pipeline 프로젝트 - Tomcat 서버에 배포
+  - Pipeline Script에 Tomcat 배포 내용 추가 using Pipeline Syntax
+    - Pipeline Syntax > Snippet Generator > deploy: Deploy war/jar to c container
 - 실습13) Jenkins Pipeline 프로젝트 - Docker 컨테이너에 배포
+  - Pipeline Script에 Docker 컨테이너 배포 추가 using Pipeline Syntax
+    - Pipeline Syntax > Snippet Generator > sshPublisher: Send build artifacts over SSH
+
 
 
 ## 섹션 6. Advanced Jenkins 사용 ② - SonarQube, Multi nodes
