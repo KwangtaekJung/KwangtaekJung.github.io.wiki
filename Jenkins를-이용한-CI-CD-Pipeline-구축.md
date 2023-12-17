@@ -266,21 +266,27 @@ pipeline {
 ## 섹션 6. Advanced Jenkins 사용 ② - SonarQube, Multi nodes
 8강 ∙ 1시간 14분
 - SonarQube 사용하기
-07 : 16
+  - https://www.sonarqube.org
+    - Code Quality Assurance tool -> Issues + Defect + Code Complexity
+  - docker pull sonarqube
+  - docker run --rm -p 9000:9000 --name sonarqube sonarqube
+  - http://localhost:9000 (admin/admin -> admin/admin123)
 - 실습14) SonarQube + Maven 프로젝트 사용하기
-07 : 26
+  - Maven Project에 Plugin 설정 추가
+    - https://docs.sonarsource.com/sonarqube/latest/analyzing-source-code/scanners/sonarscanner-for-maven/
+    - https://docs.sonarsource.com/sonarqube/latest/analyzing-source-code/scanners/sonarscanner-for-gradle/
+  - SonarQube Token 생성
+    - My Account > Secutiry > Generate Tokens(User Token 생성)
+  - Maven에서 SonarQube 빌드
+    - mvn sonar:sonar -Dsonar.host.url=http://IP_address:9000 -Dsonar.login=[the-sonar-token]
+  - Windows Powershell 등에서 명령어 오류가 발생하면 다음과 같이 인용부호(작은따옴표)를 붙이고 실행
+    - mvn sonar:sonar '-Dsonar.host.url=http://IP_address:9000''-Dsonar.login=[the-sonar-token]'
 - 실습15) Bad code 조사하기
-06 : 42
 - Jenkins + SonarQube 연동
-04 : 15
 - 실습16) SonarQube 사용을 위한 Pipeline 사용하기
-04 : 16
 - Jenkins Multi nodes 구성하기 - Master + Slaves
-02 : 26
 - 실습17) Jenkins Node 추가하기
-23 : 47
 - 실습18) Jenkins Slave Node에서 빌드하기
-18 : 41
 
 ## 섹션 7. 상용 클라우드 환경에 배포하기
 11강 ∙ 1시간 36분
