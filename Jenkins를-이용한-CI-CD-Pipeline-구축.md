@@ -414,6 +414,18 @@ pipiline {
   - Termius for Windows
 - AWS EC2 인스턴스 생성
 - AWS EC2 인스턴스 접속
+  - aws coreetto 다운로드
+    - sudo curl -L https://corretto.aws/downloads/latest/amazon-corretto-11-x64-linux-jdk.rpm -o aws_corretto_jdk11.rpm
+  - jdk11 설치
+    - sudo yum localinstall aws_corretto_jdk11.rpm.rpm
+  - java 버전 확인
+    - java -version
+    - javac -version
+  - 다운받은 패키지 삭제
+    - rm -rf aws_corretto_jdk11.rpm
+  - java 버전 변경
+    - sudo /usr/sbin/alternatives --config java
+
 - 강의를 마치며
 
 ## 섹션 9. Appendix
