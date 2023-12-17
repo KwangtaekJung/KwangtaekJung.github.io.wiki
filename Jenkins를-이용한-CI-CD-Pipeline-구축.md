@@ -361,6 +361,8 @@ pipiline {
   sudo wget -O /etc/yum.repos.d/jenkins.repo https://pkg.jenkins.io/redhat-stable/jenkins.repo
   sudo rpm --import https://pkg.jenkins.io/redhat-stable/jenkins.io.key
   sudo yum install jenkins
+- Jenkins 상태 확인 및 시
+  sudo systemctl status jenkins -> sudo systemctl start jenkins
 - Jenkins 초기 암호 확인
   cat /var/lib/jenkins/secrets/initialAdminPassword
 ```
