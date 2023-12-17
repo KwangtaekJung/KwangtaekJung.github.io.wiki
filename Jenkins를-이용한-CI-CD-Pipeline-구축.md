@@ -283,8 +283,23 @@ pipeline {
     - mvn sonar:sonar '-Dsonar.host.url=http://IP_address:9000''-Dsonar.login=[the-sonar-token]'
 - 실습15) Bad code 조사하기
 - Jenkins + SonarQube 연동
+  - Manage jenkins -> Plugin Manager -> Avaiable
+    - SonarQube Scanner for Jenkins
+  - Manage Jenkins -> Manage Credentials -> Add Credintials
+  - Manage Jenkins -> Configure System -> SonarQube servers (Jenkins 관리 -> System)
+
 - 실습16) SonarQube 사용을 위한 Pipeline 사용하기
+  - Pipeline Script에 SonarQube 추가하
 - Jenkins Multi nodes 구성하기 - Master + Slaves
+```
+  stage('SonarQube analysis') {
+    steps {
+        withSonarQubeEnv('SonarQube-server') {
+            sh 'mvn sonar:sonar'
+        }
+    }
+  }
+```
 - 실습17) Jenkins Node 추가하기
 - 실습18) Jenkins Slave Node에서 빌드하기
 
