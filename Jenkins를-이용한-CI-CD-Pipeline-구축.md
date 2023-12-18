@@ -422,8 +422,17 @@ SonarQube 테스트
 ```
 
 - 실습24) Jenkins를 이용하여 Tomcat 서버에 배포하기
+  - Jenkins 관리 > Plugins > Deploy to container Plugin 설치
+  - Jenkins 관리 > Tools > Maven > Add Maven
+  - New Item > Maven Project > 빌드 후 조치 > Deploy war/ear to a container
+ 
 - 실습25) Jenkins를 이용하여 Docker 서버에 배포하기
+  - Jenkins 관리 > Plugins > Publish Over SSH 설치
+  - Jenkins 관리 > System > SSH Servers > docker-server 추가
+  - New Item > Maven Project > 빌드 후 조치 > Send build artifacts over SSH
+
 - 실습26) Jenkins를 이용하여 Ansible 서버에 배포하기
+- Jenkins 관리 > System > SSH Servers > ansible-server 추가
 
 ## 섹션 8. 실습 환경을 위한 필수 SW
 9강 ∙ 1시간 22분
