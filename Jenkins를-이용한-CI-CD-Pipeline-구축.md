@@ -368,7 +368,30 @@ pipiline {
 ```
 - 실습20) AWS EC2에 Docker 서버 설치하기
 - 실습21) AWS EC2에 Tomcat 서버 설치하기
+```
+https://tomcat.apache.org/download-90.cgi  (다운로드 가능한 최신 버전 확인 후 진행)
+  apache-tomcat-9.0.68.tar.gz
+AWS의 EC2에 Tomcat Server 설치
+  sudo amazon-linux-extras install epel -y
+  cd /opt
+  wget https://mirror.navercorp.com/apache/tomcat/tomcat-9/v9.0.68/bin/apache-tomcat-9.0.68.tar.gz
+  tar –xvzf apache-tomcat-9.0.68.tar.gz
+  chmod +x /opt/apache-tomcat-9.0.68.tar.gz
+  ln –s /opt/apache-tomcat-9.0.68/bin/startup.sh /usr/local/bin/tomcat_startup
+  ln –s /opt/apache-tomcat-9.0.68/bin/shutdown.sh /usr/local/bin/tomcat_shutdown
+```
+
 - 실습22) AWS EC2에 Ansible 서버 설치하기
+```
+AWS의 EC2에 Ansible Server 설치
+  sudo amazon-linux-extras install epel -y
+  sudo yum install –y ansible
+  ssh-keygen
+  ssh-copy-id ec2-user@[ec2_ip_address] 
+Ansible Test
+  ssh ec2-user@[ec2_ip_address]
+```
+
 - 실습23) AWS EC2에 SonarQube 설치하기
 - 실습24) Jenkins를 이용하여 Tomcat 서버에 배포하기
 - 실습25) Jenkins를 이용하여 Docker 서버에 배포하기
