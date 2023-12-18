@@ -405,6 +405,22 @@ Ansible Test
 ```
 
 - 실습23) AWS EC2에 SonarQube 설치하기
+```
+EC2 인스턴스 타입 변경 
+  t2.micro -> t2.small
+SonarQube 설치
+  sudo amazon-linux-extras install epel -y
+  sudo mkdir /opt/sonarqube
+  cd /opt/sonarqube
+  sudo wget https://binaries.sonarsource.com/Distribution/sonarqube/sonarqube-7.6.zip
+  sudo unzip sonarqube-7.6.zip
+  sudo chown -R ec2-user:ec2-user /opt/sonarqube/
+SonarQube 실행
+  ./bin/[사용하는 OS]/sonar.sh start
+SonarQube 테스트
+  http://[public ip address]:9000/ 
+```
+
 - 실습24) Jenkins를 이용하여 Tomcat 서버에 배포하기
 - 실습25) Jenkins를 이용하여 Docker 서버에 배포하기
 - 실습26) Jenkins를 이용하여 Ansible 서버에 배포하기
