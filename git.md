@@ -45,6 +45,17 @@ git stash store [-m|--message <message>] [-q|--quiet] <commit>
   - 현재 브렌치의 원격 추적(tracking)에 대한 정보도 포함되어 있다.
   - git remote show origin 
 
+## git credential 설정
+- git config --global user.name XXXXX
+- git config --global user.email XXXXX
+- git config --global credential.helper store
+- git pull 등의 명령어 수행 시 최초 1회만 Username/Passwrod 설정하면 이후부터는 입력하지 않아도 됨.
+- git config 파일 위치
+  - local: .git/config
+  - global: ~/.gitconfig
+- git credential 파일 위치
+  - ~/.git-credentials
+
 ### 참고
 - [git push -u 옵션 사용 이유](https://wotres.tistory.com/entry/git-push-u-%EC%98%B5%EC%85%98-%EC%82%AC%EC%9A%A9-%EC%9D%B4%EC%9C%A0)  
 - [git log 명령어](https://dololak.tistory.com/338)  
