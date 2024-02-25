@@ -113,7 +113,7 @@
 
 ### Vue.js 학습 속성 로드맵
 - [Vue 3 시작하기](https://github.com/KwangtaekJung/inflearn-learn-vue-js/wiki)
-- Vue.js 중급 강좌 - 웹앱 제작으로 배어보는 Vue.js, ES6, Vuex
+- [Vue.js 중급 강좌 - 웹앱 제작으로 배어보는 Vue.js, ES6, Vuex]
 - Vue 3 중급 - Composition API
 - Vue.js 끝장내기 - 실무에 필요한 모든 것
 
