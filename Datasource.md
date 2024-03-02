@@ -1,3 +1,15 @@
+## Spring과 H2 DB
+- ymal 설정
+  - spring boot에서는 아래와 같은 yaml 설정을 하지 않아도 h2 의존성만 설정되어 있으면 자동으로 H2를 사용할 수 있다.??
+```
+spring:
+  config:
+    activate:
+      on-profile: test
+  jpa:
+    database: H2
+```
+
 ## Spring Boot에서 Datasource를 설정하는 방법, 그리고 HikariCP 연동하기
 - Spring Boot에서 HikariCP를 기본으로 사용하기 때문에 별도 설정이 필요하지 않다. 
 ### 자동 설정
