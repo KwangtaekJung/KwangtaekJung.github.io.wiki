@@ -8,7 +8,7 @@
 - [[git]]  
 - [[Gradle]]  
 - [[Map Struct]]  
-- [[jackson]]  
+- [[jackson]]  https://github.com/KwangtaekJung/KwangtaekJung.github.io/wiki/Home/_history
 - [[ELK Stack]]  
 - [[WSL]]
 - [[Vim]]
@@ -105,6 +105,7 @@
 
 ### Spring Batch
 - [스프링 배치 - Spring Boot 기반으로 개발하는 Spring Batch](https://github.com/KwangtaekJung/inflearn_spring_batch/wiki) `=> kt79.jung@samsung.com`
+- [[스프링 배치 입문] 예제로 배우는 Sping Batch]]
 
 ### ElasticSearch
 - [ELK 스택 (ElasticSearch, Logstash, Kibana) 으로 데이터 분석] `=> 무료`
