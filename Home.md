@@ -104,6 +104,7 @@
 - [[실습으로 배우는 그라파나]]
 
 ### Spring Batch
+- [[개념 정리]]
 - [스프링 배치 - Spring Boot 기반으로 개발하는 Spring Batch](https://github.com/KwangtaekJung/inflearn_spring_batch/wiki) `=> kt79.jung@samsung.com`
 - [[스프링 배치 입문] 예제로 배우는 Sping Batch]]
 
