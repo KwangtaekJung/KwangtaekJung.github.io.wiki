@@ -119,6 +119,9 @@
 - Vue 3 중급 - Composition API
 - Vue.js 끝장내기 - 실무에 필요한 모든 것
 
+## Python
+- [파이썬으로 시작하는 친절한 코딩 클래스]
+
 ### 기타 강의
 - [Spring Boot Actuator](https://github.com/KwangtaekJung/inflarn_spring_boot_actuator/wiki) `-> 무료`
 
