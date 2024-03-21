@@ -121,7 +121,7 @@
 
 ## Python
 - [파이썬으로 시작하는 친절한 코딩 클래스](https://github.com/KwangtaekJung/CIC_Getting_Start_Python/wiki)
-- [파이썬 웹 프로그래밍 제대로 배우기]
+- [[Python(파이썬) 웹프로그래밍_Flask(플라스크) 제대로 배우기 Part.1(기초1) ]]
 
 ### 기타 강의
 - [Spring Boot Actuator](https://github.com/KwangtaekJung/inflarn_spring_boot_actuator/wiki) `-> 무료`
