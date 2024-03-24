@@ -54,7 +54,6 @@
 - 마이크로 프레임워크(Micro Framework)
   - 파이썬: Flask(WSGI 구현체인 Werkzeug와 템플릿 Jinja2), Bottle
   - 루비: 시나트라(Sinatra) => 마이크로 프레임워크의 원조
-  - 
   - 웹 프로그래밍에 있어서 가장 핵심적은 요소 만을 포함하고 있는 프레임워크
 - 풀스택 프레임워크(Full Stack Framework)
   - 파이썬: Django, Web2py, Turbogear
