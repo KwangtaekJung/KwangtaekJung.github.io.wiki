@@ -51,8 +51,30 @@
     - 벡자이그는 WSGI 코어와 URL 라우팅을 지원하고 있다.
 
 ## 7 차시[파이썬 프레임워크, Jinja2 템플릿엔진]
+- 마이크로 프레임워크(Micro Framework)
+  - 파이썬: Flask(WSGI 구현체인 Werkzeug와 템플릿 Jinja2), Bottle
+  - 루비: 시나트라(Sinatra) => 마이크로 프레임워크의 원조
+  - 
+  - 웹 프로그래밍에 있어서 가장 핵심적은 요소 만을 포함하고 있는 프레임워크
+- 풀스택 프레임워크(Full Stack Framework)
+  - 파이썬: Django, Web2py, Turbogear
+  - 자바: Spring Framework
+  - 루비: 레일즈(Rails)
+  - 웹 프로그래밍을 할 때 필요로 하는 모든 것들을 종합적으로 갖추고 있는 프레임워크
+    - 인증과 권한, ORM, 템플릿 라이브러리, 국제화와 지역화, 관리자, 보안 등의 여러 요소를 갖춤
+
+- Jinja2 템플릿 엔진
+  - Flask 설치할 때 같이 설치되기 때문에 별도 설치 불필요하다.
+  - Flask의 템플릿 파일들은 기본적으로 /templates에 저장된다.
 
 ## 8 차시[Jinja2 템플릿 엔진 표현식]
+- `{%` : 템플릿에서 프로그램 영역을 넣기 위해 시작하는 기호, block_start_string
+- `%}` : 프로그램 영역 기술을 끝내고 프로그래밍 영역을 종료하기 위해 사용하는 기호, block_end_string 
+- `{{` : 변수를 출력하기 위해 시작하는 기호, variable_start_string
+- `}}` : 변수 출력이 끝나고 나서 사용하는 기호, variable_end_string
+- `{#` : 주석을 넣기 위해 사용하는 기호, comment_start_string
+- `#}` : 주석을 넣고 종료하기 위해 사용하는 기호, comment_end_string
+
 
 ## 9 차시[템플릿 상속]
 
