@@ -14,7 +14,7 @@
 - WSGI (Web Server Gateway Interface)
   - WSGI는 python application(python script)이 웹 서버와 통신하기 위한 표준 인터페이스이며, 파이썬 프레임워크이다.
   - 프로토콜과 비슷하게 웹서버와 파이썬 애플리케이션이 통신하기 위한 규약이라고 생각하면 된다.
-  - ![image](https://github.com/KwangtaekJung/KwangtaekJung.github.io/assets/78452555/9a510455-8154-4773-8ff7-70732dacab92)
+  - <img src="https://github.com/KwangtaekJung/KwangtaekJung.github.io/assets/78452555/9a510455-8154-4773-8ff7-70732dacab92" width=700>
   - Nginx, Apache와 같은 서버들은 django, flask로 작성한 web application을 이해하지 못한다. 이 때 WSGI를 이용해 웹 서버와 우리가 작성한 애플리케이션이 서로 통신할 수 있다.
 - WSGI Server(Middleware)
   - 웹 서비스를 개발하다 보면 공통적으로 사용하는 기능들이 있다.
@@ -76,8 +76,13 @@
 
 
 ## 9 차시[템플릿 상속]
+- {% extends "<부모 템플릿의 이름>" %}
+- {% block %} <대체할 코드> {% endblock %}
+- <img src="https://github.com/KwangtaekJung/KwangtaekJung.github.io/assets/78452555/ef268dfe-1148-4346-af64-2656f7fedd2a" width=700>
+
 
 ## 10 차시[부트스트랩을 이용한 간단한 메뉴바 만들기]
+- 여기서 부터는 나중에 수강하자!!
 
 ## 11 차시[Jinja2 템플릿 로드]
 
