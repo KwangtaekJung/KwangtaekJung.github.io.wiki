@@ -48,8 +48,14 @@
   - 현재 프로젝트를 Git으로 형상 관리 하기
     - 방법1) VCS > Enable Version Control Integration ==> 이미 GitHub에 만들어져 있는 Repository로 Push 한다.
     - 방법2) VCS > Share Project On GitHub ==> GitHub에 새로운 Repository를 만든다.
-  - 로컬에서 형상 관리 연결 해제하기
-    - .git 폴더를 수동으로 삭제한다.
-    - IDE에서 하는 방법은??
+  - 로컬에서 형상 관리 연동 해제하기
+    - 방버1) .git 폴더를 수동으로 삭제한다.
+    - 방법2) Terminal에서 하는 방법
+      ```
+      git remote -v   ==> 현재 연동 확인
+      git remote remove 원격저장소이름
+      ```
+    - 방법3) IDE에서 하는 방법
+      - Settings > Version Control > Directory Mappings에서 연동 해제를 원하는 Directory remove
 - Gitgist
 ## VCS Operation, Branches 이해, Git 명령어 이해 및 실무 실습
