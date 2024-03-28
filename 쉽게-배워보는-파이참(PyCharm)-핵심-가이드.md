@@ -1,0 +1,16 @@
+# 섹션7: 코드 자동 완성
+- 심볼 완성
+  - Alt + Enter
+- 기본 완성
+  - Ctrl + (Alt) + Space
+- Hipple 완성
+  - Alt + (Shift) + /
+- Intentions
+  - `Alt + Enter`를 통해 자동 완성
+- Postfix Completion
+  - `arg. + 구문` + Enter
+  - 예) `abcd.print + Enter` ==> print(abcd)
+- Surround With
+  - Ctrl + Alt + T
+- Live Template
+  - 템플릿 등록 -> 키설정 -> 사용
