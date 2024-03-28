@@ -31,6 +31,16 @@ git stash store [-m|--message <message>] [-q|--quiet] <commit>
 - git stash clear `=>stash에 저장된 내용 전부 삭제`
 - git stash drop `=>개별 stash 저장 내용을 삭제`
 
+## 로컬 저장소와 원격 저장소 연동
+- git remote add origin Repository URL ==> origin은 원격저장소의 이름(별칭)인데 다른 이름으로 해도 된다.
+- git remote -v
+- git remote remove origin ==> 연동 해제
+
+## 원격 저장소의 정보를 조회 
+  - 현재 브렌치의 원격 추적(tracking)에 대한 정보도 포함되어 있다.
+  - git remote show origin 
+
+
 ## 원격 브렌치 기준으로 로컬 브렌치 생성하기
 - 원격 브렌치와 같은 이름으로 로컬 브렌치 생성
   - git branch -t origin/main
@@ -41,9 +51,6 @@ git stash store [-m|--message <message>] [-q|--quiet] <commit>
     - git branch push -u origin my-branch  `=> my-branch 원격 브렌치 생성하면서 추적하는 로컬에서 추적하는 원격 브렌치도 my-brach로 설정한다.`
     - 참고로, 이미 remote branch(aaaa)가 만들어져 있고 여기를 추적하도록 설정하고 싶다면,
       - git branch --set-upstream-to=origin/aaaa aaaa
-## 원격 저장소의 정보를 조회 
-  - 현재 브렌치의 원격 추적(tracking)에 대한 정보도 포함되어 있다.
-  - git remote show origin 
 
 ## git credential 설정
 - git config --global user.name XXXXX
