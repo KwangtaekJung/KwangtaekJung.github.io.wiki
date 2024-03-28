@@ -1,30 +1,30 @@
 # 섹션 7: 코드 자동 완성
 ## 다양한 자동 완성, Live Template
 - 심볼 완성
-  - Alt + Enter
+  - `Alt + Enter`
 - 기본 완성
-  - Ctrl + (Alt) + Space
+  - `Ctrl + (Alt) + Space`
 - Hipple 완성
-  - Alt + (Shift) + /
+  - `Alt + (Shift) + /`
 - Intentions
   - `Alt + Enter`를 통해 자동 완성
 - Postfix Completion
   - `arg. + 구문` + Enter
   - 예) `abcd.print + Enter` ==> print(abcd)
 - Surround With
-  - Ctrl + Alt + T
+  - `Ctrl + Alt + T`
 - Live Template
   - 템플릿 등록 -> 키설정 -> 사용
 
 # 섹션 8: 기타 유용한 기능
 ## 코드 스타일, 북마크 기타 실행, 뷰모드, 추천 플로그인 설치 및 사용
 - Code Style
-  - Ctrl + Alt + L
-  - Ctrl + Alt + Shift + L
+  - `Ctrl + Alt + L`
+  - `Ctrl + Alt + Shift + L`
 - Bookmarks
   - `F11` => Bookmark 등록
-  - 'Ctrl + F11` => 특정 키로 Bookmark 등록
-  - 'Shift + F11'
+  - `Ctrl + F11` => 특정 키로 Bookmark 등록
+  - `Shift + F11`
 
 - Always Select Opened File
 
