@@ -58,4 +58,31 @@
     - 방법3) IDE에서 하는 방법
       - Settings > Version Control > Directory Mappings에서 연동 해제를 원하는 Directory remove
 - Gitgist
+
 ### VCS Operation, Branches 이해, Git 명령어 이해 및 실무 실습
+- 참고
+  - https://blog.outsider.ne.kr/666
+  - https://noonsong.tistory.com/22
+- Git Branches: `Ctrl + Alt + Back Quote`
+- Fetch + Merge(=Pull)  ==> 여기서 Merge는 Remote의 내용을 Local로 Merge 하는 것!!
+- Merge
+  - Local Branch간에 Merge 하는 것 (Local Featuer Branch -> Local Main Branch)
+
+## 섹션 10: 기타 프레임워크 연동 & 가상 환경(아나콘다) 함께 배우기
+### 아나콘다 가상 환경, R 프로그래밍, Flask, Django, 기본 연동
+- Anaconda 설치 및 필요한 패키지 설치
+  ```
+  conda create -n section10 python=3.6  ==> Anaconda distribution Repository 에서 설치된다.
+  conda info -envs
+  activate section10
+  conda list
+  conda install matplotlib scikit-learn
+  conda deactivate
+  ```
+  - 현재 프로젝트에서 Add Python Interpreter로 Conda Environment의 Interpreter 지정한다.
+  - 가상 환경 삭제
+  ```
+  deactivate
+  conda remove -n section10 -all
+  ```
+
