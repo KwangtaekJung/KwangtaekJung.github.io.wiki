@@ -1,5 +1,5 @@
-# 섹션 7: 코드 자동 완성
-## 다양한 자동 완성, Live Template
+## 섹션 7: 코드 자동 완성
+### 다양한 자동 완성, Live Template
 - 심볼 완성
   - `Alt + Enter`
 - 기본 완성
@@ -16,8 +16,8 @@
 - Live Template
   - 템플릿 등록 -> 키설정 -> 사용
 
-# 섹션 8: 기타 유용한 기능
-## 코드 스타일, 북마크 기타 실행, 뷰모드, 추천 플로그인 설치 및 사용
+## 섹션 8: 기타 유용한 기능
+### 코드 스타일, 북마크 기타 실행, 뷰모드, 추천 플로그인 설치 및 사용
 - Code Style
   - `Ctrl + Alt + L`
   - `Ctrl + Alt + Shift + L`
@@ -39,8 +39,8 @@
     - File > New > ignore File > gitignore(여러 가지 선택 가능)
   - [Top downloads for PyCharm Professional](https://plugins.jetbrains.com/search?orderBy=downloads&products=pycharm)
 
-# 섹션 9: Pycharm & github 함께 배우기
-## 로컬스토리지, git 설정, 저장소 Push Git 프로젝트 생성 및 전환, Github Gist 사용법
+## 섹션 9: Pycharm & github 함께 배우기
+### 로컬스토리지, git 설정, 저장소 Push Git 프로젝트 생성 및 전환, Github Gist 사용법
 - Local History
   - `Alt + Back Quote`  > Local History
 - Git
@@ -58,4 +58,4 @@
     - 방법3) IDE에서 하는 방법
       - Settings > Version Control > Directory Mappings에서 연동 해제를 원하는 Directory remove
 - Gitgist
-## VCS Operation, Branches 이해, Git 명령어 이해 및 실무 실습
+### VCS Operation, Branches 이해, Git 명령어 이해 및 실무 실습
