@@ -44,7 +44,7 @@ wsl --set-default-version <Version>
 wsl --set-default <Distribution Name>
 ```
 
-### 홈 디렉토리에서 default WSL 시작하기
+#### 홈 디렉토리에서 default WSL 시작하기
 ```
 wsl ~
 ```
