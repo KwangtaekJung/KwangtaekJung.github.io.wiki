@@ -2,6 +2,11 @@
 - [윈도우10 SSH 접속시 PEM 파일 퍼미션 에러 해결방법](https://techsoda.net/windows10-pem-file-permission-settings/)
 - [WSL의 기본 명령](https://learn.microsoft.com/ko-kr/windows/wsl/basic-commands)
 ***
+#### 사용 가능한 Linux 배포판 나열
+```
+wsl --list --online
+```
+
 #### WSL 설치
 ```
 wsl --install
@@ -20,12 +25,6 @@ wsl --install
 > -enable-wsl1: Microsoft Store 버전의 WSL을 설치하는 동안 "Linux용 Windows 하위 시스템" 선택적 구성 요소를 사용하도록 설정하여 WSL 1을 사용하도록 합니다.  
 > -no-distribution: WSL을 설치할 때 배포를 설치하지 마세요  
 
-
-#### 사용 가능한 Linux 배포판 나열
-```
-wsl --list --online
-```
-
 #### 설치된 Linux 배포판 나열
 ```
 wsl --list --verbose
@@ -43,6 +42,11 @@ wsl --set-default-version <Version>
 #### 기본 Linux 배포판 설정
 ```
 wsl --set-default <Distribution Name>
+```
+
+### 홈 디렉토리에서 default WSL 시작하기
+```
+wsl ~
 ```
 
 #### PowerShell 또는 CMD에서 특정 Linux 배포판 실행
