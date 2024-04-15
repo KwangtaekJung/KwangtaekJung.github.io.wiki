@@ -1,4 +1,19 @@
-### 라우팅 옵션
+### 라우팅 옵션 1
+- HTTP 타입이 달라도 하나의 뷰함수 사용하기
+```
+@app.route("/aurl', methods=['GET', 'POST'])
+def ccc():
+    pass
+```
+- route 데코레이터에 methods 인자가 없으면 뷰함수는 GET 요청만을 처리하게 된다.
+- URL 변수에 기본값 할당하기
+```
+@app.route("/aaa", defaults={'page':'index'})
+@app.route("/aaa/<page>')
+```
+- 브라우저에서 /aaa/를 호출한 경우에는 /aaa/index 형태의 주소를 호출한 것과 같다.
+
+### 라우팅 옵션 2
 - redirect_to
   - 라우팅을 할 때 많이 사용하는 옵션 중에 하나 redirect_to
 ```
