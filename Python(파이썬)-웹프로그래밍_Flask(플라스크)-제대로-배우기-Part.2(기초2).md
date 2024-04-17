@@ -63,8 +63,29 @@
   ```
 
 ### request 객체 사용하기 1
+- Flask에서 HTTP 요청과 응답을 처리하기 위해서는 Request 객체와 Response 객체를 사용한다.
+- flask 모듈에서 request 클래스를 가져온다.
+  ```
+  @app.route('/aaa')
+  def aaa():
+      return "request를 이용한 변수 name 값은 {} 입니다".format(request.args.get('name'))
+  ```
+  - reqeust.args에서 args는 Get 방식으로 전달된 데이터만 접근할 수 있다.
+  ```
+  @app.route('/bbb')
+  def bbb():
+      nameVal = request.args.get("name", "100", type=int)
+      return str(nameVal)
+  ```
+    - HTTP 메세지는 웹서버와 웹브라우저간에 문자열 타입으로만 데이터를 주고 받는다. type 파라미터를 통해 변환할 수 있다.
 
 ### request 객체 사용하기 2
+- request의 values 속성은 GET 또는 POST 메서드로 데이터를 보냈을 때 HTTP 메서드 타입에 상관없이 데이터를 읽어올 수 있는 속성이다.
+  ```
+  @app.route('/abab', methods=["GET", "POST"])
+  def abab():
+      return request.values.get("name", default="no data!!")
+  ```
 
 ### request 객체 사용하기 3
 
