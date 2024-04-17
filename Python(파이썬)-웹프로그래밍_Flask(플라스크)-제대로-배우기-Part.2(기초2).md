@@ -124,9 +124,11 @@
       return "check console"
   ```
   ```
+  [브라우저]
   http://127.0.0.1:5000/eee?dates=2018-11-12&dates=2020-10-04
   ```
   ```
+  [결과]
   [datetime.datetime(2018, 11, 12, 0, 0), datetime.datetime(2020, 10, 4, 0, 0)]
   ```
 
@@ -147,6 +149,7 @@
   print(md)
   ```
   ```
+  [결과]
   MultiDict([('name', 'Hong Gildong')])
   MultiDict([('name', 'Hong Gildong'), ('data', '2000')])
   MultiDict([('name', 'Hong Gildong'), ('data', '2000'), ('dates', '2000년'), ('dates', '2001년')])
