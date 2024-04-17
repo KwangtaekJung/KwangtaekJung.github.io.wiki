@@ -160,6 +160,48 @@
 - deepcopy(깊은 복사): 리스트 타입의 메모리 주소가 아니라 그 데이터를 복사한다.
 
 ### Lesson 07 MultiDict 타입 2
+- append, extend의 차이
+  ```
+  x=[1,2,3]
+  x.append([4,5])
+  x
+  >>> [1,2,3,[4,5]]
+  ```
+  ```
+  y=[1,2,3]
+  y.extend([4,5])
+  y
+  >>> [1,2,3,4,5]
+  ```
+  ```
+  md.add('ani', ['dog', 'cat'])
+  print(md)
+  md_copy = md.copy()
+  md_deepcopy = md.deepcopy()
+  print(md_copy)
+  print(md_deepcopy)
+  md_copy['ani'].extend(['cat2'])
+  print(md_copy)
+  md_deepcopy['ani'].extend(['cat3'])
+  print(md_deepcopy)
+  print(md)
+  ```
+  ```
+  [결과]
+  MultiDict([('ani', ['dog', 'cat'])])
+  MultiDict([('ani', ['dog', 'cat'])])
+  MultiDict([('ani', ['dog', 'cat'])])
+  MultiDict([('ani', ['dog', 'cat', 'cat2'])])
+  MultiDict([('ani', ['dog', 'cat', 'cat3'])])
+  MultiDict([('ani', ['dog', 'cat', 'cat2'])])
+  ```
+- pop
+  - get 메소드와 유사한 동작을 하지만 기능적인 차이가 있다.
+  - pop은 변수 키의 키값을 복사하는 것이 아니라 MultiDict 데이터 변수에서 변수 키를 제거하고 그 값을 리턴한다. (잘라내기 한다.)
+- poplist
+  - 같은 이름의 변수 키로 여러 값이 들어 있을 때 이 값들을 꺼내올 때 사용한다. 기존의 MultiDict 변수의 키는 제거된다.
+- update
+  - MultiDict 타입 변수에 다른 MultiDict 타입 변수의 내용을 삽입할 때 사용한다.
 
 ### Lesson 08 WSGI 표준 환경 변수
 
