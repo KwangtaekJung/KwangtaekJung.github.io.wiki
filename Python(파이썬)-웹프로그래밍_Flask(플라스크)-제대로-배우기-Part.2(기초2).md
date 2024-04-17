@@ -77,7 +77,7 @@
       nameVal = request.args.get("name", "100", type=int)
       return str(nameVal)
   ```
-    - HTTP 메세지는 웹서버와 웹브라우저간에 문자열 타입으로만 데이터를 주고 받는다. type 파라미터를 통해 변환할 수 있다.
+
 
 ### request 객체 사용하기 2
 - request의 values 속성은 GET 또는 POST 메서드로 데이터를 보냈을 때 HTTP 메서드 타입에 상관없이 데이터를 읽어올 수 있는 속성이다.
@@ -88,6 +88,29 @@
   ```
 
 ### request 객체 사용하기 3
+- HTTP 메세지는 웹서버와 웹브라우저간에 문자열 타입으로만 데이터를 주고 받는다. type 파라미터를 통해 변환할 수 있다.
+- type의 값으로 기본 타입 외에 함수나 클래스(인스턴스)를 사용할 수 있다.
+  ```
+  @app.route('/ccc', methods=["GET", 'POST"'])
+  def ccc():
+      print(request.values.get("date", "2018-05-25", type=userDateType("%Y-%m-%d")))
+      return "콘솔을 통해 확인해보세요"
+  ```
+- get 메서드에서 datetime 객체를 사용하기 위해서는 __call__ 메서드를 정의해야 한다.
+  ```
+  class userDateType:
+      def __init__(self, format):
+          self.format=format
+
+      def __call__(self, *args, **kwargs):
+          return datetime.strptime(args[0], self.format)
+
+
+  @app.route('/ddd', methods=["GET", 'POST"'])
+  def ddd():
+      print(request.values.get("date", "2018-05-25", type=userDateType("%Y-%m-%d")))
+      return "콘솔을 통해 확인해보세요"
+  ```
 
 ### MultiDict 타입 1
 
