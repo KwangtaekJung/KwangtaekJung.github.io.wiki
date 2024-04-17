@@ -91,6 +91,11 @@
 - HTTP 메세지는 웹서버와 웹브라우저간에 문자열 타입으로만 데이터를 주고 받는다. type 파라미터를 통해 변환할 수 있다.
 - type의 값으로 기본 타입 외에 함수나 클래스(인스턴스)를 사용할 수 있다.
   ```
+  def userDateType(date_format):
+      def changeFormat(date_string):
+          return datetime.strptime(date_string, date_format)
+      return changeFormat
+
   @app.route('/ccc', methods=["GET", 'POST"'])
   def ccc():
       print(request.values.get("date", "2018-05-25", type=userDateType("%Y-%m-%d")))
@@ -110,6 +115,19 @@
   def ddd():
       print(request.values.get("date", "2018-05-25", type=userDateType("%Y-%m-%d")))
       return "콘솔을 통해 확인해보세요"
+  ```
+- 같은 변수에 여러 개의 값이 넘어 오는 경우에는 리스트 타입으로 반환 해주면 된다.
+  ```
+  @app.route('/eee', methods=["GET", "POST"])
+  def eee():
+      print(request.values.getlist("dates", type=userDateType("%Y-%m-%d")))
+      return "check console"
+  ```
+  ```
+  http://127.0.0.1:5000/eee?dates=2018-11-12&dates=2020-10-04
+  ```
+  ```
+  [datetime.datetime(2018, 11, 12, 0, 0), datetime.datetime(2020, 10, 4, 0, 0)]
   ```
 
 ### MultiDict 타입 1
