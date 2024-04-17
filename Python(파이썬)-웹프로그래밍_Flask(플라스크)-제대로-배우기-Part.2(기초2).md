@@ -131,6 +131,30 @@
   ```
 
 ### MultiDict 타입 1
+- MultiDict 데이터 타입: GET과 POST 메서드로 넘어온 데이터 (키, 값) 튜플 형태의 리스트 타입 ==> `[('key1', 'value1'), ('key2', 'value2')]`
+- MultiDict 타입에서 제공하는 메서드
+  - get, getlist, add, selist, setdefault, setlistdefault, clear, copy, deepcopy, pop, poplist, update
+  ```
+  from werkzeug.datastructures import MultiDict
+
+
+  md = MultiDict()
+  md.add("name", "Hong Gildong")
+  print(md)
+  md.add("data", "2000")
+  print(md)
+  md.setlist("dates", ["2000년", "2001년"])
+  print(md)
+  ```
+  ```
+  MultiDict([('name', 'Hong Gildong')])
+  MultiDict([('name', 'Hong Gildong'), ('data', '2000')])
+  MultiDict([('name', 'Hong Gildong'), ('data', '2000'), ('dates', '2000년'), ('dates', '2001년')])
+  ```
+- setdefault, setlistdefault
+  - add와 거의 비슷하지만, 변수가 있을 때는 그 변수의 값을 리턴하고 없을 경우에만 데이터를 추가다.
+- copy(얕은 복사): MultiDict 데이터의 변수값이 리스트 타입으로 있는 경우 그 리스트 타입의 메모리 주소를 복사한다.
+- deepcopy(깊은 복사): 리스트 타입의 메모리 주소가 아니라 그 데이터를 복사한다.
 
 ### MultiDict 타입 2
 
