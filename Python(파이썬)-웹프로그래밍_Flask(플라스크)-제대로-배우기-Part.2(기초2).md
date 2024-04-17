@@ -1,4 +1,4 @@
-### 라우팅 옵션 1
+### Lesson 01 라우팅 옵션 1
 - HTTP 타입이 달라도 하나의 뷰함수 사용하기
   ```
   @app.route("/aurl', methods=['GET', 'POST'])
@@ -13,7 +13,7 @@
   ```
   - 브라우저에서 /aaa/를 호출한 경우에는 /aaa/index 형태의 주소를 호출한 것과 같다.
 
-### 라우팅 옵션 2
+### Lesson 02 라우팅 옵션 2
 - redirect_to
   - 라우팅을 할 때 많이 사용하는 옵션 중에 하나 redirect_to
   ```
@@ -62,7 +62,7 @@
       app.run()
   ```
 
-### request 객체 사용하기 1
+### Lesson 03 request 객체 사용하기 1
 - Flask에서 HTTP 요청과 응답을 처리하기 위해서는 Request 객체와 Response 객체를 사용한다.
 - flask 모듈에서 request 클래스를 가져온다.
   ```
@@ -79,7 +79,7 @@
   ```
 
 
-### request 객체 사용하기 2
+### Lesson 04 request 객체 사용하기 2
 - request의 values 속성은 GET 또는 POST 메서드로 데이터를 보냈을 때 HTTP 메서드 타입에 상관없이 데이터를 읽어올 수 있는 속성이다.
   ```
   @app.route('/abab', methods=["GET", "POST"])
@@ -87,7 +87,7 @@
       return request.values.get("name", default="no data!!")
   ```
 
-### request 객체 사용하기 3
+### Lesson 05 request 객체 사용하기 3
 - HTTP 메세지는 웹서버와 웹브라우저간에 문자열 타입으로만 데이터를 주고 받는다. type 파라미터를 통해 변환할 수 있다.
 - type의 값으로 기본 타입 외에 함수나 클래스(인스턴스)를 사용할 수 있다.
   ```
@@ -132,7 +132,7 @@
   [datetime.datetime(2018, 11, 12, 0, 0), datetime.datetime(2020, 10, 4, 0, 0)]
   ```
 
-### MultiDict 타입 1
+### Lesson 06 MultiDict 타입 1
 - MultiDict 데이터 타입: GET과 POST 메서드로 넘어온 데이터 (키, 값) 튜플 형태의 리스트 타입 ==> `[('key1', 'value1'), ('key2', 'value2')]`
 - MultiDict 타입에서 제공하는 메서드
   - get, getlist, add, selist, setdefault, setlistdefault, clear, copy, deepcopy, pop, poplist, update
@@ -159,28 +159,28 @@
 - copy(얕은 복사): MultiDict 데이터의 변수값이 리스트 타입으로 있는 경우 그 리스트 타입의 메모리 주소를 복사한다.
 - deepcopy(깊은 복사): 리스트 타입의 메모리 주소가 아니라 그 데이터를 복사한다.
 
-### MultiDict 타입 2
+### Lesson 07 MultiDict 타입 2
 
-### WSGI 표준 환경 변수
+### Lesson 08 WSGI 표준 환경 변수
 
-### Response 객체 사용하기 1
+### Lesson 09 Response 객체 사용하기 1
 
-### Response 객체 사용하기 2
+### Lesson 10 Response 객체 사용하기 2
 
-### 쿠키
+### Lesson 11 쿠키
 
-### 세션
+### Lesson 12 세션
 
-### make_response를 이용한 response 처리
+### Lesson 13 make_response를 이용한 response 처리
 
-### HTTP 요청 전후에 호출되는 데코레이터
+### Lesson 14 HTTP 요청 전후에 호출되는 데코레이터
 
-### context 전역 변수
+### Lesson 15 context 전역 변수
 
-### 로그인 처리하기
+### Lesson 16 로그인 처리하기
 
-### 데이터베이스 연결 1
+### Lesson 17 데이터베이스 연결 1
 
-### 데이터베이스 연결 2
+### Lesson 18 데이터베이스 연결 2
 
-### 데이터베이스 연결 3
+### Lesson 19 데이터베이스 연결 3
