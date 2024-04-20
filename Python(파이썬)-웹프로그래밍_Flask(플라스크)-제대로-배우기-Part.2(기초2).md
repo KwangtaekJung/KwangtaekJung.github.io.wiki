@@ -221,6 +221,22 @@
   - wsgi.url_scheme
 
 ### Lesson 09 Response 객체 사용하기 1
+- request URL 관련 속성
+  - path
+  - url: 전체 url 모두 표시
+  - base_url: 쿼리 스크링을 제외한 url 표
+  - url_root
+  - endpoint
+- Response 객체를 이용한 웹브라우저에 응답하기
+  - 플라스크에서 웹 브라우저에 응답을 할 때 모든 데이터는 Response 객체를 이용한다.
+  - Response 객체를 이용하여 사용자 정보를 유지하기 위하여 쿠키를 설정하기도 한다.
+- Response 객체를 생성할 때 사용하는 인자
+  - response: 웹 브라우저에게 응답할 데이터
+  - status: HTTP 상태코드
+  - headers: 웹브라우저에 응답할 헤더
+  - mimetype: image/jpeg, text/html과 같이 HTTP 메세지 바디가 어떤 MIME Type 데이터인지를 지정
+  - content_type: 웹 브라우저에 응답하는 콘텐츠 타입을 지정, mimetype고 같은 역할을 한다.
+  - dierct_passthrough: True/False 설
 
 ### Lesson 10 Response 객체 사용하기 2
 
