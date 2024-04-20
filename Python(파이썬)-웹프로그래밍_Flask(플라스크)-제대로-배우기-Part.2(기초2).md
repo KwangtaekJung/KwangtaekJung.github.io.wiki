@@ -239,8 +239,46 @@
   - dierct_passthrough: True/False 설
 
 ### Lesson 10 Response 객체 사용하기 2
+- Response 클래스의 속성
+  - headers: 웹 브라우저에 응답할 헤더의 데이터가 들어 있음. 이 속성의 데이터 타입은 headers 타입으로 headers의 메서드를 이용해서 응답할 헤더를 변경할 수 있다.
+  - status: 웹 브라우저가 수신할 HTTP 상태 코드와 상태 메세지 값을 합친 문자열 데이터, 이 데이터는 웹 브라우저에게 보내기 전에 변경 가능하다.
+  - status_code: 웹 브라우저가 받을 HTTP 상태 코드 값을 반환한다. 정확한 상태 메세지를 모를 경우 상태 코드 값만 지정하면 플라스크에서 자동으로 상태 메세지를 만들어 준다.
+  - data: 웹 브라우저가 표시할 데이터를 포함한다. get_data, set_data 메서드를 이용하여 데이터를 변경한다.
+  - mimetype: 웹 브라우저에 응답할 때는 일반적으로 text/html을 설정한다.
+- Response 객체에서 HTTP 메세지 바디와 쿠키를 설정하는 메소드
+  - get_data: 브라우저에 응답할 데이터를 반환한다.(data 속성에 있는 값을 얻어온다.)
+  - set_data: 브라우저에 응답할 데이터를 변경할 때 사용한다.
+  - set_cookie: 클라이언트 쿠키를 설정한다.
 
 ### Lesson 11 쿠키
+- 쿠키는 기본적으로 쿠키 이름과 쿠키 값으로 구성
+- 쿠키는 정해진 시간 동안 유지
+- 쿠키는 지정된 웹사이트의 경로에 영향을 미친다.
+- 쿠키는 지정된 도메인 주소에 영향을 미친다.
+- set_cookie 인자
+  - key: 쿠키 이름(쿠키를 설정할 때 반드시 이름을 지정해야 한다.)
+  - value: 쿠키 값, 기본 값은 빈 문자열
+  - max_age: 쿠키 지속 시간(초 단위), 기본 값은 None인데 None이면 브라우저가 닫힐 때 자동으로 쿠키가 제거된다.
+  - domain: 쿠키의 영향력이 미치는 도메인 주소, 기본 값은 None이다.
+  - path: 쿠키의 영향력이 미치는 웹사이트의 경로, 기본 값은 "/"이다.
+- 쿠키 생성 / 삭제 확인
+  ```
+  @app.route("/cookie_set")
+  def cookieSet():
+      res = Response("Cookie Generation")
+      res.set_cookie("cname", "Flask Study")
+      return res
+
+  @app.route("/cookie_out")
+  def cout():
+      res = Response("Cookie Delete")
+      res.set_cookie("cname", expires=0)
+      return res
+
+  @app.route("/cookie_status") 
+  def cstatus():
+      return "cname 쿠키는 %s 값을 가지고 있습니다." % request.cookies.get("cname","")
+```
 
 ### Lesson 12 세션
 
