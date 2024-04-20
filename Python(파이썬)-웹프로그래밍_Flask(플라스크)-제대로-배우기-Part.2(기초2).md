@@ -281,6 +281,35 @@
   ```
 
 ### Lesson 12 세션
+- Session: 쿠키가 클라이언트에 저장되다 보니 보안 상 위험하다. 따라서 서버에 데이터를 저장하는 방식인 세션이 많이 사용되는 추세이다.
+- flask 모듈의 session 객체를 이용하여 세션을 설정한다.
+- Flask 세션 관련키
+  - SECRET_KEY: 비밀키
+  - SESSION_COOKIE_NAME: 세션 쿠키 이름, 기본 값은 session
+  - SESSION_COOKIE_DOMAIN: 세션 쿠키가 동작할 도메인 주소, 설정하지 않았을 경우 SERVER_NAME에 있는 도메인에서 동작한다.
+  - SESSION_COOKIE_PATH: 세션 쿠키가 동작할 URL 경로, 기본 값은 /
+  - SESSION_COOKIE_HTTPONLY: 웹어플리케이션이 HTTP 프로토콜로 동작할 때만 세션 쿠키를 웹어플리케이션에 전송한다. 기본 값은 True
+  - SESSION_COOKIE_SECURE: 웹어플리케이션이 HTTPS 프로토콜로 동작할 때만 세션 쿠키를 웹어플리케이션에 전송한다. 기본 값은 False
+  - PERMANENT_SESSION_LIFETIME: 세션의 유효시간을 지정한다. 기본 값은 31일
+- 세션 생성 / 삭제
+  ```
+  from flask import Flask, request, session
+
+  app = Flask(__name__)
+  app.secret_key = "Kkk1234&"
+
+
+  @app.route("/session")
+  def session_set():
+      session['ID'] = "Flask Test"
+      return "success to set session"
+
+
+  @app.route("/session_out")
+  def session_out():
+      del session['ID']
+      return "deleted session"
+  ```
 
 ### Lesson 13 make_response를 이용한 response 처리
 
