@@ -278,7 +278,7 @@
   @app.route("/cookie_status") 
   def cstatus():
       return "cname 쿠키는 %s 값을 가지고 있습니다." % request.cookies.get("cname","")
-```
+  ```
 
 ### Lesson 12 세션
 
