@@ -204,6 +204,21 @@
   - MultiDict 타입 변수에 다른 MultiDict 타입 변수의 내용을 삽입할 때 사용한다.
 
 ### Lesson 08 WSGI 표준 환경 변수
+- Web Server Gateway Interface: 웹 서버와 통신하기 위한 표준 인터페이스이며, 파이썬 프레임워크이다.
+- environ 사전에서 제공하는 표준 환경 변수(WSGI 환경 변수도 포함하고 있다.)
+  - REQUEST_METHOD: 웹 브라우저가 보낸 요청의 처리 방식에 대한 문자열 포함
+  - SCRIPT_NAME: 스크립트 파일명을 표현, FLASK에서는 빈 값으로 출력
+  - PATH_INFO: URL 경로
+    - 예) http://www.aaa.com/ccc/main ==> /ccc/main
+  - CONTENT_TYPE: 웹 브라우저가 보낸 HTTP 요청 메시지의 바디에 포함되는 콘텐츠 형태 저장한다.
+  - SERVER_NAME: 서버의 도메인 주소(IP)가 저장
+    - 예) http://www.aaa.com/ccc/main ==> www.aaa.com
+  - SERVER_PORT: 웹 애플리케이션이 동작하고 있는 서버 포트 번호가 저장
+  - SERVER_PROTOCOL: 웹 어플리케이션이 동작하는 서버 프로토콜 버전이 표시, HTTP/1.1
+  - QUERY_STRING: URL 끝에 ? 문자 뒤에 오는 문자열, 키=값의 형태로 지정
+- <wsgi 전용 환경 변수>
+  - wsgi.version
+  - wsgi.url_scheme
 
 ### Lesson 09 Response 객체 사용하기 1
 
