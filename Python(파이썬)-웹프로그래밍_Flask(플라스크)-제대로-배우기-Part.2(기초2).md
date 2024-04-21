@@ -383,6 +383,13 @@
   ```
 
 ### Lesson 14 HTTP 요청 전후에 호출되는 데코레이터
+- HTTP 요청 전후에 대한 핸들러
+- Flask에서는 HTTP 요청 전후에 사용할 수 있는 데코레이터를 제공하고 있다.
+  - before_first_request: 웹 프로그램이 실행된 이 후 가장 처음에 들어오는 HTTP 요청에서만 실행 ==> deprecated since Flask 2.2
+  - before_request: 매번 HTTP 요청(request)이 들어올 때 마다 실행
+  - after_request: 매번 HTTP 요청이 끝나고 브라우저에 응답하기 전에 실행
+  - teardown_request: HTTP 요청의 결과가 브라우저에 보내진 다음에 실행
+  - teardown_appcontext: HTTP 요청이 완전히 완료되면 실행 (application context 내에서 실행)
 
 ### Lesson 15 context 전역 변수
 
