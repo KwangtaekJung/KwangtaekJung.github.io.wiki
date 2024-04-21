@@ -312,6 +312,17 @@
   ```
 
 ### Lesson 13 make_response를 이용한 response 처리
+- add_url_rule: route 데코레이터 대신에 사용하는 메서드
+  ```
+  from flask import Flask
+
+  app = Flask(__name__)
+
+  def index():
+      return "Hello, Flask !!!"
+
+  app.add_url_rule('/', 'index', index
+  ```
 
 ### Lesson 14 HTTP 요청 전후에 호출되는 데코레이터
 
