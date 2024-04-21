@@ -21,7 +21,6 @@
 ## 기본개념
 - Web 개발
   - [[인증(Authentication)과 권한부여(Authorization)]]
-  - [[로그인]]
 - Network 기본 개념
   - [[HTTP Method 멱등성]]
   - [SSL 인증서 구조 이해하기](https://m.blog.naver.com/alice_k106/221468341565)
