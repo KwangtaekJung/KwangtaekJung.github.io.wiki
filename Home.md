@@ -20,7 +20,7 @@
 
 ## 기본개념
 - Web 개발
-  - [[인증]]
+  - [[인증(Authentication)과 권한부여(Authorization)]]
   - [[로그인]]
 - Network 기본 개념
   - [[HTTP Method 멱등성]]
