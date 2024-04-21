@@ -1,0 +1,21 @@
+## 사용자 인증
+- 웹에서 사용자를 인증하는 보편적인 방법은 로그인을 통해 인증하는 것이다.
+- 참고
+  - [로그인 방식에 대한 이해(세션 vs 토큰)](https://velog.io/@inwoong100/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%B0%A9%EC%8B%9D%EC%97%90-%EB%8C%80%ED%95%9C-%EC%9D%B4%ED%95%B4%EC%84%B8%EC%85%98-vs-%ED%86%A0%ED%81%B0)
+
+- 로그인 구현 전략
+  - 쿠키와 세션을 이용하는 방법
+    - <img src="https://github.com/KwangtaekJung/KwangtaekJung.github.io/assets/78452555/bdfe373e-26ad-4348-aa9f-19bfceb6e29c" width=700>
+    - 유저가 아이디와 비밀번호로 로그인을 한다.
+    - 서버측에서 해당 계정정보를 검증한다.
+    - 계정정보가 정확하다면, 서버측에서 유저에게 서명된 토큰을 발급해 준다.
+    - 클라이언트 측에서 전달받은 토큰을 저장해 두고, 서버에 요청을 할 때마다, 해당 토큰을 함께 서버에 전달한다.
+    - 서버는 토큰을 검증하고 요청에 응답한다.
+  - 토큰 기반의 사용자 인증
+    - <img src="https://github.com/KwangtaekJung/KwangtaekJung.github.io/assets/78452555/b1aa11d1-f9f4-499f-b1d8-702bbf551ee5" width=700>
+    - 유저가 아이디와 비밀번호로 로그인을 한다.
+    - 서버에서 해당 계정정보를 검증한다.
+    - 사용자의 고유한 ID를 부여하여 세션 저장소에 저장 후 세션 ID를 발행한다.
+    - 유저는 해당 세션 ID를 쿠키에 저장한다.
+    - 데이터 요청 시 쿠키를 통해 유저의 상태를 저장 및 관리한다
+    - ![image](https://github.com/KwangtaekJung/KwangtaekJung.github.io/assets/78452555/63d5c0a1-9f9b-4e8e-9dc4-55f7356759d3)
