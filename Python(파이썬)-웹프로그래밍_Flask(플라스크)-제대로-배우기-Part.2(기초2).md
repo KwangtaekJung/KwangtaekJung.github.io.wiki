@@ -392,6 +392,14 @@
   - teardown_appcontext: HTTP 요청이 완전히 완료되면 실행 (application context 내에서 실행)
 
 ### Lesson 15 context 전역 변수
+- [request를 처리하기 위해 제공되는 객체]
+  - Application Context
+    - current_app: 활성회된 어플리케이션의 인스턴스
+    - g: request를 처리하는 동안 어플리케이션 임시 저장 정보를 사용할 수 있는 전역 객체
+      - Flask 인스턴스 객체의 app_ctx_globals_class의 인스턴스 변수이다.
+  - Request Context
+    - request: Client에 의해 송신된 HTTP request의 contents를 관리하는 객체
+    - session: 사용자 session, 어플리케이션 request 사이의 정보를 저장해서 사용하는 dict 타입 객체
 
 ### Lesson 16 로그인 처리하기
 
