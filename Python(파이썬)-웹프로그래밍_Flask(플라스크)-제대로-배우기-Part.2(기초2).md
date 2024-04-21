@@ -402,7 +402,10 @@
     - session: 사용자 session, 어플리케이션 request 사이의 정보를 저장해서 사용하는 dict 타입 객체
 
 ### Lesson 16 로그인 처리하기
+- Login form 작성
+```
 
+```
 ### Lesson 17 데이터베이스 연결 1
 
 ### Lesson 18 데이터베이스 연결 2
