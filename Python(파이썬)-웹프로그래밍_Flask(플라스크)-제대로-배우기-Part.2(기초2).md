@@ -323,6 +323,64 @@
 
   app.add_url_rule('/', 'index', index
   ```
+- make_response 사용 예제
+  ```
+  from flask import Flask, session, request, redirect, make_response, url_for
+
+  print("name: ", __name__)
+
+  app = Flask(__name__)
+
+  app.secret_key = 'Kimkim1234?'
+
+
+  def index():
+      response = make_response("<h1>Hello, Flask!!!</h1>")
+      return response
+
+
+  app.add_url_rule('/', 'index', index)
+
+
+  @app.route('/login', methods=['GET', 'POST'])
+  def login():
+      if request.method == 'POST':
+          session['username'] = request.form['username']
+          return redirect(url_for('index'))
+      return '''
+              <h2>Login</h2>
+              <form method="post">
+                  <p><input type = text name = username></p>
+                  <p><input type = submit value = login></p>
+              </form>
+              '''
+
+
+  if __name__ == "__main__":
+      app.run()
+  ```
+- response를 json으로 만들기
+  ```
+  works = [
+      {
+          'id': 100,
+          'title': u'BuyGroceries',
+          'description': u'Milk,Cheese,Pizza,Fruit',
+          'done': False
+      },
+      {
+          'id': 200,
+          'title': u'Learn Flask',
+          'description': u'Web Programming',
+          'done': False
+      }
+  ]
+
+
+  @app.route('/json', methods=['GET'])
+  def get_works():
+      return jsonify(works)
+  ```
 
 ### Lesson 14 HTTP 요청 전후에 호출되는 데코레이터
 
