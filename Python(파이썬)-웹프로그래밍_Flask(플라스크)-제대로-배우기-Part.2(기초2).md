@@ -436,5 +436,82 @@
 - 
 
 ### Lesson 18 데이터베이스 연결 2
+```
+from flask import *
+import sqlite3
 
+# sqlite 환경 설정
+DATABASE = 'my.db'
+SECRET_KEY = 'development key'
+USERNAME = 'root'
+PASSWORD = '1234'
+
+app = Flask(__name__)
+
+# sqlite 환경 설정 값을 읽어 오기
+app.config.from_object(__name__)
+
+
+def connect_db():
+    return sqlite3.connect(app.config['DATABASE'])
+
+
+def createTable(g):
+    try:
+        sql = "create table if not exists student(name text, count int)"
+        g.db.execute(sql)
+        g.db.commit()
+
+    except Exception as err:
+        print('error: ', err)
+
+
+# Request Hooking(HTTP 요청 전후의 처리)
+# request 처리 전에 데이터 베이스 접속 및 테이블 생성이 필요 하고,
+# request 처리 후에는 데이터 베이스 접속을 종료 해야 한다.
+@app.before_request
+def before_request():
+    g.db = connect_db()
+    createTable(g)
+    print("before request")
+
+
+@app.teardown_request
+def teardown_request(exception):
+    g.db.close()
+    print("end request")
+
+
+@app.route('/ins')
+def insertDate():
+    result = "insert success"
+    try:
+        sql = 'INSERT INTO student(name, count) VALUES(?, ?)'
+        data = ("kimkim", 22)
+        g.db.execute(sql, data)
+        g.db.commit()
+    except Exception as err:
+        result = err
+
+    return result
+
+
+@app.route('/select')
+def select_stuData():
+    try:
+        sql = "SELECT * FROM student"
+        cur = g.db.execute(sql)
+        data = cur.fetchall()  # 이 때 data는 list[tuple]
+        stuData = [dict(name=n, count=cnt) for n, cnt in data]
+
+    except Exception as err:
+        print('error: ', err)
+
+    return stuData
+
+
+@app.route('/')
+def myTest():
+    return 'hello flask!!!'
+```
 ### Lesson 19 데이터베이스 연결 3
