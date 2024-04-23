@@ -403,10 +403,37 @@
 
 ### Lesson 16 로그인 처리하기
 - Login form 작성
-```
-
-```
+  ```
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+      <meta charset="UTF-8">
+      <title>Title</title>
+  </head>
+  <body>
+      <h2>로그인 하기</h2>
+      <form name="login" method="post" action="{{ url_for('login') }}">
+          <label>이메일</label>
+          <input type="text" name="email" maxlength="254" /><br />
+          <label>비밀번호</label>
+          <input type="password" name="pw" /><br/>
+          <button type="submit">로그인</button>
+      </form>
+  </body>
+  </html>
+  ```
+  ```
+  @app.route('/login', methods=['GET', 'POST'])
+  def login():
+      if request.method == 'GET':
+          return render_template('test_login.html')
+      else:
+          userEmail = request.form['email']
+          userPw = request.form['pw']
+          return "email:" + userEmail + " password:" + str(userPw)
+  ```
 ### Lesson 17 데이터베이스 연결 1
+- 
 
 ### Lesson 18 데이터베이스 연결 2
 
