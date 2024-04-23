@@ -433,9 +433,8 @@
           return "email:" + userEmail + " password:" + str(userPw)
   ```
 ### Lesson 17 데이터베이스 연결 1
-- 
-
 ### Lesson 18 데이터베이스 연결 2
+### Lesson 19 데이터베이스 연결 3
 ```
 from flask import *
 import sqlite3
@@ -513,5 +512,7 @@ def select_stuData():
 @app.route('/')
 def myTest():
     return 'hello flask!!!'
+
+if __name__ == '__main__':
+    app.run()
 ```
-### Lesson 19 데이터베이스 연결 3
