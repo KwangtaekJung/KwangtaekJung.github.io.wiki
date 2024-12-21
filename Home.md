@@ -114,6 +114,8 @@
 - [ELK 스택 (ElasticSearch, Logstash, Kibana) 으로 데이터 분석] `=> 무료`
 - [ElasticSearch Essential]
 - [IT인을 위한 ELK 통합로그시스템 구축과 활용]
+- [컴팩트하게 이해하고 바로 구현하는 Kubernetes ELK 로그 모니터링 시스템] `=>kt79.samsung.com`
+- [실리콘밸리 엔지니어와 함께하는 Elasticsearch] `=>kt79.jung@samsung.com`
 
 ### Vue.js 학습 속성 로드맵
 - [Vue 3 시작하기](https://github.com/KwangtaekJung/inflearn-learn-vue-js/wiki)
@@ -126,7 +128,9 @@
 - [파이썬으로 시작하는 친절한 코딩 클래스](https://github.com/KwangtaekJung/CIC_Getting_Start_Python/wiki)
 - [[Python(파이썬) 웹프로그래밍_Flask(플라스크) 제대로 배우기 Part.1(기초1) ]]
 - [[Python(파이썬) 웹프로그래밍_Flask(플라스크) 제대로 배우기 Part.2(기초2) ]]
-- [[파이썬 웹 개발(Flask, SQLAlchemy 이용)]]
+- [[파이썬 웹 개발(Flask, SQLAlchemy 이용)]] `=>kt79.jung@samsung.com`
+- [실리콘밸리 엔지니어가 가르치는 파있넉 기초부터 고급까지] `=>kt79.jung@samsung.com`
+- [평생 써먹는 데이터 기반 투자법 with 파이썬 퀸트] `=>kt79.jung@samsung.com`
 
 
 ### 기타 강의
