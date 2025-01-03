@@ -137,6 +137,8 @@
 ### 기타 강의
 - [Spring Boot Actuator](https://github.com/KwangtaekJung/inflarn_spring_boot_actuator/wiki) `-> 무료`
 - [[네크워크 트래픽 이상 징후 감지 및 방어]]
+- [[비전공자도 이해할 수 있는 DB 설계 입문/실전]]
+- [[실리콘밸리 엔지니어와 함께하는 Apache Airflow]]
 
 ## Books  
 - [Java Programming 1/2](https://github.com/KwangtaekJung/book-java-programming-1/wiki)
