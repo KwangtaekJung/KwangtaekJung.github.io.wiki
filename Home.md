@@ -18,7 +18,10 @@
 ## 개발 환경 구성
 - [[Web Application]]
 
-## 기본개념
+## 기본 개념
+<details>
+<summary> Contents </summary>
+
 - Web 개발
   - [[인증(Authentication)과 권한부여(Authorization)]]
 - Network 기본 개념
@@ -53,6 +56,11 @@
   - [[UML]]
   - [[Web Hacking]]
   - [[Spring Cloud Open-Feign]]
+
+</details>
+
+
+
 
 ## 강의
 ### 더 나은 자바 개발자를 위한 로드맵
