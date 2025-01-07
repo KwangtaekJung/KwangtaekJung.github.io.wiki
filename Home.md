@@ -62,7 +62,7 @@
 
 
 
-## 강의
+## [[강의]]
 ### 더 나은 자바 개발자를 위한 로드맵
 - [[더 자바, 코드를 조작하는 다양한 방법]] `=> kt79.jung@gmail.com`
 - [더 자바, 애플리케이션을 테스트하는 다양한 방법](https://github.com/KwangtaekJung/inflearn_junit_test/wiki) `=>kt79.jung@samsung.com`
