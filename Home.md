@@ -1,9 +1,9 @@
-# 개인 학습 정리 용 Wiki
+# 개요
 - 개인 학습을 위해 온라인 강의 및 document 내용을 정리하고 직접 코딩한 내용을 첨부한다.
 - 추 후 참고 시 빠른 이해를 위해 간결하되 깊이 있게 작성하도록 노력하자.
 - 인프런 강의를 기반으로 기반 지식 습득 후 상세하게 체계화 하기. 어떻게?? 책? 공식문서? 
 
-## Tools
+# Tools
 - [[Intellij]]  
 - [[git]]  
 - [[Gradle]]  
@@ -15,13 +15,10 @@
 - [[Mariadb]]
 - [[Jenkins]]
 
-## 개발 환경 구성
+# 개발 환경 구성
 - [[Web Application]]
 
-## 기본 개념
-<details>
-<summary> Contents </summary>
-
+# 기본 개념
 - Web 개발
   - [[인증(Authentication)과 권한부여(Authorization)]]
 - Network 기본 개념
@@ -57,13 +54,9 @@
   - [[Web Hacking]]
   - [[Spring Cloud Open-Feign]]
 
-</details>
 
-
-
-
-## [[Lectures]]
-## Books  
+# [[Lectures]]
+# Books  
 - [Java Programming 1/2](https://github.com/KwangtaekJung/book-java-programming-1/wiki)
 - [Java Programming 2/2](https://github.com/KwangtaekJung/book-java-programming-2/wiki)
 - [Modern Java In Action](https://github.com/KwangtaekJung/modern-java-in-action/wiki)
@@ -78,5 +71,5 @@
 - [스프링 배치 완벽 가이드](https://github.com/KwangtaekJung/book-spring-batch/wiki) `InProgress`
 - [파이썬 주식 자동 매매 시스템](https://github.com/KwangtaekJung/book-python-auto-trading-system/wiki) `InProgress`
 
-## Toy Porject
+# Toy Porject
 - 언제쯤이면 진행할 수 있을까? ㅜ.ㅜ
