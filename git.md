@@ -52,15 +52,57 @@ git stash store [-m|--message <message>] [-q|--quiet] <commit>
     - 참고로, 이미 remote branch(aaaa)가 만들어져 있고 여기를 추적하도록 설정하고 싶다면,
       - git branch --set-upstream-to=origin/aaaa aaaa
 
-## git credential 설정
-- git config --global user.name XXXXX
-- git config --global user.email XXXXX
-- git config --global credential.helper store
-- git pull 등의 명령어 수행 시 최초 1회만 Username/Passwrod 설정하면 이후부터는 입력하지 않아도 됨.
-- git config 파일 위치
-  - local: .git/config
-  - global: ~/.gitconfig
-- git credential 파일 위치
+## git config
+- git config 설정
+  - git config --global user.name XXXXX
+  - git config --global user.email XXXXX
+  - git config --global credential.helper store
+  - git pull 등의 명령어 수행 시 최초 1회만 Username/Passwrod 설정하면 이후부터는 입력하지 않아도 됨.
+- git config 파일 위치  
+윈도우 시스템에서 Git 설정 파일은 시스템, 글로벌, 로컬 세 가지 범주로 분류되며 각각 다른 위치에 저장됩니다. Git 버전과 설치 환경에 따라 경로가 달라질 수 있으므로 실제 위치 확인을 위한 명령어도 함께 제공합니다.
+
+  - 시스템 설정 (System)
+    - 모든 사용자에게 적용되는 설정으로 Git 설치 경로와 연관:
+bash
+```
+# 최신 Git 버전 (2.x+)
+C:\Program Files\Git\etc\gitconfig
+
+# 레거시 버전 (1.x)
+C:\Program Files\Git\mingw64\etc\gitconfig
+
+# 포터블 버전
+C:\ProgramData\Git\config [1][2][7]
+```
+  - 글로벌 설정 (Global)
+    - 개별 사용자 전용 설정 파일 위치:
+```
+# 기본 위치
+C:\Users\<사용자명>\.gitconfig
+
+# MSYS2/Cygwin 환경
+C:\msys64\home\<사용자명>\.gitconfig
+
+# 특정 애플리케이션(예: Emacs) 사용 시
+C:\Users\<사용자명>\AppData\Roaming\.gitconfig [1][3][4]
+```
+  - 로컬 설정 (Local)
+    - 특정 Git 저장소에만 적용:
+```
+<저장소-경로>\.git\config [1][4]
+```
+  - linux 위치
+```
+    - local: .git/config
+    - global: ~/.gitconfig
+```
+  - git credential 파일 위치
+- git config 설정 파일 확인
+  - git config --list --show-origin  `->모든 설정 파일 위치 확인`
+  - git config --list --system --show-origin   `->시스템 설정만 확인`
+
+- 설정 파일 우선 순위
+  - 로컬 > 글로벌 > 시스템 순으로 적용되며, 충돌 시 상위 계층 설정이 우선합니다.
   - ~/.git-credentials
 
 ### 참고
