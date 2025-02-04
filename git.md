@@ -88,22 +88,24 @@ C:\Users\<사용자명>\AppData\Roaming\.gitconfig [1][3][4]
 ```
   - 로컬 설정 (Local)
     - 특정 Git 저장소에만 적용:
-```
-<저장소-경로>\.git\config [1][4]
-```
+  ```
+  <저장소-경로>\.git\config
+  ```
   - linux 위치
-```
-    - local: .git/config
-    - global: ~/.gitconfig
-```
+    ```
+    local: .git/config
+    global: ~/.gitconfig
+    ```
   - git credential 파일 위치
+    - ~/.git-credentials
+
 - git config 설정 파일 확인
   - git config --list --show-origin  `->모든 설정 파일 위치 확인`
   - git config --list --system --show-origin   `->시스템 설정만 확인`
 
 - 설정 파일 우선 순위
   - 로컬 > 글로벌 > 시스템 순으로 적용되며, 충돌 시 상위 계층 설정이 우선합니다.
-  - ~/.git-credentials
+
 
 ### 참고
 - [git push -u 옵션 사용 이유](https://wotres.tistory.com/entry/git-push-u-%EC%98%B5%EC%85%98-%EC%82%AC%EC%9A%A9-%EC%9D%B4%EC%9C%A0)  
