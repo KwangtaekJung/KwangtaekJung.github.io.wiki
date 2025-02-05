@@ -106,6 +106,10 @@ C:\Users\<사용자명>\AppData\Roaming\.gitconfig [1][3][4]
 - 설정 파일 우선 순위
   - 로컬 > 글로벌 > 시스템 순으로 적용되며, 충돌 시 상위 계층 설정이 우선합니다.
 
+- git remote url 변경하기
+  - `git remote set-url origin https://github.com/youngjinmo/youngjinmo.github.io.git`
+    - https : https://github.com/USERNAME/REPOSITORY.git
+    - SSH : git@github.com:USERNAME/REPOSITORY.git
 
 ### 참고
 - [git push -u 옵션 사용 이유](https://wotres.tistory.com/entry/git-push-u-%EC%98%B5%EC%85%98-%EC%82%AC%EC%9A%A9-%EC%9D%B4%EC%9C%A0)  
